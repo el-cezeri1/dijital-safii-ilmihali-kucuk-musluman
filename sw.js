@@ -5,8 +5,8 @@ const PRECACHE_URLS = [
   "./icon-192.png",
   "./icon-512.png",
   "./favicon.ico",
-  "./fonts/NotoNaskhArabic-Regular.woff2",
-  "./fonts/NotoNaskhArabic-Bold.woff2"
+  "./NotoNaskhArabic-Regular.woff2",
+  "./NotoNaskhArabic-Bold.woff2"
 ];
 
 self.addEventListener("install", (event) => {
