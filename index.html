@@ -468,8 +468,8 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 }
 
 
-@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:400;font-display:swap;src:url('./fonts/NotoNaskhArabic-Regular.woff2') format('woff2');}
-@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:700;font-display:swap;src:url('./fonts/NotoNaskhArabic-Bold.woff2') format('woff2');}
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:400;font-display:swap;src:url('./NotoNaskhArabic-Regular.woff2') format('woff2');}
+@font-face{font-family:'Noto Naskh Arabic';font-style:normal;font-weight:700;font-display:swap;src:url('./NotoNaskhArabic-Bold.woff2') format('woff2');}
 
 .ezan-num{display:inline-block;direction:ltr;unicode-bidi:isolate;font-family:'Nunito',system-ui,sans-serif;font-size:0.68em;font-weight:900;color:#0f766e;background:#ccfbf1;border:1px solid #5eead4;border-radius:999px;padding:0 6px;line-height:1.45;margin:0 4px;vertical-align:middle;}
 .ezan-num.gold{color:#92400e;background:#fef3c7;border-color:#fcd34d;}
@@ -5841,7 +5841,6 @@ clearPaintCanvas();
 drawStencil();
 }
 function setPaintMode(mode) {
-if (window.__userInteracted) playSoftTabTap();
 paintMode = mode;
 ["harf","cami","kabe","hilal","fener"].forEach(m => {
 const b = document.getElementById("pmode-" + m);
@@ -6498,7 +6497,6 @@ function closeGlossaryModal() {
 document.getElementById("glossary-backdrop").classList.remove("open");
 }
 function switchGlossaryTab(tab, btn) {
-playSoftTabTap();
 document.getElementById("gl-tab-abbr").classList.toggle("active", tab === "abbr");
 document.getElementById("gl-tab-terms").classList.toggle("active", tab === "terms");
 document.getElementById("gl-panel-abbr").style.display = tab === "abbr" ? "grid" : "none";
@@ -6840,7 +6838,6 @@ NAVİGASYON, KONU GEÇİŞİ & ALT SEKMELER
 ========================================================= */
 function navigateTo(pageId, optionalTopic = null) {
 stopAllAudio();
-if (window.__userInteracted && !optionalTopic) playSoftTabTap();
 document.querySelectorAll(".page-section").forEach(sec => {
 sec.classList.toggle("active", sec.id === `page-${pageId}`);
 });
@@ -6853,7 +6850,7 @@ openTopic(pageId, optionalTopic);
 window.scrollTo({ top: 0, behavior: "smooth" });
 }
 window.__userInteracted = false;
-["pointerdown", "touchstart", "keydown"].forEach(ev => window.addEventListener(ev, () => { window.__userInteracted = true; }, { once: true, passive: true }));
+window.addEventListener("pointerdown", () => { window.__userInteracted = true; }, { once: true });
 function openTopic(pageId, topicKey) {
 stopSpeaking();
 if (window.__userInteracted) playSoftTabTap();
@@ -7506,7 +7503,6 @@ currentFactIdx = (currentFactIdx + 1) % DAILY_FACTS.length;
 document.getElementById("daily-fact-text").textContent = DAILY_FACTS[currentFactIdx];
 }
 function setHomeFilter(cat, btnEl) {
-playSoftTabTap();
 homeFilterCat = cat;
 document.querySelectorAll("#home-filter-chips .filter-chip").forEach(c => c.classList.remove("active"));
 btnEl.classList.add("active");
@@ -8216,10 +8212,9 @@ document.getElementById("abdest-prev").disabled = abdestStepIdx === 0;
 document.getElementById("abdest-prev").style.opacity = abdestStepIdx === 0 ? "0.45" : "1";
 document.getElementById("abdest-next").textContent = abdestStepIdx === ABDEST_STEPS.length - 1 ? "Tekrar Baştan ↻" : "Sonraki →";
 }
-function goToAbdestStep(idx) { stopSpeaking(); playSoftTabTap(); abdestStepIdx = idx; renderAbdestStep(); }
+function goToAbdestStep(idx) { stopSpeaking(); abdestStepIdx = idx; renderAbdestStep(); }
 function changeAbdestStep(delta) {
 stopSpeaking();
-playSoftTabTap();
 abdestStepIdx = (abdestStepIdx === ABDEST_STEPS.length - 1 && delta > 0) ? 0 : Math.max(0, Math.min(ABDEST_STEPS.length - 1, abdestStepIdx + delta));
 renderAbdestStep();
 }
@@ -8351,10 +8346,9 @@ document.getElementById("namaz-prev").disabled = namazStepIdx === 0;
 document.getElementById("namaz-prev").style.opacity = namazStepIdx === 0 ? "0.45" : "1";
 document.getElementById("namaz-next").textContent = namazStepIdx === NAMAZ_STEPS.length - 1 ? "Tekrar Baştan ↻" : "Sonraki →";
 }
-function goToNamazStep(idx) { stopSpeaking(); playSoftTabTap(); namazStepIdx = idx; renderNamazStep(); }
+function goToNamazStep(idx) { stopSpeaking(); namazStepIdx = idx; renderNamazStep(); }
 function changeNamazStep(delta) {
 stopSpeaking();
-playSoftTabTap();
 namazStepIdx = (namazStepIdx === NAMAZ_STEPS.length - 1 && delta > 0) ? 0 : Math.max(0, Math.min(NAMAZ_STEPS.length - 1, namazStepIdx + delta));
 renderNamazStep();
 }
