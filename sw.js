@@ -1,12 +1,12 @@
-const CACHE_NAME = "safii-dijital-ilmihal-v186";
+const CACHE_NAME = "safii-dijital-ilmihal-v185";
 const PRECACHE_URLS = [
   "./",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
   "./favicon.ico",
-  "./NotoNaskhArabic-Regular.woff2",
-  "./NotoNaskhArabic-Bold.woff2"
+  "./fonts/NotoNaskhArabic-Regular.woff2",
+  "./fonts/NotoNaskhArabic-Bold.woff2"
 ];
 
 self.addEventListener("install", (event) => {
