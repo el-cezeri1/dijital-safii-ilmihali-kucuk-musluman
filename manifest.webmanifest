@@ -1,0 +1,26 @@
+{
+  "name": "Dijital Şâfiî İlmihali – Küçük Müslüman'ın İlim Yolculuğu",
+  "short_name": "Küçük Müslüman",
+  "description": "Ehl-i Sünnet çizgisinde, temel Şâfiî kaynaklarına göre 7–14 yaş için ücretsiz ve internetsiz dijital ilmihal.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ecfdf5",
+  "theme_color": "#065f46",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
