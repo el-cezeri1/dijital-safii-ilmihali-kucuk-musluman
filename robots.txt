@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://safii-dijital-ilmihal.pages.dev/sitemap.xml
+Sitemap: https://el-cezeri1.github.io/dijital-safii-ilmihali-kucuk-musluman/sitemap.xml

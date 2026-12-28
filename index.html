@@ -9,20 +9,20 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="Küçük Müslüman" />
 <meta name="description" content="Ehl-i Sünnet çizgisinde, temel Şâfiî kaynaklarına göre hazırlanmış ücretsiz, reklamsız ve çevrimdışı çalışan Dijital Şâfiî İlmihali. 30 konu, 15 dua, 10 kısa sûre, 99 kavramlık sözlük ve oyunlar." />
-<link rel="canonical" href="https://safii-dijital-ilmihal.pages.dev/" />
+<link rel="canonical" href="https://el-cezeri1.github.io/dijital-safii-ilmihali-kucuk-musluman/" />
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="tr_TR" />
 <meta property="og:site_name" content="Dijital Şâfiî İlmihali" />
-<meta property="og:url" content="https://safii-dijital-ilmihal.pages.dev/" />
+<meta property="og:url" content="https://el-cezeri1.github.io/dijital-safii-ilmihali-kucuk-musluman/" />
 <meta property="og:title" content="Dijital Şâfiî İlmihali – Küçük Müslüman'ın İlim Yolculuğu" />
 <meta property="og:description" content="Ehl-i Sünnet çizgisinde, temel Şâfiî kaynaklarına göre 30 konu, 15 dua, 10 kısa sûre, 99 kavramlık sözlük ve oyunlarla ücretsiz dijital ilmihal." />
-<meta property="og:image" content="https://safii-dijital-ilmihal.pages.dev/icon-512.png" />
+<meta property="og:image" content="https://el-cezeri1.github.io/dijital-safii-ilmihali-kucuk-musluman/icon-512.png" />
 <meta property="og:image:width" content="512" />
 <meta property="og:image:height" content="512" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Dijital Şâfiî İlmihali – Küçük Müslüman'ın İlim Yolculuğu" />
 <meta name="twitter:description" content="Temel Şâfiî kaynaklarına göre ücretsiz, reklamsız ve çevrimdışı çalışan dijital ilmihal." />
-<meta name="twitter:image" content="https://safii-dijital-ilmihal.pages.dev/icon-512.png" />
+<meta name="twitter:image" content="https://el-cezeri1.github.io/dijital-safii-ilmihali-kucuk-musluman/icon-512.png" />
 <link rel="manifest" href="./manifest.webmanifest" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M21.5 18.2A7.8 7.8 0 1 1 13.8 10.5a6.2 6.2 0 0 0 7.7 7.7Z' fill='%23fbbf24'/%3E%3C/svg%3E" />
 <link rel="icon" href="./favicon.ico" sizes="any" />
@@ -975,12 +975,21 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 <div id="parent-dashboard-view" style="display:none; text-align:left;">
 <div id="parent-stats-body"></div>
 
-<div style="margin-top:10px; padding:12px 14px; background:linear-gradient(135deg,#ecfdf5,#e0f2fe); border:2px solid #0d9488; border-left:6px solid #0f766e; border-radius:14px; box-shadow:0 4px 12px rgba(15,118,110,0.12); display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
-  <div style="font-size:0.83rem; color:#0f172a; line-height:1.45; flex:1; min-width:200px;">
-    <div style="font-weight:900; color:#0f766e; font-size:0.9rem;">🎚️ Bilgi Seviyesi (Temel / İleri Mod)</div>
-    <div style="font-weight:600; color:#1e3a5f;">Buradan kapattığınızda Ebeveyn Kilidi devreye girer; çocuklar ana ekrandan açamaz, yalnızca buradan tekrar açılabilir.</div>
+<div style="margin-top:10px; padding:12px 14px; background:linear-gradient(135deg,#ecfdf5,#e0f2fe); border:2px solid #0d9488; border-left:6px solid #0f766e; border-radius:14px; box-shadow:0 4px 12px rgba(15,118,110,0.12);">
+  <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+    <div style="font-size:0.83rem; color:#0f172a; line-height:1.45; flex:1; min-width:200px;">
+      <div style="font-weight:900; color:#0f766e; font-size:0.9rem;">🎚️ Bilgi Seviyesi (Temel / İleri Mod)</div>
+      <div style="font-weight:600; color:#1e3a5f;">Buradan kapattığınızda Ebeveyn Kilidi devreye girer; çocuklar ana ekrandan açamaz, yalnızca buradan tekrar açılabilir.</div>
+    </div>
+    <button type="button" id="btn-deep-mode-parent" class="btn" style="min-height:38px; padding:6px 14px; font-size:0.82rem; font-weight:900; white-space:nowrap; background:linear-gradient(135deg,#0f766e,#0d9488); color:#ffffff; border:none; box-shadow:0 3px 8px rgba(15,118,110,0.22);" onclick="toggleDeepMode(true)">🌿 Derin Bilgi: Açık</button>
   </div>
-  <button type="button" id="btn-deep-mode-parent" class="btn" style="min-height:38px; padding:6px 14px; font-size:0.82rem; font-weight:900; white-space:nowrap; background:linear-gradient(135deg,#0f766e,#0d9488); color:#ffffff; border:none; box-shadow:0 3px 8px rgba(15,118,110,0.22);" onclick="toggleDeepMode(true)">🌿 Derin Bilgi: Açık</button>
+  <div style="margin-top:10px; padding-top:10px; border-top:1px dashed rgba(13,148,136,0.35); display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+    <div style="font-size:0.81rem; color:#0f172a; line-height:1.45; flex:1; min-width:200px;">
+      <div style="font-weight:900; color:#065f46; font-size:0.86rem;">📌 Açılış Modu Tercihi</div>
+      <div style="font-weight:600; color:#1e3a5f;">Varsayılan olarak uygulama her açılışta <strong>Temel Modda (7–10 yaş)</strong> başlar. 10–14 yaş ve üzeri kullanıcılar için açılışta Derin Modu kalıcı olarak açık bırakabilirsiniz.</div>
+    </div>
+    <button type="button" id="btn-keep-deep-parent" class="btn" style="min-height:36px; padding:6px 14px; font-size:0.81rem; font-weight:900; white-space:nowrap; background:#ffffff; color:#065f46; border:2px solid #0d9488; box-shadow:0 2px 6px rgba(15,118,110,0.12);" onclick="toggleKeepDeepOnLaunch()">🌿 Açılışta Derin Mod: Kapalı</button>
+  </div>
 </div>
 <div style="margin-top:10px; padding:10px 12px; background:#f0f9ff; border:1.5px solid #7dd3fc; border-radius:12px;">
   <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
@@ -6754,7 +6763,8 @@ abdestGameBest: 0,
 matchRoundsCleared: 0,
 missedQuiz: [],
 hideDeep: true,
-deepLockedByParent: false
+deepLockedByParent: false,
+keepDeepOnLaunch: false
 };
 let state = loadState();
 let currentFactIdx = 0;
@@ -6780,8 +6790,8 @@ const raw = localStorage.getItem(STORAGE_KEY);
 if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
 const parsed = JSON.parse(raw);
 const merged = Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), parsed);
-// Yeni cihazda veya uygulama kapatılıp yeniden açıldığında daima Temel Modda başla
-merged.hideDeep = true;
+// Yeni cihazda varsayılan Temel Modda başla; ebeveyn 'Açılışta Derin Modu Açık Bırak'ı seçtiyse Derin Modda aç
+merged.hideDeep = (merged.keepDeepOnLaunch && !merged.deepLockedByParent) ? false : true;
 return merged;
 } catch (e) {
 return JSON.parse(JSON.stringify(DEFAULT_STATE));
@@ -7846,6 +7856,15 @@ function applyDeepMode() {
       ? "🔓 Derin Bilgi Kilitli (Kilidi Aç)"
       : "🔒 Derin Bilgiyi Kilitleyerek Kapat";
   }
+  const keepBtn = document.getElementById("btn-keep-deep-parent");
+  if (keepBtn) {
+    const keepOn = !!state.keepDeepOnLaunch && !locked;
+    keepBtn.textContent = keepOn
+      ? "✅ Açılışta Derin Mod: Açık (Kapat)"
+      : "🌿 Açılışta Derin Modu Açık Bırak";
+    keepBtn.style.background = keepOn ? "linear-gradient(135deg,#059669,#047857)" : "#ffffff";
+    keepBtn.style.color = keepOn ? "#ffffff" : "#065f46";
+  }
   // 1) Sync Namaz rules numbering (1..9 vs 1..12), subtab label & Tekbir cross-reference
   const rulesPanel = document.getElementById("namaz-panel-rules");
   if (rulesPanel) {
@@ -7919,10 +7938,23 @@ function toggleDeepMode(fromParent = false) {
     } else {
       state.hideDeep = true;
       state.deepLockedByParent = true;
+      state.keepDeepOnLaunch = false;
     }
   } else {
     state.hideDeep = !state.hideDeep;
     if (!state.hideDeep) state.deepLockedByParent = false;
+  }
+  saveState();
+  applyDeepMode();
+}
+
+function toggleKeepDeepOnLaunch() {
+  state.keepDeepOnLaunch = !state.keepDeepOnLaunch;
+  if (state.keepDeepOnLaunch) {
+    state.deepLockedByParent = false;
+    state.hideDeep = false;
+  } else {
+    state.hideDeep = true;
   }
   saveState();
   applyDeepMode();
@@ -10149,7 +10181,7 @@ async function shareIlmihalApp() {
   const shareData = {
     title: "Dijital Şâfiî İlmihali – Küçük Müslüman'ın İlim Yolculuğu",
     text: "Ehl-i Sünnet çizgisinde, temel Şâfiî kaynaklarına göre hazırlanmış ücretsiz ve reklamsız Dijital Şâfiî İlmihali:",
-    url: "https://safii-dijital-ilmihal.pages.dev/"
+    url: "https://el-cezeri1.github.io/dijital-safii-ilmihali-kucuk-musluman/"
   };
   const btn = document.getElementById("btn-share-app");
   try {
