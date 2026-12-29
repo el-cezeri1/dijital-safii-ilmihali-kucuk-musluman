@@ -923,6 +923,18 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .secde-14-pill{background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;padding:5px 4px;border-radius:999px;font-size:0.75rem;font-weight:800;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .secde-14-pill.safii-hacc{background:#fef3c7;border-color:#fcd34d;color:#92400e;}
 @media (max-width:760px){.secde-14-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.secde-14-pill{font-size:0.8rem;padding:5px 8px;}}
+.subtabs.grid-5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
+.subtabs.grid-5 .subtab-btn{padding:10px 7px;font-size:0.82rem;}
+@media (max-width:760px){.subtabs.grid-5{grid-template-columns:repeat(2,minmax(0,1fr));}.subtabs.grid-5 .subtab-btn:last-child{grid-column:1 / -1;}}
+.temel5-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;align-items:stretch;}
+.temel5-bottom{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-top:11px;align-items:stretch;}
+.pusula-grid-9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;align-items:stretch;}
+.pusula-card{display:flex;flex-direction:column;height:100%;background:#ffffff;border:1.5px solid #cbd5e1;border-radius:14px;padding:12px 13px;box-shadow:0 3px 10px rgba(15,23,42,0.04);}
+.pusula-card p{margin:0;font-size:0.84rem;line-height:1.56;color:var(--text-body);}
+.pusula-verse{font-style:italic;font-weight:600;color:var(--text-dark);opacity:0.9;}
+.pusula-verse-src{font-style:normal;font-weight:700;opacity:0.78;font-size:0.8rem;}
+@media (max-width:920px){.pusula-grid-9{grid-template-columns:repeat(2,minmax(0,1fr));}.temel5-bottom{grid-template-columns:repeat(2,minmax(0,1fr));}.temel5-bottom .pusula-card:last-child{grid-column:1 / -1;}}
+@media (max-width:620px){.temel5-top,.temel5-bottom,.pusula-grid-9{grid-template-columns:1fr;}}
 </style>
 </head>
 <body>
@@ -1705,7 +1717,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div style="margin:0; padding:11px 14px; border-radius:12px; background:linear-gradient(135deg,#dbeafe,#fef9c3); border:1.8px solid #38bdf8; border-left:5px solid #0284c7; box-shadow:0 2px 8px rgba(14,165,233,0.10);">
 <p style="margin:0; font-size:0.89rem; font-weight:700; line-height:1.6; color:#0c4a6e;">🌟 <span style="color:#075985; background:rgba(255,255,255,0.75); padding:1px 6px; border-radius:6px; font-weight:900;">Melekler insanlar gibi değildir</span>; onlar Yüce Allah’ın <strong style="color:#0369a1;">nurdan</strong> yarattığı, gözle göremediğimiz, yemeyen, içmeyen, uyumayan ve hiç günah işlemeyen tertemiz varlıklardır. Çizgi filmlerde veya hikâye kitaplarında görülen kanatlı insan resimleri yalnızca hayal ürünüdür; gerçek melekleri hiçbir insanın çizimi anlatamaz.</p>
 </div>
-<p class="deep-only" style="margin:9px 0 0; padding-top:8px; border-top:1px dashed #38bdf8; font-size:0.84rem; line-height:1.54; color:#075985;"><strong>🌿 Derinleşen Bilgi (10–14 Yaş):</strong> İslam inancına göre meleklerde erkeklik veya dişilik (cinsiyet) yoktur; onlar insan doğasından tamamen farklı nurânî varlıklardır. Kur’an-ı Kerîm meleklere dişilik isnat edilmesini açıkça reddeder <em>(Zuhruf, 43/19)</em>. Bu yüzden filmlerde ve popüler kültürde meleklerin kız ya da kadın şeklinde gösterilmesi İslam inancına uygun olmayan hayal ürünü tasvirlerdir.</p>
+<p class="deep-only" style="margin:9px 0 0; padding-top:8px; border-top:1px dashed #38bdf8; font-size:0.84rem; line-height:1.54; color:#075985;"><strong>🌿 Derinleşen Bilgi (10–14 Yaş):</strong> İslam inancına göre meleklerde erkeklik veya dişilik (cinsiyet) yoktur; onlar insan doğasından tamamen farklı nurânî (nurdan yaratılmış) varlıklardır. Kur’an-ı Kerîm meleklere dişilik isnat edilmesini (yakıştırılmasını) açıkça reddeder <em>(Zuhruf, 43/19)</em>. Bu yüzden filmlerde ve popüler kültürde (günümüz medya ve eğlence dünyasında) meleklerin kız ya da kadın şeklinde gösterilmesi İslam inancına uygun olmayan hayal ürünü tasvirlerdir (çizim ve canlandırmalardır).</p>
 </div>
 </div>
 </div>
@@ -2353,7 +2365,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 </div>
 <div style="margin:12px 0 4px; padding:12px 15px; border-radius:14px; background:linear-gradient(145deg,#ffffff,#fffbeb); border:2px solid #fcd34d;">
-<div style="font-weight:900; color:#92400e; font-size:0.93rem; margin-bottom:4px;">✨ Biliyor musun? (Peygamberimizden (s.a.v.) Büyük Müjde!)</div>
+<div style="font-weight:900; color:#92400e; font-size:1.05rem; margin-bottom:5px; letter-spacing:0.01em;">✨ Biliyor musun? (Peygamberimizden (s.a.v.) Büyük Müjde!)</div>
 <p style="margin:0; font-size:0.87rem; font-weight:600; color:var(--text-body); line-height:1.55;">Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: <strong>“Kim ezanı işittiğinde bu duayı okursa, kıyamet gününde ona şefaatim helal (vâcip) olur.”</strong> (Buhârî, Ezân, 8) Her ezandan sonra bu kısa duayı okumayı alışkanlık hâline getirmek çok büyük bir kazançtır!</p>
 </div>
 <div style="text-align:center; margin-top:12px;">
@@ -2452,7 +2464,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 </div>
 <div class="info-callout" style="margin:0 0 14px; padding:11px 14px; background:linear-gradient(135deg,#ecfdf5,#fffbeb); border:1.5px solid #6ee7b7; border-left:5px solid #059669;">
-<p style="margin:0; font-size:0.86rem; font-weight:700; color:#065f46; line-height:1.55;">✨ <strong>Biliyor musun?</strong> Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
+<p style="margin:0; font-size:0.94rem; font-weight:700; color:#064e3b; line-height:1.62;">✨ <strong style="font-size:1.04rem; color:#92400e;">Biliyor musun?</strong> Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
 </div>
 <div class="table-wrap">
 <table class="prayer-table">
@@ -2744,7 +2756,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div style="font-size:0.88rem; font-weight:700; color:#78350f;">“Allah, kendisinden başka hiçbir ilah olmayandır; daima diridir (Hayy), her şeyi koruyup yönetendir (Kayyûm). O'nu ne uyuklama tutar ne uyku. Göklerde ve yerde ne varsa O'nundur. İzni olmadan katında kim şefaat edebilir? O, kullarının önlerindekini ve arkalarındakini bilir. O'nun dilediği kadarının dışında ilminden hiçbir şeyi kavrayamazlar. O'nun kürsüsü gökleri ve yeri kaplamıştır; onları koruyup gözetmek O'na zor gelmez. O, pek yücedir, pek büyüktür.”</div>
 </div>
 <div style="margin:8px 0 12px; padding:12px 15px; border-radius:14px; background:linear-gradient(145deg,#ffffff,#fffbeb); border:2px solid #fcd34d;">
-<div style="font-weight:900; color:#92400e; font-size:0.93rem; margin-bottom:4px;">✨ Biliyor musun? (Peygamberimizden (s.a.v.) Büyük Müjde!)</div>
+<div style="font-weight:900; color:#92400e; font-size:1.05rem; margin-bottom:5px; letter-spacing:0.01em;">✨ Biliyor musun? (Peygamberimizden (s.a.v.) Büyük Müjde!)</div>
 <p style="margin:0; font-size:0.87rem; font-weight:600; color:var(--text-body); line-height:1.52;">Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: <strong>“Kim her farz namazın ardından Âyetü'l-Kürsî'yi okursa, cennete girmesine yalnızca ömrünün tamamlanması (ölüm) engel olur.”</strong> <em>(Nesâî)</em><br/>Yani her farz namazdan sonra Âyetü'l-Kürsî okumayı güzel bir alışkanlık hâline getiren samimi bir Müslüman, Allah'ın izniyle bu büyük cennet müjdesine kavuşur!</p>
 </div>
 <div class="ezan-row">
@@ -2794,7 +2806,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div style="font-size:0.87rem; font-weight:700; color:#78350f;">“Rabbimiz! Bizi doğru yola ilettikten sonra kalplerimizi eğriltme; bize kendi katından bir rahmet bağışla. Şüphesiz sen çok bağışlayansın.”</div>
 </div>
 </div>
-<div style="margin-top:10px; padding:10px 13px; border-radius:12px; background:linear-gradient(145deg,#ffffff,#fffbeb); border:1.5px solid #fcd34d; font-size:0.85rem; font-weight:700; color:#78350f; line-height:1.55;">✨ <strong>Biliyor musun?</strong> Peygamber Efendimiz’in (s.a.v.) en çok okuduğu ve İslam âlimlerinin çocuklara küçük yaşta ezberlettiği bu 3 <strong>Rabbenâ</strong> duası; <strong>A</strong> ile dünya-ahiret iyiliğini, <strong>B</strong> ile anne-babamız ve bütün mü’minler için bağışlanmayı, <strong>C</strong> ile imanımızı ve kalbimizi korumayı öğretir. Ardından içimizden dua edip aşağıdaki <strong>Salât-ı Tüncînâ</strong> ve Fâtiha ile duamızı bitirebiliriz.</div>
+<div style="margin-top:13px; padding:13px 16px; border-radius:14px; background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 55%,#ecfdf5 100%); border:2px solid #f59e0b; box-shadow:0 5px 14px rgba(245,158,11,0.14);"><div style="font-size:1.06rem; font-weight:900; color:#92400e; margin-bottom:5px; letter-spacing:0.01em;">✨ Biliyor musun?</div><div style="font-size:0.94rem; font-weight:700; color:#451a03; line-height:1.62;">Peygamber Efendimiz’in (s.a.v.) en çok okuduğu ve İslam âlimlerinin çocuklara küçük yaşta ezberlettiği bu 3 <strong>Rabbenâ</strong> duası; <strong>A</strong> ile dünya-ahiret iyiliğini, <strong>B</strong> ile anne-babamız ve bütün mü’minler için bağışlanmayı, <strong>C</strong> ile imanımızı ve kalbimizi korumayı öğretir. Ardından içimizden dua edip aşağıdaki <strong>Salât-ı Tüncînâ</strong> ve Fâtiha ile duamızı bitirebiliriz.</div></div>
 </div>
 <div class="ezan-row special" style="margin-top:10px;">
 <div class="ezan-top"><span class="ezan-count">İsteğe Bağlı Kapanış</span><strong>Dua Salât-ı Tüncînâ ile de Bitirilebilir:</strong><span class="custom-audio-slot" style="margin-left:auto;" data-audio-key="salati_tuncina" data-audio-label="Salât-ı Tüncînâ"></span></div>
@@ -3054,7 +3066,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 </div>
 <div class="info-callout" style="margin:0 0 14px; padding:11px 14px; background:linear-gradient(135deg,#ecfdf5,#fffbeb); border:1.5px solid #6ee7b7; border-left:5px solid #059669;">
-<p style="margin:0; font-size:0.86rem; font-weight:700; color:#065f46; line-height:1.55;">✨ <strong>Biliyor musun?</strong> Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
+<p style="margin:0; font-size:0.94rem; font-weight:700; color:#064e3b; line-height:1.62;">✨ <strong style="font-size:1.04rem; color:#92400e;">Biliyor musun?</strong> Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
 </div>
 <div class="table-wrap" style="margin-bottom:16px;">
 <table class="prayer-table">
@@ -3285,11 +3297,12 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <span id="deeds-counter" class="badge badge-done">0 / 12 Görev</span>
 </div>
-<div class="subtabs grid-4">
+<div class="subtabs grid-5">
 <button class="subtab-btn active" onclick="switchSubtab('ahlak', 'gorev', this)"><span class="tab-num">1</span><span>🌻 Sünnet Görevleri</span></button>
 <button class="subtab-btn" onclick="switchSubtab('ahlak', 'adab', this)"><span class="tab-num">2</span><span>🤝 İslam Âdâbı</span></button>
 <button class="subtab-btn" onclick="switchSubtab('ahlak', 'huylar', this)"><span class="tab-num">3</span><span>⚖️ Güzel Huylar</span></button>
 <button class="subtab-btn" onclick="switchSubtab('ahlak', 'tovbe', this)"><span class="tab-num">4</span><span>🤍 Tövbe &amp; İstiğfar</span></button>
+<button class="subtab-btn" onclick="switchSubtab('ahlak', 'pusula', this)"><span class="tab-num">5</span><span>🧭 Hayat Pusulası</span></button>
 </div>
 <div id="ahlak-panel-gorev" class="subtab-panel active">
 <div id="good-deeds-list"></div>
@@ -3423,6 +3436,88 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="info-callout" style="margin:0; background:linear-gradient(145deg,#ecfdf5,#f0fdfa); border-color:#6ee7b7;">
 <p style="margin:0; font-size:0.87rem; font-weight:700; color:var(--emerald-900); line-height:1.52;">🕌 <strong>Tövbe Namazı (2 Rekât Sünnet):</strong> Peygamber Efendimiz (s.a.v.), bir hata işleyen kimsenin güzelce abdest alıp iki rekât namaz kılarak Allah'tan bağışlanma dilemesini tavsiye etmiştir (Ebû Dâvûd, 1521; Tirmizî, 406).</p>
+</div>
+</div>
+<div id="ahlak-panel-pusula" class="subtab-panel">
+<div style="margin-bottom:14px;">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+<h4 style="margin:0; font-size:1.08rem; font-weight:900; color:var(--emerald-900);">🏛️ Hayatın 5 Sarsılmaz Temeli</h4>
+<span class="badge badge-farz">7–14 Yaş • Her Müslümanın Temeli</span>
+</div>
+<div class="temel5-top">
+<div class="pusula-card" style="background:linear-gradient(145deg,#ffffff,#ecfdf5); border-color:#6ee7b7;">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">1</span><h4>Sarsılmaz Bir İman</h4></div>
+<p>Hayatın bütün fırtınalarına karşı bizi ayakta tutan en sağlam temel; Allah’a, meleklere, kitaplara, peygamberlere, ahirete ve kadere yürekten inanmaktır. İslam âlimlerinin vurguladığı gibi sağlam iman, kalbe güven ve cesaret verir, korku ve kararsızlığı dağıtır; zira Kur’an’da <span class="pusula-verse">“... Şunu iyi bilin ki kalpler ancak Allah’ı anmakla huzur bulur.”</span> <span class="pusula-verse-src">(Ra‘d, 13/28)</span> buyurulmuştur.</p>
+</div>
+<div class="pusula-card" style="background:linear-gradient(145deg,#ffffff,#f0f9ff); border-color:#7dd3fc;">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">2</span><h4>Başta Namaz Olmak Üzere Farz İbadetler</h4></div>
+<p>Günde beş vakit namaz, Rabbimizle kurduğumuz en canlı bağdır. Abdest, namaz, oruç ve diğer farz ibadetler günümüzü düzene sokar, irademizi (kendini kontrol etme gücümüzü) eğitir ve bize sorumluluk bilinci kazandırır; çünkü Rabbimiz <span class="pusula-verse">“... Şüphesiz namaz, hayâsızlıktan ve kötülükten alıkoyar ...”</span> <span class="pusula-verse-src">(Ankebût, 29/45)</span> buyurur.</p>
+</div>
+</div>
+<div class="temel5-bottom">
+<div class="pusula-card" style="background:linear-gradient(145deg,#ffffff,#fffbeb); border-color:#fcd34d;">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num gold">3</span><h4>Helal Lokma ve Temiz Kazanç</h4></div>
+<p>Helal (dinen uygun ve temiz) rızıkla beslenmek, duaların kabulüne ve kalbin arınmasına vesile olur. İslam âlimleri, alın teriyle kazanılan az ama temiz lokmanın şüpheli kazançtan çok daha bereketli olduğunu öğütler; nitekim Rabbimiz <span class="pusula-verse">“... Yeryüzündeki şeylerden helal ve temiz olarak yiyin ...”</span> <span class="pusula-verse-src">(Bakara, 2/168)</span> diye emreder.</p>
+</div>
+<div class="pusula-card" style="background:linear-gradient(145deg,#ffffff,#f5f3ff); border-color:#c4b5fd;">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num gold">4</span><h4>İyi ve Sâlih İnsanlarla Beraber Olmak</h4></div>
+<p>Sâlih (güzel ahlaklı ve dürüst) dostlar bize Allah’ı hatırlatır, zorluklarda omuz verir ve bizi iyilikte yarıştırır. Kötü alışkanlıklardan korunmanın en sağlam yolu güzel arkadaş çevresi kurmaktır; bu yüzden Kur’an <span class="pusula-verse">“Ey iman edenler! ... Doğru (sâdık) olanlarla beraber olun.”</span> <span class="pusula-verse-src">(Tevbe, 9/119)</span> buyurur.</p>
+</div>
+<div class="pusula-card" style="background:linear-gradient(145deg,#ffffff,#fff1f2); border-color:#fda4af;">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num gold">5</span><h4>Kul ve Kamu Hakkından Sakınmak</h4></div>
+<p>Bir kişinin hakkı kadar kamu (toplumun ortak) hakkı da kutsaldır. Okul sırasına zarar vermemek, parkları ve devlet malını korumak, ortak emek ile zamana saygı göstermek bu emanetin gereğidir; zira Kur’an <span class="pusula-verse">“... Allah size emanetleri ehline vermenizi emreder ...”</span> <span class="pusula-verse-src">(Nisâ, 4/58)</span> ölçüsünü koyar.</p>
+</div>
+</div>
+</div>
+
+<div class="deep-only" style="margin-top:18px; padding-top:16px; border-top:2px dashed #a7f3d0;">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:10px;">
+<h4 style="margin:0; font-size:1.08rem; font-weight:900; color:var(--emerald-900);">🧭 Gençler İçin 9 Kilit Pusula</h4>
+<span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span>
+</div>
+<p style="margin:0 0 12px; font-size:0.86rem; font-weight:600; color:var(--text-muted);">Bu 9 ilke, büyürken yönünü kaybetmeden sağlam bir karakter ve bilinçli bir Müslüman kimliği kurmana yardımcı olur:</p>
+<div class="pusula-grid-9">
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">1</span><h4>Amaç ve Hedef Belirlemek</h4></div>
+<p><strong>Rotasız gemiye rüzgâr yardım etmez.</strong> İnsanın hem dünyaya hem ahirete bakan yüksek bir <em>Gâye-i Hayâli</em> (ulaşmak istediği büyük hedefi) olmalıdır. İslam âlimlerinin tavsiye ettiği gibi gününü bu dengeyle planlayan genç vaktini boşa harcamaz; nitekim Rabbimiz <span class="pusula-verse">“... Herkes yarın (ahiret) için önceden ne hazırladığına baksın ...”</span> <span class="pusula-verse-src">(Haşr, 59/18)</span> buyurur.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">2</span><h4>Kendini Bilmek, Rabbini Bilmek</h4></div>
+<p>Bu; sıradan bir “iyi hissetme” arayışı değil, <strong>mizacını</strong> (yaratılış yapını), karakterini, gücünü ve yeteneklerini Rabbimizin bir emaneti olarak keşfedip en hayırlı alanda kullanmaktır. İrfan geleneğimizde “Kendini bilen, Rabbini bilir” esastır; Kur’an da <span class="pusula-verse">“İleride onlara hem ufuklarda hem kendi nefislerinde delillerimizi göstereceğiz ...”</span> <span class="pusula-verse-src">(Fussilet, 41/53)</span> der.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">3</span><h4>Rol Modeli İyi Seçmek</h4></div>
+<p><strong>Kimi takip ediyorsun?</strong> Sosyal medya fenomenleri geçici alkış ve beğeni peşinde olabilir; gerçek önder ise kalıcı ahlak, dürüstlük ve karakter sahibidir. Bizim en güzel örneğimiz (<em>Üsve-i Hasene</em>) Hz. Muhammed’dir (s.a.v.); çünkü Rabbimiz <span class="pusula-verse">“Andolsun, Allah’ın Resûlünde sizin için en güzel örnek vardır ...”</span> <span class="pusula-verse-src">(Ahzâb, 33/21)</span> buyurur.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">4</span><h4>Okumak: Satırları, Sadırları ve Kâinatı</h4></div>
+<p>Dinimizin ilk emri “Oku!”dur. Müslüman yalnızca kitap satırlarını değil; <strong>sadırları</strong> (insanların kalplerini ve hâllerini) ve Allah’ın sanat eseri olan kâinatı (evreni) idrak (derin kavrayış) ile, seçerek ve tefekkürle (derin düşünerek) okur; bu yolculuk <span class="pusula-verse">“Yaratan Rabbinin adıyla oku!”</span> <span class="pusula-verse-src">(Alak, 96/1)</span> emriyle başlar.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">5</span><h4>Seçici Olmak: Her Şeye Evet Dememek</h4></div>
+<p>Yediğini, içtiğini, dinlediğini, sevdiğini, takip ettiğini, arkadaşlarını ve dijital içeriklerini <strong>bilinçli bir filtreden</strong> geçir. İmam Gazâlî’nin belirttiği gibi kalbe giren her şey zamanla ahlaka dönüşür; Peygamberimiz (s.a.v.) de <span class="pusula-verse">“Kişi dostunun dini (yaşam tarzı) üzeredir; öyleyse kiminle dostluk ettiğine iyi baksın.”</span> <span class="pusula-verse-src">(Ebû Dâvûd, Edeb, 16; Tirmizî, Zühd, 45)</span> buyurur.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">6</span><h4>Sınırları Koymak: Hayır Diyebilmek</h4></div>
+<p>Trafik kuralları özgürlüğü kısıtlamaz, güvenle yolculuk sağlar. <em>Hudûdullâh</em> (Allah’ın sınırları), mahremiyet (özel alan) ve zaman sınırlarını korumak; kendini tanıyıp asla girmeyeceğin yanlış ortamları önceden bilmektir; zira Kur’an <span class="pusula-verse">“... İşte bunlar Allah’ın sınırlarıdır; sakın onlara yaklaşmayın ...”</span> <span class="pusula-verse-src">(Bakara, 2/187)</span> buyurur.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">7</span><h4>Yaptığımız İşi İyi Yapmak (İhsan)</h4></div>
+<p><strong>İhsan</strong>; okulda, meslek hayatında ve gündelik her işte “Allah beni görüyor” bilinciyle en kaliteli ve özenli işi yapmaktır. Liyakat (ehil olma) Müslümanın şanıdır; Allah güzeldir, güzeli sever ve Peygamberimiz (s.a.v.) <span class="pusula-verse">“Şüphesiz Allah her işte ihsanı (işi güzel ve sağlam yapmayı) emretmiştir ...”</span> <span class="pusula-verse-src">(Müslim, Sayd, 57)</span> buyurur.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">8</span><h4>Sevmek ve Sevilmek: Menfaatsiz Muhabbet</h4></div>
+<p>İnsan <strong>sosyal bir varlıktır</strong>; sevmek, sevilmek ve güvenilir bağlar kurmak hayatın ve ruh sağlığının temel ihtiyacıdır. Müslümanın sevgisi çıkar ilişkisine değil, Allah rızasına dayanan samimi kardeşliğe dayanır; nitekim hadiste <span class="pusula-verse">“İman etmedikçe cennete giremezsiniz, birbirinizi sevmedikçe de tam iman etmiş olmazsınız ...”</span> <span class="pusula-verse-src">(Müslim, Îmân, 93)</span> buyurulur.</p>
+</div>
+<div class="pusula-card">
+<div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">9</span><h4>Duyarlı Olmak ve Birlik Ruhu</h4></div>
+<p><strong>Nemelazımcı (bana neci) olmamak</strong>, Müslümanın sorumluluk bilincidir. Duyarsızlık toplumu soğuk, kırılgan ve yalnız kılar; merhamet ve aktif sorumluluk ise bizi tek vücut yapar; Peygamberimiz (s.a.v.) <span class="pusula-verse">“Mü’minler sevgi ve merhamette bir vücut gibidir; bir organ ağrısa bütün vücut ona katılır.”</span> <span class="pusula-verse-src">(Müslim, Birr, 66)</span> buyurmuştur.</p>
+</div>
+</div>
+<div style="margin-top:14px; padding:13px 16px; border-radius:14px; background:linear-gradient(135deg,#fffbeb,#ecfdf5); border:2px solid #fbbf24; text-align:center;">
+<div style="font-weight:900; color:#92400e; font-size:0.96rem; margin-bottom:4px;">✨ Bu hafta hayatında değiştireceğin veya başlayacağın tek somut adım ne olacak?</div>
+<p style="margin:0; font-size:0.84rem; font-weight:700; color:var(--emerald-900);">Büyük yolculuklar, bugün samimiyetle atılan küçük ve kararlı bir adımla başlar. Bir madde seç ve hemen uygula!</p>
+</div>
 </div>
 </div>
 </div>
@@ -3703,9 +3798,16 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="secde-14-pill">13. İnşikâk 84/21</span>
 <span class="secde-14-pill">14. Alak 96/19</span>
 </div>
-<div style="margin-top:11px; padding:10px 12px; border-radius:11px; background:#f0fdfa; border:1px solid #99f6e4; font-size:0.84rem; line-height:1.65; color:#065f46;">
-<div style="font-weight:900; margin-bottom:4px;">🤲 Secdede Okunması Müstehap Peygamber Duası:</div>
-<div><span class="arabic-inline" lang="ar">سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ</span><br><em>“Yüzüm; kendisini yaratan, şekillendiren, kudret ve kuvvetiyle kulağını ve gözünü açan Allah’a secde etti.” (Tirmizî, 580; Ebû Dâvûd, 1414)</em></div>
+<div style="margin-top:11px; padding:11px 13px; border-radius:11px; background:#f0fdfa; border:1px solid #99f6e4; font-size:0.84rem; line-height:1.65; color:#065f46;">
+<div style="font-weight:900; margin-bottom:6px;">🤲 Secdede Okunması Müstehap (yapılması güzel görülen) Peygamber Duaları:</div>
+<div style="margin-bottom:9px; padding-bottom:8px; border-bottom:1px dashed #99f6e4;">
+<div lang="ar" dir="rtl" style="font-family:'Noto Naskh Arabic',serif; font-size:1.32rem; line-height:1.95; color:#064e3b; text-align:right; font-weight:700;">١) سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ</div>
+<div style="margin-top:2px;"><em>“Yüzüm; kendisini yaratan, şekillendiren, kudret ve kuvvetiyle kulağını ve gözünü açan Allah’a secde etti.” (Tirmizî, 580; Ebû Dâvûd, 1414)</em></div>
+</div>
+<div>
+<div lang="ar" dir="rtl" style="font-family:'Noto Naskh Arabic',serif; font-size:1.32rem; line-height:1.95; color:#064e3b; text-align:right; font-weight:700;">٢) اللّٰهُمَّ اكْتُبْ لِي بِهَا عِنْدَكَ أَجْرًا، وَضَعْ عَنِّي بِهَا وِزْرًا، وَاجْعَلْهَا لِي عِنْدَكَ ذُخْرًا، وَتَقَبَّلْهَا مِنِّي كَمَا تَقَبَّلْتَهَا مِنْ عَبْدِكَ دَاوُدَ</div>
+<div style="margin-top:2px;"><em>“Allah’ım! Bu secde sebebiyle katında bana sevap yaz, benden günah yükünü indir, onu katında benim için bir azık (manevi birikim) kıl ve kulun Dâvûd’dan (a.s.) kabul buyurduğun gibi benden de kabul eyle.” (Tirmizî, 579; İbn Mâce, 1053)</em></div>
+</div>
 </div>
 <p style="margin:10px 0 0; font-size:0.84rem; line-height:1.6; color:var(--text-body);"><strong>⚖️ Mezhep İnceliği (14 Ayet &amp; Selâm Farkı):</strong> Şâfiî mezhebinde <strong>Hacc Sûresi'nde 2 secde ayeti</strong> (22/18 ve 22/77) bulunur; <strong>Sâd Sûresi 38/24</strong> ise tilâvet değil, <em>şükür secdesi</em> sayılır <em>(İmam Nevevî, el-Mecmû‘, 3/553)</em>. Hanefî mezhebinde Hacc 22/77 yerine Sâd 38/24 tilâvet secdesi sayıldığı için her iki mezhepte de toplam 14 yer vardır. Namaz dışında Şâfiî'de tilâvet secdesi sağa-sola selâm ile biter; Hanefî'de ise selâm verilmez ve secdeden kalkarken <span class="arabic-inline" lang="ar">… سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ</span> <em>(“… İşittik ve itaat ettik. Ey Rabbimiz! Bağışlamanı dileriz; dönüş yalnız sanadır.” — Bakara, 2/285)</em> okunması müstehap görülür.</p>
 </details>
@@ -4261,7 +4363,7 @@ const HOME_CATALOG = [
 { title: "Şâfiî'de Namaz ve Günlük Dualar", desc: "7 namaz + 8 günlük, okul ve bereket duası (15 dua) + ezber modu", emoji: "🤲", bg: "#ffe4e6", page: "yasam", topic: "dualar", cat: "yasam" },
 { title: "Zikirmatik & Tesbihat", desc: "33-33-33 tesbihat, Allâh (100) ve Salavât etkileşimli dijital tesbih", emoji: "📿", bg: "#d1fae5", page: "yasam", topic: "zikir", cat: "yasam" },
 { title: "Peygamberimiz (Siyer)", desc: "9 duraklı etkileşimli hayat yolculuğu ve ailesi", emoji: "💚", bg: "#d1fae5", page: "yasam", topic: "siyer", cat: "yasam", badgeId: "siyer" },
-{ title: "Güzel Ahlak & Âdâb", desc: "12 günlük sünnet görevi ve 12 temel İslam âdâbı", emoji: "🌻", bg: "#fef3c7", page: "yasam", topic: "ahlak", cat: "yasam", badgeId: "ahlak" },
+{ title: "Güzel Ahlak & Âdâb", desc: "12 sünnet görevi, 12 âdâb, güzel huylar, tövbe ve Hayat Pusulası", emoji: "🌻", bg: "#fef3c7", page: "yasam", topic: "ahlak", cat: "yasam", badgeId: "ahlak" },
 { title: "10 Büyük Sahâbe & Hanım Sahâbîler", desc: "Aşere-i Mübeşşere ve Örnek Hanım Sahâbîler", emoji: "⭐", bg: "#ffe4e6", page: "yasam", topic: "asere", cat: "yasam", badgeId: "asere" },
 { title: "Peygamber Kıssaları", desc: "Hz. Âdem (a.s.), Hz. Nûh (a.s.), Hz. Süleymân (a.s.), Hz. Yûsuf (a.s.), Hz. Muhammed (s.a.v.) — 25 peygamber kıssası", emoji: "📖", bg: "#d1fae5", page: "yasam", topic: "kissalar", cat: "yasam" },
 { title: "Mübarek Günler & Üç Aylar", desc: "Cuma, Kadir Gecesi, Bayramlar, Kandiller ve Hicrî–Mîlâdî Takvim", emoji: "🌙", bg: "#fef3c7", page: "yasam", topic: "gunler", cat: "yasam" },
@@ -8449,10 +8551,11 @@ document.getElementById("namaz-prev").disabled = namazStepIdx === 0;
 document.getElementById("namaz-prev").style.opacity = namazStepIdx === 0 ? "0.45" : "1";
 document.getElementById("namaz-next").textContent = namazStepIdx === NAMAZ_STEPS.length - 1 ? "Tekrar Baştan ↻" : "Sonraki →";
 }
-function goToNamazStep(idx) { stopSpeaking(); namazStepIdx = idx; renderNamazStep(); }
+function goToNamazStep(idx) { stopSpeaking(); namazStepIdx = idx; playScaledStepChime(namazStepIdx, NAMAZ_STEPS.length); renderNamazStep(); }
 function changeNamazStep(delta) {
 stopSpeaking();
 namazStepIdx = (namazStepIdx === NAMAZ_STEPS.length - 1 && delta > 0) ? 0 : Math.max(0, Math.min(NAMAZ_STEPS.length - 1, namazStepIdx + delta));
+playScaledStepChime(namazStepIdx, NAMAZ_STEPS.length);
 renderNamazStep();
 }
 /* =========================================================
@@ -8783,6 +8886,36 @@ notes.forEach((freq, i) => {
 });
 } catch (e) {}
 }
+function playScaledStepChime(stepIdx, totalSteps) {
+if (!uiSoundOn) return;
+try {
+const ctx = getAudioCtx();
+if (!ctx) return;
+if (ctx.state === "suspended") ctx.resume();
+const now = ctx.currentTime;
+const scale = [329.63, 392.00, 440.00, 493.88, 523.25, 587.33, 659.25, 783.99, 880.00];
+const ratio = totalSteps > 1 ? Math.max(0, Math.min(1, stepIdx / (totalSteps - 1))) : 0;
+const scaledIdx = Math.round(ratio * (scale.length - 1));
+const baseFreq = scale[scaledIdx];
+const notes = stepIdx === totalSteps - 1
+  ? [523.25, 659.25, 783.99, 1046.50]
+  : [baseFreq, baseFreq * 1.5];
+const spacing = Math.max(0.042, 0.058 - scaledIdx * 0.002);
+notes.forEach((freq, i) => {
+  const osc = ctx.createOscillator();
+  const g = ctx.createGain();
+  osc.type = i === 0 ? "triangle" : "sine";
+  osc.frequency.setValueAtTime(freq, now + i * spacing);
+  g.gain.setValueAtTime(0.001, now + i * spacing);
+  g.gain.linearRampToValueAtTime(i === 0 ? 0.14 : 0.085, now + i * spacing + 0.015);
+  g.gain.exponentialRampToValueAtTime(0.001, now + i * spacing + 0.36);
+  osc.connect(g);
+  g.connect(ctx.destination);
+  osc.start(now + i * spacing);
+  osc.stop(now + i * spacing + 0.38);
+});
+} catch (e) {}
+}
 function playSoftTabTap() {
 if (!uiSoundOn) return;
 try {
@@ -8861,14 +8994,14 @@ readBtn.className = isRead ? "btn btn-soft" : "btn btn-gold";
 }
 function goToSiyerStep(idx) {
 siyerStepIdx = idx;
-playSoftTabTap();
+playScaledStepChime(siyerStepIdx, SIYER_STEPS.length);
 renderSiyerJourney(); renderAhiretStep();
 }
 function changeSiyerStep(delta) {
-playSoftTabTap();
 siyerStepIdx = (siyerStepIdx === SIYER_STEPS.length - 1 && delta > 0)
 ? 0
 : Math.max(0, Math.min(SIYER_STEPS.length - 1, siyerStepIdx + delta));
+playScaledStepChime(siyerStepIdx, SIYER_STEPS.length);
 renderSiyerJourney(); renderAhiretStep();
 }
 function markSiyerRead() {
