@@ -6489,6 +6489,8 @@ function restartSiraGame() { siraRoundIdx = 0; initSiraRound(); }
 
 
 function openGlossaryModal() {
+window.__userInteracted = true;
+playSoftTabTap();
 const inp = document.getElementById("glossary-search");
 if (inp) { inp.value = ""; filterGlossary(""); }
 document.getElementById("glossary-backdrop").classList.add("open");
@@ -6497,6 +6499,8 @@ function closeGlossaryModal() {
 document.getElementById("glossary-backdrop").classList.remove("open");
 }
 function switchGlossaryTab(tab, btn) {
+window.__userInteracted = true;
+playSoftTabTap();
 document.getElementById("gl-tab-abbr").classList.toggle("active", tab === "abbr");
 document.getElementById("gl-tab-terms").classList.toggle("active", tab === "terms");
 document.getElementById("gl-panel-abbr").style.display = tab === "abbr" ? "grid" : "none";
@@ -6569,6 +6573,8 @@ if (qNorm) {
 }
 }
 function openParentModal() {
+window.__userInteracted = true;
+playSoftTabTap();
 const inp = document.getElementById("parent-math-input");
 const qEl = document.getElementById("parent-math-q");
 const hasPin = !!(state.parentPin && /^\d{4}$/.test(state.parentPin));
@@ -6838,6 +6844,10 @@ NAVİGASYON, KONU GEÇİŞİ & ALT SEKMELER
 ========================================================= */
 function navigateTo(pageId, optionalTopic = null) {
 stopAllAudio();
+window.__userInteracted = true;
+if (!optionalTopic) {
+playSoftTabTap();
+}
 document.querySelectorAll(".page-section").forEach(sec => {
 sec.classList.toggle("active", sec.id === `page-${pageId}`);
 });
@@ -6850,7 +6860,9 @@ openTopic(pageId, optionalTopic);
 window.scrollTo({ top: 0, behavior: "smooth" });
 }
 window.__userInteracted = false;
-window.addEventListener("pointerdown", () => { window.__userInteracted = true; }, { once: true });
+["pointerdown", "touchstart", "keydown"].forEach(ev => {
+window.addEventListener(ev, () => { window.__userInteracted = true; }, { once: true, capture: true });
+});
 function openTopic(pageId, topicKey) {
 stopSpeaking();
 if (window.__userInteracted) playSoftTabTap();
@@ -7503,6 +7515,8 @@ currentFactIdx = (currentFactIdx + 1) % DAILY_FACTS.length;
 document.getElementById("daily-fact-text").textContent = DAILY_FACTS[currentFactIdx];
 }
 function setHomeFilter(cat, btnEl) {
+window.__userInteracted = true;
+playSoftTabTap();
 homeFilterCat = cat;
 document.querySelectorAll("#home-filter-chips .filter-chip").forEach(c => c.classList.remove("active"));
 btnEl.classList.add("active");
@@ -7922,6 +7936,8 @@ function applyDeepMode() {
   if (document.getElementById("home-catalog-grid")) renderHomeCatalog(true);
 }
 function toggleDeepMode(fromParent = false) {
+  window.__userInteracted = true;
+  playSoftTabTap();
   if (!fromParent && state.hideDeep && state.deepLockedByParent) {
     openModal(
       "🔒",
@@ -8212,10 +8228,11 @@ document.getElementById("abdest-prev").disabled = abdestStepIdx === 0;
 document.getElementById("abdest-prev").style.opacity = abdestStepIdx === 0 ? "0.45" : "1";
 document.getElementById("abdest-next").textContent = abdestStepIdx === ABDEST_STEPS.length - 1 ? "Tekrar Baştan ↻" : "Sonraki →";
 }
-function goToAbdestStep(idx) { stopSpeaking(); abdestStepIdx = idx; renderAbdestStep(); }
+function goToAbdestStep(idx) { stopSpeaking(); abdestStepIdx = idx; playAbdestChime(abdestStepIdx); renderAbdestStep(); }
 function changeAbdestStep(delta) {
 stopSpeaking();
 abdestStepIdx = (abdestStepIdx === ABDEST_STEPS.length - 1 && delta > 0) ? 0 : Math.max(0, Math.min(ABDEST_STEPS.length - 1, abdestStepIdx + delta));
+playAbdestChime(abdestStepIdx);
 renderAbdestStep();
 }
 function renderAbdestGame() {
@@ -8591,6 +8608,35 @@ notes.forEach((freq, i) => {
 });
 } catch (e) {}
 }
+function playAbdestChime(stepIdx) {
+if (!uiSoundOn) return;
+try {
+const ctx = getAudioCtx();
+if (!ctx) return;
+if (ctx.state === "suspended") ctx.resume();
+const now = ctx.currentTime;
+const scale = [329.63, 392.00, 440.00, 493.88, 523.25, 587.33, 659.25, 783.99, 880.00];
+const safeIdx = Math.max(0, Math.min(scale.length - 1, stepIdx));
+const baseFreq = scale[safeIdx];
+const notes = stepIdx === ABDEST_STEPS.length - 1
+  ? [523.25, 659.25, 783.99, 1046.50]
+  : [baseFreq, baseFreq * 1.5];
+const spacing = Math.max(0.042, 0.058 - safeIdx * 0.002);
+notes.forEach((freq, i) => {
+  const osc = ctx.createOscillator();
+  const g = ctx.createGain();
+  osc.type = i === 0 ? "triangle" : "sine";
+  osc.frequency.setValueAtTime(freq, now + i * spacing);
+  g.gain.setValueAtTime(0.001, now + i * spacing);
+  g.gain.linearRampToValueAtTime(i === 0 ? 0.15 : 0.09, now + i * spacing + 0.015);
+  g.gain.exponentialRampToValueAtTime(0.001, now + i * spacing + 0.38);
+  osc.connect(g);
+  g.connect(ctx.destination);
+  osc.start(now + i * spacing);
+  osc.stop(now + i * spacing + 0.40);
+});
+} catch (e) {}
+}
 function playSoftTabTap() {
 if (!uiSoundOn) return;
 try {
@@ -8693,6 +8739,8 @@ showToast("Bu durağı zaten okudun! Sonraki durağa geçebilirsin 💚");
 renderSiyerJourney(); renderAhiretStep();
 }
 function toggleFullscreen() {
+window.__userInteracted = true;
+playSoftTabTap();
 const el = document.documentElement;
 const isFs = !!(document.fullscreenElement || document.webkitFullscreenElement);
 try {
@@ -10038,6 +10086,8 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || location.
 }
 
 function openTocModal() {
+  window.__userInteracted = true;
+  playSoftTabTap();
   renderTocModal();
   const el = document.getElementById("toc-modal-backdrop");
   if (el) el.classList.add("open");
@@ -10158,9 +10208,13 @@ function applyFontScale(pct) {
   try { localStorage.setItem(FONT_SCALE_KEY, String(currentFontScale)); } catch (e) {}
 }
 function adjustFontSize(step) {
+  window.__userInteracted = true;
+  playSoftTabTap();
   applyFontScale(currentFontScale + step * 10);
 }
 function resetFontSize() {
+  window.__userInteracted = true;
+  playSoftTabTap();
   applyFontScale(100);
 }
 function applyAudioRecVisibility(show) {
