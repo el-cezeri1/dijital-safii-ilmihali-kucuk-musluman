@@ -1,4 +1,4 @@
-const CACHE_NAME = "safii-dijital-ilmihal-v199";
+const CACHE_NAME = "safii-dijital-ilmihal-v201";
 const PRECACHE_URLS = [
   "./",
   "./manifest.webmanifest",
