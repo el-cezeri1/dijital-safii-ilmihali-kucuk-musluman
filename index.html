@@ -920,8 +920,8 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .hb-fb{font-size:0.8rem;font-weight:800;text-align:center;min-height:22px;color:#065f46;}
 
 .secde-14-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px;}
-.secde-14-pill{background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;padding:5px 4px;border-radius:999px;font-size:0.75rem;font-weight:800;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.secde-14-pill.safii-hacc{background:#fef3c7;border-color:#fcd34d;color:#92400e;}
+.secde-14-pill{background:linear-gradient(135deg,#d1fae5,#a7f3d0);border:1.5px solid #10b981;color:#064e3b;padding:5px 5px;border-radius:999px;font-size:0.75rem;font-weight:800;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 5px rgba(5,150,105,0.12);}
+.secde-14-pill.safii-hacc{background:linear-gradient(135deg,#fde68a,#fcd34d);border:1.5px solid #d97706;color:#78350f;box-shadow:0 2px 6px rgba(217,119,6,0.18);}
 @media (max-width:760px){.secde-14-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.secde-14-pill{font-size:0.8rem;padding:5px 8px;}}
 .subtabs.grid-5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;}
 .subtabs.grid-5 .subtab-btn{padding:10px 7px;font-size:0.82rem;}
@@ -1023,7 +1023,9 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .star-pill{border:1.8px solid #99f6e4;background:#ffffff;color:#0f766e;font-family:inherit;font-size:0.81rem;font-weight:800;padding:8px 7px;border-radius:13px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;transition:all 0.18s ease;box-shadow:0 2px 7px rgba(15,23,42,0.05);}
 .star-pill:hover{border-color:#0d9488;background:#f0fdfa;transform:translateY(-2px);}
 .star-pill.active{background:linear-gradient(135deg,#0d9488,#059669);border-color:#065f46;color:#ffffff;box-shadow:0 5px 14px rgba(5,150,105,0.28);transform:translateY(-2px);}
-.star-pill-num{font-size:0.72rem;opacity:0.88;font-weight:900;}
+.star-pill-num{font-size:0.71rem;opacity:0.88;font-weight:900;}
+.star-pill-name{font-size:0.80rem;font-weight:800;line-height:1.22;white-space:nowrap;}
+.star-pill-rha{font-size:0.69rem;opacity:0.84;font-weight:800;line-height:1.1;}
 .star-card{background:rgba(255,255,255,0.96);border:1.8px solid #fcd34d;border-left:5px solid #f59e0b;border-radius:14px;padding:13px 15px;box-shadow:0 4px 12px rgba(217,119,6,0.09);}
 .star-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
 .star-card-name{font-size:1.01rem;font-weight:900;color:#065f46;}
@@ -1032,6 +1034,31 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 body.hide-deep-mode .star-deep-badge{display:none !important;}
 body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .star-card-msg{margin:0;font-size:0.94rem;line-height:1.62;color:#1e293b;font-weight:600;}
+
+
+/* === v204: Peygamberlerin 5 Temel Özelliği — Etkileşimli 6. Kart === */
+.prophet-quiz-card{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;height:100%;background:#F0FDF9;border:1.5px dashed #14b8a6;border-radius:16px;padding:14px 15px;box-shadow:0 4px 14px rgba(20,184,166,0.10);transition:border-color 0.2s ease,box-shadow 0.2s ease;}
+.prophet-quiz-card.pq-celebrate{border-color:#059669;box-shadow:0 6px 20px rgba(5,150,105,0.22);}
+.pq-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;}
+.pq-title-wrap{display:flex;align-items:center;gap:7px;min-width:0;}
+.pq-icon-badge{width:28px;height:28px;border-radius:9px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0d9488,#059669);color:#ffffff;font-size:0.95rem;box-shadow:0 2px 6px rgba(5,150,105,0.22);}
+.pq-title{margin:0;font-size:0.95rem;font-weight:900;color:#065f46;line-height:1.28;}
+.pq-next-btn{border:1.4px solid #5eead4;background:#ffffff;color:#0f766e;font-family:inherit;font-size:0.74rem;font-weight:800;padding:4px 9px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:all 0.16s ease;flex-shrink:0;}
+.pq-next-btn:hover{background:#ccfbf1;border-color:#0d9488;transform:translateY(-1px);}
+.pq-prompt{margin:0 0 10px;font-size:0.86rem;line-height:1.52;color:#1e293b;font-weight:700;}
+.pq-options{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;}
+.pq-options.pq-deep-opts{flex-direction:column;}
+.pq-opt-btn{border:1.5px solid #99f6e4;background:#ffffff;color:#0f766e;font-family:inherit;font-size:0.81rem;font-weight:800;padding:6px 12px;border-radius:999px;cursor:pointer;transition:all 0.16s ease;text-align:center;}
+.pq-options.pq-deep-opts .pq-opt-btn{border-radius:11px;text-align:left;padding:7px 11px;line-height:1.38;font-size:0.80rem;}
+.pq-opt-btn:hover{background:#ecfdf5;border-color:#0d9488;transform:translateY(-1px);}
+.pq-opt-btn.correct{background:linear-gradient(135deg,#059669,#10b981);border-color:#047857;color:#ffffff;box-shadow:0 3px 10px rgba(5,150,105,0.25);}
+.pq-opt-btn.wrong{background:#fff7ed;border-color:#fb923c;color:#9a3412;}
+.pq-feedback{margin-top:6px;padding:7px 10px;border-radius:10px;font-size:0.80rem;line-height:1.45;font-weight:700;display:none;}
+.pq-feedback.show{display:block;}
+.pq-feedback.ok{background:#dcfce7;border:1px solid #4ade80;color:#14532d;}
+.pq-feedback.try{background:#fef3c7;border:1px solid #fbbf24;color:#92400e;}
+.pq-sparkle{position:absolute;pointer-events:none;font-size:1rem;animation:pqPop 0.9s ease-out forwards;z-index:4;}
+@keyframes pqPop{0%{opacity:1;transform:translate(0,0) scale(0.7);}100%{opacity:0;transform:translate(var(--tx,0px),var(--ty,-36px)) scale(1.25);}}
 
 </style>
 </head>
@@ -1815,7 +1842,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 <div class="mujde-body">
 <div class="mujde-title">✨ 99 İsim, Sonsuz Bir Müjde!</div>
-<p class="mujde-text">Hz. Peygamber (s.a.v.) şöyle buyurmuştur: <span class="pusula-verse">“Allah’ın yüzden bir eksik, doksan dokuz ismi vardır. Kim bunları sayarsa cennete girer.”</span> <span class="pusula-verse-src">(Buhârî, Şürût, 18)</span> Buradaki “saymak” sadece isimleri peş peşe söylemek değil; Allah’ın <strong>el-Latîf</strong> olduğunu bilip insanlara nazik davranmak, <strong>el-Habîr</strong> olduğunu bilip her yerde iyilik yapmak, <strong>er-Rahîm</strong> olduğunu hatırlayıp tüm canlılara merhamet etmek, <strong>el-Kerîm</strong> olduğunu bilip cömertçe paylaşmak ve <strong>eş-Şekûr</strong> olduğunu bilip nimetlere gönülden şükretmektir. Her gün bu güzel isimlerden birini anlamıyla hatırlayıp hayatına taşıdığında kalbin nurlanır ve Rabbine yakınlığın artar. Yolun açık olsun!</p>
+<p class="mujde-text">Hz. Peygamber (s.a.v.) şöyle buyurmuştur: <span class="pusula-verse">“Allah’ın yüzden bir eksik, doksan dokuz ismi vardır. Kim bunları sayarsa cennete girer.”</span> <span class="pusula-verse-src">(Buhârî, Şürût, 18)</span> Buradaki “saymak” yalnızca isimleri ezbere söylemek değil; Allah’ın <strong>er-Rahîm</strong> olduğunu bilip tüm canlılara merhamet etmek, <strong>el-Latîf</strong> olduğunu hatırlayıp insanlara nazik davranmak ve <strong>eş-Şekûr</strong> olduğunu bilip nimetlere gönülden şükretmektir. Her gün bu güzel isimlerden birini anlamıyla hatırlayıp hayatına taşıdığında kalbin nurlanır ve Rabbine yakınlığın artar; yolun açık olsun!</p>
 </div>
 </div>
 <div style="text-align:center; margin-top:16px;"><button class="btn btn-gold" onclick="completeModule('esma99', 'Esmâü\'l-Hüsnâ Kâşifi', 25)">⭐ 99 Esmâü'l-Hüsnâ'yı Keşfettim (+25 Yıldız)</button></div>
@@ -3226,14 +3253,14 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="star-basic-badge">🏅 7–10 Yaş • İlim Kahramanları</span>
 <span class="star-deep-badge">🌿 10–14 Yaş • Müceddid (İlmi Canlandıran Âlimler)</span>
 </div>
-<p class="stars-intro">🌟 <strong>İlim Bayrağı Hiç Yere Düşmedi!</strong> İmam Şâfiî ve İmam Eş‘arî’nin yaktığı bu bilgi meşalesini, her yüzyılda Şâfiî ve Eş‘arî çizgisine hizmet eden yeni bir büyük âlim devraldı. Tanımak için yıldızlara dokun!</p>
+<p class="stars-intro">🌟 <strong>İlim Bayrağı Hiç Yere Düşmedi!</strong> Hanefî, Mâlikî, Şâfiî ve Hanbelî mezhepleri ile Mâturîdî ve Eş‘arî geleneğinin omuz omuza büyüttüğü ortak Ehl-i Sünnet mirasımızda, İmam Şâfiî (rh.a.) ve İmam Eş‘arî’nin (rh.a.) yaktığı ilim meşalesini her yüzyılda büyük âlimler devraldı. Bu çizginin öncü yıldızlarını tanımak için dokun!</p>
 <div class="stars-pills" role="tablist" aria-label="Asrın Yıldızları">
-<button type="button" class="star-pill active" data-star="0" onclick="selectAsrinYildizi(0)"><span class="star-pill-num">⭐ 1. Yıldız</span><span>İmam Şâfiî</span></button>
-<button type="button" class="star-pill" data-star="1" onclick="selectAsrinYildizi(1)"><span class="star-pill-num">⭐ 2. Yıldız</span><span>İmam Eş‘arî</span></button>
-<button type="button" class="star-pill" data-star="2" onclick="selectAsrinYildizi(2)"><span class="star-pill-num">⭐ 3. Yıldız</span><span>İmam Bâkıllânî</span></button>
-<button type="button" class="star-pill" data-star="3" onclick="selectAsrinYildizi(3)"><span class="star-pill-num">⭐ 4. Yıldız</span><span>İmam Gazzâlî</span></button>
-<button type="button" class="star-pill" data-star="4" onclick="selectAsrinYildizi(4)"><span class="star-pill-num">⭐ 5. Yıldız</span><span>Fahreddin er-Râzî</span></button>
-<button type="button" class="star-pill" data-star="5" onclick="selectAsrinYildizi(5)"><span class="star-pill-num">⭐ 6. Yıldız</span><span>İmam Nevevî</span></button>
+<button type="button" class="star-pill active" data-star="0" onclick="selectAsrinYildizi(0)"><span class="star-pill-num">⭐ 1. Yıldız</span><span class="star-pill-name">İmam Şâfiî</span><span class="star-pill-rha">(rh.a.)</span></button>
+<button type="button" class="star-pill" data-star="1" onclick="selectAsrinYildizi(1)"><span class="star-pill-num">⭐ 2. Yıldız</span><span class="star-pill-name">İmam Eş‘arî</span><span class="star-pill-rha">(rh.a.)</span></button>
+<button type="button" class="star-pill" data-star="2" onclick="selectAsrinYildizi(2)"><span class="star-pill-num">⭐ 3. Yıldız</span><span class="star-pill-name">İmam Bâkıllânî</span><span class="star-pill-rha">(rh.a.)</span></button>
+<button type="button" class="star-pill" data-star="3" onclick="selectAsrinYildizi(3)"><span class="star-pill-num">⭐ 4. Yıldız</span><span class="star-pill-name">İmam Gazâlî</span><span class="star-pill-rha">(rh.a.)</span></button>
+<button type="button" class="star-pill" data-star="4" onclick="selectAsrinYildizi(4)"><span class="star-pill-num">⭐ 5. Yıldız</span><span class="star-pill-name">Fahreddin er-Râzî</span><span class="star-pill-rha">(rh.a.)</span></button>
+<button type="button" class="star-pill" data-star="5" onclick="selectAsrinYildizi(5)"><span class="star-pill-num">⭐ 6. Yıldız</span><span class="star-pill-name">İmam Nevevî</span><span class="star-pill-rha">(rh.a.)</span></button>
 </div>
 <div class="star-card" id="asrin-yildizi-card">
 <div class="star-card-top">
@@ -4001,8 +4028,8 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <p style="margin:0; font-size:0.85rem; line-height:1.6;">Şâfiî mezhebine göre Kur'an-ı Kerim'de tam <strong>14 yerde</strong> tilâvet secdesi ayeti vardır. Mushaflarda bu ayetlerin kenarında özel <span class="arabic-inline arabic-nowrap" lang="ar">سجدة</span> işareti yer alır. Secde ayetinin ardından araya uzun zaman girmeden secde yapılır; abdestsizlik gibi bir özürle hemen yapılamazsa 4 kez <span class="arabic-inline" lang="ar">سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ</span> okunması güzel görülür.</p>
 </div>
 </div>
-<details class="deep-only" style="margin-top:12px; border:1.5px solid #99f6e4; border-radius:13px; background:#ffffff; padding:11px 14px;">
-<summary style="cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; font-weight:900; color:#0f766e; font-size:0.9rem;">
+<details class="deep-only" style="margin-top:14px; border:2.2px solid #14b8a6; border-top:4.5px solid #0ea5e9; border-left:5px solid #059669; border-radius:16px; background:linear-gradient(145deg,#ffffff 0%,#f0fdfa 52%,#f0f9ff 100%); box-shadow:0 7px 20px rgba(13,148,136,0.13); padding:13px 15px;">
+<summary style="cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; font-weight:900; color:#065f46; font-size:0.93rem;">
 <span>📖 Şâfiî Mezhebine Göre 14 Secde Ayeti, Secde Duası &amp; Mezhep Farkı (Aç / Kapat)</span>
 <span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span>
 </summary>
@@ -4022,9 +4049,9 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="secde-14-pill">13. İnşikâk 84/21</span>
 <span class="secde-14-pill">14. Alak 96/19</span>
 </div>
-<div style="margin-top:11px; padding:12px 14px; border-radius:12px; background:linear-gradient(135deg,#f0f9ff,#eff6ff); border:1.5px solid #7dd3fc; font-size:0.84rem; line-height:1.65; color:#0c4a6e;">
-<div style="font-weight:900; color:#075985; margin-bottom:6px;">🤲 Secdede Okunması Müstehap (yapılması güzel görülen) Peygamber Duaları:</div>
-<div style="margin-bottom:9px; padding-bottom:8px; border-bottom:1px dashed #bae6fd;">
+<div style="margin-top:12px; padding:13px 15px; border-radius:13px; background:linear-gradient(135deg,#e0f2fe 0%,#dbeafe 55%,#cffafe 100%); border:2px solid #0284c7; border-left:5px solid #0369a1; box-shadow:0 5px 15px rgba(2,132,199,0.14); font-size:0.85rem; line-height:1.65; color:#0c4a6e;">
+<div style="font-weight:900; color:#0369a1; margin-bottom:7px;">🤲 Secdede Okunması Müstehap (yapılması güzel görülen) Peygamber Duaları:</div>
+<div style="margin-bottom:10px; padding-bottom:9px; border-bottom:1.5px dashed #38bdf8;">
 <div lang="ar" dir="rtl" style="font-family:'Amiri','Noto Naskh Arabic',serif; font-size:1.12rem; line-height:1.92; color:#064e3b; text-align:right; font-weight:700; word-spacing:2px;">١) سَجَدَ وَجْهِيَ لِلَّذِي خَلَقَهُ وَصَوَّرَهُ وَشَقَّ سَمْعَهُ وَبَصَرَهُ بِحَوْلِهِ وَقُوَّتِهِ</div>
 <div style="margin-top:2px;"><em>“Yüzüm; kendisini yaratan, şekillendiren, kudret ve kuvvetiyle kulağını ve gözünü açan Allah’a secde etti.” (Tirmizî, 580; Ebû Dâvûd, 1414)</em></div>
 </div>
@@ -4365,18 +4392,18 @@ Hz. Süleyman (a.s.) Mescid-i Aksâ’yı inşa edince, <span class="pusula-vers
 </div>
 </div>
 <div class="topic-pills" id="pills-oyun">
-<button class="topic-pill active" data-topic="quiz" onclick="openTopic('oyun','quiz')">🏆 Büyük Yarışma (160 Soru)</button>
+<button class="topic-pill active" data-topic="quiz" onclick="openTopic('oyun','quiz')">🏆 Büyük Yarışma (200 Soru)</button>
 <button class="topic-pill" data-topic="match" onclick="openTopic('oyun','match')">🧩 Eşleştirme (10 Tur)</button>
 <button class="topic-pill" data-topic="abdest-oyun" onclick="openTopic('oyun','abdest-oyun')">💧 Abdesti Ne Bozar? (16)</button>
 <button class="topic-pill" data-topic="farz-oyun" onclick="openTopic('oyun','farz-oyun')">🎯 Farz mı, Sünnet mi? (24)</button>
-<button class="topic-pill" data-topic="sira-oyun" onclick="openTopic('oyun','sira-oyun')">🔢 Sıraya Diz (8 Tur)</button>
+<button class="topic-pill" data-topic="sira-oyun" onclick="openTopic('oyun','sira-oyun')">🔢 Sıraya Diz (10 Tur)</button>
 </div>
 <div id="topic-oyun-quiz" class="topic-panel active">
 <div class="qm-bar" id="quiz-mode-bar" role="tablist" aria-label="Bilgi Yarışması Modları">
 <button type="button" class="qm-btn active" data-qmode="solo" onclick="switchQuizMode('solo')">
 <span class="qm-ico">🎯</span>
 <span class="qm-title">Tek Kişilik</span>
-<span class="qm-sub">10–50 veya tüm havuz (80/160 soru)</span>
+<span class="qm-sub">10–100 veya tüm havuz (100/200 soru)</span>
 </button>
 <button type="button" class="qm-btn" data-qmode="duel" onclick="switchQuizMode('duel')">
 <span class="qm-ico">👨‍👩‍👧‍👦</span>
@@ -6073,6 +6100,47 @@ const QUIZ_QUESTIONS = [
 {"q": "Namaz kılınan her yer 'mescid' iken genellikle Cuma ve bayram namazlarının da kılındığı büyük mabetlere ne denir?", "options": ["Cami ('toplayan, bir araya getiren')", "Mîkât", "Rükün", "Harem"], "answer": 0, "explain": "Mescid 'secde edilen yer', Cami ise 'insanları bir araya toplayan' anlamına gelir.", "deep": true},
 {"q": "Şâfiî mezhebinde zekâtın farz olması için temel ihtiyaçlar dışında nisap miktarı mala ne kadar süre sahip olunmalıdır?", "options": ["1 ay", "6 ay", "1 hicrî yıl (havelân-ı havl)", "5 yıl"], "answer": 2, "explain": "Nisap miktarı (85 gr altın değerinde) mala 1 hicrî yıl sahip olan Müslüman zekâtını (genellikle 1/40 yani %2,5) verir.", "deep": true},
 {"q": "Şâfiî mezhebinde 'Tesbih Namazı' kaç rekât olarak kılınır ve toplam kaç tesbih okunur?", "options": ["2 rekât • 100 tesbih", "4 rekât • 300 tesbih", "6 rekât • 200 tesbih", "8 rekât • 400 tesbih"], "answer": 1, "explain": "Tesbih namazı 4 rekâttır ve her rekâtta 75 olmak üzere toplam 300 kez tesbih okunur; Şâfiî'de ikişer rekâtta selamla kılmak da efdaldir.", "deep": true}
+,
+{"q": "Hayatın 5 Sarsılmaz Temeli bir zincirin halkaları gibidir. Her şeyin başı olan ilk halka hangisidir?", "options": ["Sarsılmaz bir iman", "Çok mal biriktirmek", "Sadece hızlı okumak", "Hiç konuşmamak"], "answer": 0, "explain": "Her şeyin başı sarsılmaz bir imandır; sağlam inanç olmadan diğer amellerin temeli oluşmaz."},
+{"q": "Müslümanların ilk kıblesi olan ve Kudüs’te bulunan kutsal mescid hangisidir?", "options": ["Mescid-i Kubâ", "Mescid-i Aksâ", "Mescid-i Kıbleteyn", "Ayasofya Camii"], "answer": 1, "explain": "Peygamber Efendimiz (s.a.v.) ve sahâbîler uzun süre namazlarını ilk kıblemiz olan Mescid-i Aksâ’ya yönelerek kılmıştır."},
+{"q": "Allah’ın güzel isimlerinden ‘el-Latîf’ ismi bize insanlara karşı nasıl davranmamızı hatırlatır?", "options": ["Sert ve kırıcı davranmayı", "Nazik, ince ve kibar davranmayı", "Sadece kendimizi düşünmeyi", "Kimseyle konuşmamayı"], "answer": 1, "explain": "el-Latîf, lütfu ve inceliği sonsuz olan demektir; bunu bilen Müslüman herkese nazik ve kibar davranır."},
+{"q": "Allah’ın güzel isimlerinden ‘eş-Şekûr’ ismini hatırlayan bir çocuk nimetler karşısında nasıl davranır?", "options": ["Nimetleri beğenmez", "Gönülden şükreder ve israf etmez", "Hiç paylaşmaz", "Şükretmeyi erteler"], "answer": 1, "explain": "eş-Şekûr ismini bilen Müslüman, Allah’ın verdiği bütün nimetlere gönülden şükreder ve onları korur."},
+{"q": "Peygamberlerin her zaman doğru söyleyip asla yalan söylememesi özelliğine ne ad verilir?", "options": ["Emânet", "Sıdk", "Fetânet", "Teblîğ"], "answer": 1, "explain": "Sıdk, doğruluk demektir. Bütün peygamberler hayatları boyunca yalnızca doğruyu söylemiştir."},
+{"q": "Peygamberlerin son derece güvenilir olup emanete asla hıyanet etmemesi özelliğine ne ad verilir?", "options": ["Emânet", "İsmet", "Fetânet", "Teblîğ"], "answer": 0, "explain": "Emânet, güvenilirlik demektir; Peygamber Efendimiz (s.a.v.) bu yüzden ‘Muhammedü’l-Emîn’ diye anılmıştır."},
+{"q": "Camiye girdiğimizde ibadet edenleri rahatsız etmemek için nasıl davranmalıyız?", "options": ["Koşup yüksek sesle bağırmalıyız", "Sessiz, sakin ve saygılı olmalıyız", "Oyun açıp sesini sonuna kadar açmalıyız", "Safların arasından koşmalıyız"], "answer": 1, "explain": "Cami Allah’ın evidir; orada sessiz, düzenli ve ibadet edenlere saygılı davranmak güzel ahlaktandır."},
+{"q": "Ramazan ayında küçük çocukların oruca alışması için öğlene kadar tuttukları alıştırma orucuna ne denir?", "options": ["Kaza orucu", "Tekne orucu", "Adak orucu", "Sefer orucu"], "answer": 1, "explain": "Tekne orucu, çocukları sevdirerek oruca alıştıran güzel bir Ramazan geleneğidir."},
+{"q": "İslam’a göre yemek yerken uymamız gereken güzel adablardan biri hangisidir?", "options": ["Ayakta hızlıca yemek", "Besmele çekip sağ elle kendi önümüzden yemek", "Yemeği beğenmeyip kusur bulmak", "Ellerimizi yıkamadan sofraya oturmak"], "answer": 1, "explain": "Yemekten önce elleri yıkamak, Besmele çekmek, sağ elle önünden yemek ve sonunda şükretmek Peygamberimizin (s.a.v.) sünnetidir."},
+{"q": "İki Müslüman karşılaştığında aralarındaki sevgi ve kardeşliği artıran en güzel başlangıç nedir?", "options": ["Görmezden gelmek", "Güler yüzle selamlaşmak", "Sadece kaş çatmak", "Arkasını dönmek"], "answer": 1, "explain": "Güler yüzle selam vermek kalpleri ısındırır ve Müslümanlar arasındaki sevgiyi güçlendirir."},
+{"q": "Abdest alırken veya el yıkarken musluğu gereğinden fazla açık bırakmamak hangi güzel davranışa örnektir?", "options": ["Cimrilik", "İsraftan kaçınmak", "Tembellik", "Unutkanlık"], "answer": 1, "explain": "Su çok kıymetli bir nimettir; abdest alırken bile suyu ölçülü kullanmak ve israftan kaçınmak gerekir."},
+{"q": "İslam’da komşuluk hakkıyla ilgili en doğru davranış hangisidir?", "options": ["Gürültü yapıp komşuyu rahatsız etmek", "Komşuya güler yüzlü, saygılı ve yardımsever olmak", "Komşunun selamını almamak", "Çöpleri komşunun kapısına bırakmak"], "answer": 1, "explain": "Peygamber Efendimiz (s.a.v.) komşuya eziyet etmemeyi ve ona ikramda bulunmayı imanın güzelliğinden saymıştır."},
+{"q": "Sokaktaki kedi, kuş ve diğer canlılara su ve yiyecek verip şefkat göstermek dinimizde nasıl değerlendirilir?", "options": ["Boş bir iş sayılır", "Sevap ve sadaka kazandıran güzel bir iyiliktir", "Sadece yazın yapılır", "Yasaktır"], "answer": 1, "explain": "Her canlıya merhamet etmek ve iyilik yapmak İslam’da büyük sevap ve sadaka vesilesidir."},
+{"q": "Kur’an-ı Kerîm’in indirilmeye başlandığı, bin aydan daha hayırlı olduğu bildirilen mübarek gece hangisidir?", "options": ["Kadir Gecesi", "Yılbaşı gecesi", "Sıradan bir pazartesi gecesi", "Bayramın son gecesi"], "answer": 0, "explain": "Kadir Gecesi Ramazan ayının içindedir ve Kur’an-ı Kerîm bu mübarek gecede indirilmeye başlanmıştır."},
+{"q": "Müslümanların namazda yöneldiği Kâbe-i Muazzama hangi kutsal şehirde bulunur?", "options": ["Medine", "Mekke", "Kudüs", "Şam"], "answer": 1, "explain": "Kâbe, Mekke-i Mükerreme’deki Mescid-i Harâm’ın merkezinde yer alır."},
+{"q": "Peygamber Efendimiz (s.a.v.) hangi şehirden hangi şehre hicret etmiştir?", "options": ["Medine’den Mekke’ye", "Mekke’den Medine’ye", "Kudüs’ten Mısır’a", "Bağdat’tan Mekke’ye"], "answer": 1, "explain": "Peygamberimiz (s.a.v.) 622 yılında Mekke’den Medine’ye hicret etmiş ve hicrî takvim bu olayla başlamıştır."},
+{"q": "İmanın 6 şartından sonuncusu aşağıdakilerden hangisidir?", "options": ["Hacca gitmek", "Kaza ve kadere iman etmek", "Oruç tutmak", "Zekât vermek"], "answer": 1, "explain": "İmanın 6 şartı: Allah’a, meleklere, kitaplara, peygamberlere, ahiret gününe, kaza ve kadere iman etmektir."},
+{"q": "Okul sırasına, parklara ve devlet malına zarar vermeden özenle korumak hangi sorumluluğun gereğidir?", "options": ["Kamu hakkından sakınmak", "Sadece temizlik nöbeti", "Oyun kuralı", "Boş zaman etkinliği"], "answer": 0, "explain": "Ortak kullanılan okul, park ve devlet mallarında bütün toplumun (kamunun) hakkı vardır; onları korumak görevimizdir."},
+{"q": "Bir hata yaptığımızda Müslüman olarak izlememiz gereken en güzel yol hangisidir?", "options": ["Hatayı başkasının üzerine atmak", "Pişman olup Allah’tan af dilemek ve kırdığımız kişiden özür dilemek", "Hiçbir şey olmamış gibi saklamak", "Aynı hatayı tekrarlamak"], "answer": 1, "explain": "Hata yapınca samimiyetle tövbe etmek ve kul hakkı varsa helalleşmek olgun Müslüman davranışıdır."},
+{"q": "Müslümanların haftalık bayramı kabul edilen, salavâtın ve duanın artırıldığı mübarek gün hangisidir?", "options": ["Salı", "Çarşamba", "Cuma", "Cumartesi"], "answer": 2, "explain": "Cuma günü günlerin en hayırlısıdır; bu günde temizlenmek, güzel koku sürünmek ve çokça salavât getirmek güzeldir."},
+{"q": "Şâfiî mezhebine göre Hacc Sûresi’nde toplam kaç tilâvet secdesi ayeti bulunur?", "options": ["1", "2 (22/18 ve 22/77)", "3", "Hiç yoktur"], "answer": 1, "explain": "Şâfiî mezhebinde Hacc Sûresi’nde 22/18 ve 22/77 olmak üzere 2 tilâvet secdesi ayeti vardır; Sâd 38/24 ise şükür secdesi sayılır.", "deep": true},
+{"q": "Şâfiî mezhebinde namaz dışında yapılan tilâvet secdesi nasıl sonlandırılır?", "options": ["Selam vermeden kalkılır", "Secdeden kalkıp sağa-sola selam vererek bitirilir", "Sadece elleri açarak bitirilir", "İki rekât namaz kılınarak bitirilir"], "answer": 1, "explain": "Şâfiî mezhebinde namaz dışındaki tilâvet secdesi iftitah tekbiriyle başlar, bir secde yapılır ve sağa-sola selam verilerek tamamlanır.", "deep": true},
+{"q": "Gece kalkıp nafile namaz kılacak bir Müslümanın Vitir namazını ne zaman kılması daha faziletlidir?", "options": ["Yatsıdan önce", "Gece kılacağı en son namaz olarak", "İkindi vaktinde", "Öğle vaktinde"], "answer": 1, "explain": "Gece uyanıp namaz kılacak kimsenin geceki en son namazını Vitir olarak kılması sünnete en uygun ve faziletli olandır.", "deep": true},
+{"q": "Peygamber Efendimizin (s.a.v.) bir gece Mescid-i Harâm’dan Mescid-i Aksâ’ya yürütülmesine ne ad verilir?", "options": ["Hicret", "İsrâ", "Tavaf", "Sa‘y"], "answer": 1, "explain": "İsrâ, Peygamber Efendimizin (s.a.v.) Mekke’deki Mescid-i Harâm’dan Kudüs’teki Mescid-i Aksâ’ya yaptığı kutlu gece yolculuğudur.", "deep": true},
+{"q": "Peygamber Efendimizin (s.a.v.) ibadet amacıyla özellikle yolculuk edilebileceğini bildirdiği üç kutsal mescid hangileridir?", "options": ["Mescid-i Harâm, Mescid-i Nebevî ve Mescid-i Aksâ", "Mescid-i Kubâ, Mescid-i Aksâ ve Mescid-i Cum‘a", "Sadece Mescid-i Harâm ve Mescid-i Kubâ", "Mescid-i Nebevî, Mescid-i Kıbleteyn ve Mescid-i Gamâme"], "answer": 0, "explain": "Sahih hadislerde ibadet maksadıyla özellikle yolculuk edilecek üç mescid; Mescid-i Harâm, Mescid-i Nebevî ve Mescid-i Aksâ olarak bildirilmiştir.", "deep": true},
+{"q": "Din istismarından korunmak için dini bilgi öğrenirken hangi temel ölçüye dikkat etmeliyiz?", "options": ["Sadece sosyal medyadaki gizemli paylaşımlara inanmak", "Kur’an ve Sünnet’e dayanan sahih kaynaklara, güvenilir âlimlere ve yetkili kurumlara başvurmak", "Her duyduğunu araştırmadan paylaşmak", "Kimseye soru sormamak"], "answer": 1, "explain": "Sağlam dini bilgi; sahih kaynaklardan, ehil âlimlerden ve Diyanet İşleri Başkanlığı gibi güvenilir kurumlardan öğrenilir.", "deep": true},
+{"q": "İslam hukukunda (fıkıhta) hükümlerin çıkarıldığı dört temel delil sırasıyla hangileridir?", "options": ["Kitap, Sünnet, İcmâ, Kıyas", "Sadece akıl ve örf", "Rüya, şiir, hikâye, kıyas", "Kitap, tarih, coğrafya, mantık"], "answer": 0, "explain": "Fıkıh usulünde dört aslî delil; Kitap (Kur’an), Sünnet, İcmâ (âlimlerin görüş birliği) ve Kıyas’tır.", "deep": true},
+{"q": "Dini bir meselenin hükmünü delillerine dayanarak açıklayan cevaba ‘fetva’, bu konuda yetkin âlime ne ad verilir?", "options": ["Müftü", "Müezzin", "Hattat", "Müneccim"], "answer": 0, "explain": "Fetva verme yetkinliğine sahip fıkıh âlimine müftü denir; fetva bilgi, sorumluluk ve delil gerektirir.", "deep": true},
+{"q": "‘Hüccetü’l-İslâm’ unvanıyla anılan ve ‘İhyâu Ulûmi’d-Dîn’ eserini yazan büyük İslam âlimi kimdir?", "options": ["İmam Gazâlî (rh.a.)", "İmam Serahsî (rh.a.)", "İmam Mâlik (rh.a.)", "İmam Buhârî (rh.a.)"], "answer": 0, "explain": "İmam Gazâlî (rh.a.), akıl ile kalbi birleştiren ‘İhyâu Ulûmi’d-Dîn’ eseriyle tanınır ve Hüccetü’l-İslâm unvanını taşır.", "deep": true},
+{"q": "‘Riyâzü’s-Sâlihîn’ hadis eseri ve Şâfiî fıkhındaki ‘Minhâcü’t-Tâlibîn’ kitabıyla tanınan büyük âlim kimdir?", "options": ["İmam Nevevî (rh.a.)", "İmam Ebû Yûsuf (rh.a.)", "İmam Tirmizî (rh.a.)", "İmam Bâkıllânî (rh.a.)"], "answer": 0, "explain": "İmam Nevevî (rh.a.) hem hadis hem Şâfiî fıkhında asırlardır okunan temel eserler kaleme almıştır.", "deep": true},
+{"q": "Şâfiî mezhebinin büyük hadis âlimlerinden olup ‘es-Sünenü’l-Kübrâ’ ve ‘Şuabü’l-İmân’ eserlerini yazan imam kimdir?", "options": ["İmam Beyhakî (rh.a.)", "İmam Mâturîdî (rh.a.)", "İmam Müslim (rh.a.)", "İmam Ahmed b. Hanbel (rh.a.)"], "answer": 0, "explain": "İmam Beyhakî (rh.a.), ‘es-Sünenü’l-Kübrâ’ ve ‘Şuabü’l-İmân’ ile hadis ve Şâfiî fıkhına eşsiz hizmetler etmiştir.", "deep": true},
+{"q": "Ehl-i Sünnet inancını ayet, hadis ve güçlü aklî delillerle savunup kelâm ilmine sistem kazandıran büyük imam kimdir?", "options": ["İmam Eş‘arî (rh.a.)", "İmam Nesâî (rh.a.)", "İmam İbn Mâce (rh.a.)", "İmam Kâsânî (rh.a.)"], "answer": 0, "explain": "İmam Ebü’l-Hasan el-Eş‘arî (rh.a.), Ehl-i Sünnet kelâmının kurucu imamlarındandır.", "deep": true},
+{"q": "Kur’an-ı Kerîm’in eşsiz mucize oluşunu ‘İ‘câzü’l-Kur’ân’ adlı eseriyle ortaya koyan Eş‘arî kelâm üstadı kimdir?", "options": ["İmam Bâkıllânî (rh.a.)", "İmam Süyûtî (rh.a.)", "İmam İbn Hacer (rh.a.)", "İmam Kurtubî (rh.a.)"], "answer": 0, "explain": "İmam Bâkıllânî (rh.a.), kelâm ve belâgat alanında ‘İ‘câzü’l-Kur’ân’ eseriyle büyük iz bırakmıştır.", "deep": true},
+{"q": "‘Mefâtîhu’l-Gayb’ adlı büyük tefsiriyle tanınan Hicrî 6. yüzyılın meşhur müfessir ve kelâm âlimi kimdir?", "options": ["İmam Fahreddin er-Râzî (rh.a.)", "İmam Taberî (rh.a.)", "İmam Ebû Dâvûd (rh.a.)", "İmam Züfer (rh.a.)"], "answer": 0, "explain": "İmam Fahreddin er-Râzî (rh.a.), ‘Mefâtîhu’l-Gayb’ tefsiriyle ayetlerin hikmetlerini derinlemesine incelemiştir.", "deep": true},
+{"q": "Özellikle Ramazan ayının son on gününde ibadet ve tefekkür niyetiyle camide kalmaya ne ad verilir?", "options": ["İ‘tikâf", "İftirâş", "Teverrük", "Teyemmüm"], "answer": 0, "explain": "İ‘tikâf, dünya meşguliyetinden bir süreliğine sıyrılıp camide ibadet, Kur’an ve dua ile meşgul olmaktır.", "deep": true},
+{"q": "Ramazan Bayramı sevincini ihtiyaç sahipleriyle paylaşmak için verilen fıtır sadakası (fitre) en geç ne zamana kadar verilmelidir?", "options": ["Bayram namazından önce", "Kurban Bayramı’nda", "Ramazan’ın ilk gecesinde", "Yıl sonunda"], "answer": 0, "explain": "Fitre, yoksulların da bayrama sevinçle girmesi için Ramazan içinde ve en geç bayram namazından önce verilir.", "deep": true},
+{"q": "Şâfiî mezhebinde namazda selam verilecek son oturuşta yapılan sünnet oturuş biçimine ne ad verilir?", "options": ["Teverrük", "İftirâş", "Kıyam", "İ‘tidâl"], "answer": 0, "explain": "Şâfiî mezhebinde ara oturuşlarda iftirâş, namazın selamla biten son oturuşunda ise teverrük yapmak sünnettir.", "deep": true},
+{"q": "Hayat Pusulası’nda ‘Sınırları Koymak (Hudûdullâh)’ ilkesi gençlere neyi öğretir?", "options": ["Her teklife düşünmeden evet demeyi", "Allah’ın sınırlarını, mahremiyetini ve zamanını koruyup yanlış ortamlara kararlılıkla ‘hayır’ diyebilmeyi", "İnsanlarla tüm iletişimi kesmeyi", "Kuralsız yaşamayı"], "answer": 1, "explain": "Hudûdullâh bilinci özgürlüğü kısıtlamaz; tıpkı trafik kuralları gibi bizi güvende tutar ve yanlışlara ‘hayır’ deme gücü verir.", "deep": true},
+{"q": "Hayat Pusulası’ndaki ‘Okumak: Satırları, Sadırları ve Kâinatı’ ilkesinde ‘sadırları okumak’ ne anlama gelir?", "options": ["Sadece gazete başlıklarına bakmak", "İnsanların kalplerini, duygularını ve hâllerini anlayışla kavramak", "Sadece hızlı ezber yapmak", "Kitapları rafa dizmek"], "answer": 1, "explain": "Müslüman yalnızca kitap satırlarını değil, insanların kalplerini (sadırları) ve Allah’ın eseri olan kâinatı da hikmetle okur.", "deep": true},
+{"q": "Hayatın 5 Sarsılmaz Temeli’ndeki zincir ilişkisine göre sağlam imanın en güçlü koruyucusu olan ikinci halka hangisidir?", "options": ["Başta namaz olmak üzere farz ibadetler", "Sadece tatil yapmak", "Popüler akımları takip etmek", "Uzun yolculuklara çıkmak"], "answer": 0, "explain": "Sarsılmaz imanı canlı tutan ve koruyan en güçlü halka, başta beş vakit namaz olmak üzere farz ibadetlerdir.", "deep": true}
 ];
 /* =========================================================
 DURUM YÖNETİMİ (LOCALSTORAGE - GÜVENLİ)
@@ -6809,7 +6877,9 @@ const SIRA_ROUNDS = [
 { title: "Tur 5: İslam'ın 5 Şartını Sıraya Diz!", items: ["Kelime-i Şehâdet Getirmek", "Günde 5 Vakit Namaz Kılmak", "Ramazan Orucu Tutmak", "Zekât Vermek", "İmkânı Olunca Hacca Gitmek"] },
 { title: "Tur 6: Günün 5 Vakit Farz Namazını Sıraya Diz!", items: ["Sabah Namazı (2 Rekât)", "Öğle Namazı (4 Rekât)", "İkindi Namazı (4 Rekât)", "Akşam Namazı (3 Rekât)", "Yatsı Namazı (4 Rekât)"] },
 { title: "Tur 7: Şâfiî'de Teyemmümün 5 Farzını Sıraya Diz!", items: ["Temiz Toprağı Nakletmek", "Kalpten Niyet Etmek", "Yüzü Meshetmek", "Kolları Dirseklerle Meshetmek", "Tertip (Sıraya Uymak)"] },
-{ title: "Tur 8: Ramazan Gecesi İbadet Sırasını Diz!", items: ["İftar ve Akşam Namazı", "Yatsı Namazı (Farz + Son Sünnet)", "Terâvih Namazı (20 Rekât)", "Vitir Namazı (2 + 1 Rekât)", "Sahur ve İmsak"] }
+{ title: "Tur 8: Ramazan Gecesi İbadet Sırasını Diz!", items: ["İftar ve Akşam Namazı", "Yatsı Namazı (Farz + Son Sünnet)", "Terâvih Namazı (20 Rekât)", "Vitir Namazı (2 + 1 Rekât)", "Sahur ve İmsak"] },
+{ title: "Tur 9: Hayatın 5 Sarsılmaz Temelini (Zincir Sırasıyla) Diz!", items: ["Sarsılmaz Bir İman", "Başta Namaz Olmak Üzere Farz İbadetler", "Helal Lokma ve Temiz Kazanç", "İyi ve Sâlih İnsanlarla Beraber Olmak", "Kul ve Kamu Hakkından Sakınmak"] },
+{ title: "Tur 10: İmanın 6 Şartını Sıraya Diz!", items: ["Allah’a İman", "Meleklere İman", "Kitaplara İman", "Peygamberlere İman", "Ahiret Gününe İman", "Kaza ve Kadere İman"] }
 ];
 let ezberMode = { sure: false, dua: false };
 let ezberRevealed = new Set();
@@ -8382,7 +8452,185 @@ function applyDeepMode() {
   const duaBannerCnt = document.getElementById("dualar-banner-count");
   if (duaBannerCnt) duaBannerCnt.textContent = String(activeD.length);
   if (document.getElementById("home-catalog-grid")) renderHomeCatalog(true);
+  if (document.getElementById("peygamber-sifat-grid")) renderProphetInteractiveCard();
 }
+
+const PROPHET_INTERACTIVE_POOL = {
+  basic: [
+    {
+      attr: "Sıdk",
+      q: "Evde vazoyu yanlışlıkla kırdın. Annen sorduğunda korksan bile gerçeği söyledin. Hangi özelliği uyguladın?",
+      options: ["Sıdk", "Fetânet", "Teblîğ"],
+      correct: 0,
+      okMsg: "Harikasın! Tıpkı doğru sözlü peygamberler gibi Sıdk (doğruluk) yolunu seçtin.",
+      tryMsg: "Çok yaklaştın! Yalan söylemeden gerçeği söylemek hangi peygamber özelliğiydi? Tekrar dene!"
+    },
+    {
+      attr: "Emânet",
+      q: "Arkadaşın kalemini sana bırakıp gitti. Başkası istese bile izinsiz vermedin. Bu hangi özelliktir?",
+      options: ["Teblîğ", "Emânet", "İsmet"],
+      correct: 1,
+      okMsg: "Harikasın! Tıpkı Muhammedü’l-Emîn (s.a.v.) gibi emaneti güzelce korudun.",
+      tryMsg: "Bir ipucu: Bize bırakılan eşyayı güvenle korumak hangi özelliğe girer? Haydi tekrar dene!"
+    },
+    {
+      attr: "Fetânet",
+      q: "İki arkadaşın oyun sırası yüzünden tartışırken adil bir kural bulup onları barıştırdın. Hangisini kullandın?",
+      options: ["İsmet", "Sıdk", "Fetânet"],
+      correct: 2,
+      okMsg: "Aferin sana! Akıllıca ve adil çözüm üreterek Fetânet (üstün zekâ ve hikmet) gösterdin.",
+      tryMsg: "İpucu: Zor bir sorunu akıl ve hikmetle çözmek hangi özellikti? Tekrar deneyebilirsin!"
+    },
+    {
+      attr: "Teblîğ",
+      q: "Öğretmeninin sınıfa iletmeni söylediği önemli haberi hiçbir şeyi değiştirmeden arkadaşlarına anlattın. Bu neye benzer?",
+      options: ["Teblîğ", "Emânet", "Sıdk"],
+      correct: 0,
+      okMsg: "Süpersin! Mesajı eksiksiz ve doğru ulaştırarak Teblîğ (iletmek) özelliğini örnek aldın.",
+      tryMsg: "İpucu: Aldığı haberi eksiltmeden insanlara ulaştırmak hangi özellikti? Bir daha dene!"
+    },
+    {
+      attr: "İsmet",
+      q: "Kimsenin görmediği bir yerde kötü bir söz söylemek yerine kendini tutup güzel konuştun. Hangi özelliği örnek aldın?",
+      options: ["Fetânet", "Teblîğ", "İsmet"],
+      correct: 2,
+      okMsg: "Tebrikler! Kötü söz ve hatadan kendini koruyarak İsmet (günahlardan uzak durma) ahlakına yaklaştın.",
+      tryMsg: "İpucu: Gizli ve açık her türlü kötü sözden ve günahtan uzak durmak hangi özellikti? Tekrar dene!"
+    }
+  ],
+  deep: [
+    {
+      attr: "Teblîğ & Fetânet",
+      q: "Sosyal medyada veya arkadaş ortamında biriyle dalga geçiliyor. Nasıl tepki verirsin?",
+      options: [
+        "Kırmadan, yapıcı bir dille yanlış olduğunu hatırlatırım",
+        "Tepki çekmemek için sessiz kalırım"
+      ],
+      correct: 0,
+      okMsg: "İsabetli karar! Hakkı hikmetle ve kırmadan savunmak Teblîğ ile Fetânet ahlakını birleştirir.",
+      tryMsg: "Bir daha düşün: Haksızlık karşısında susmak mı, yoksa hikmetli ve nazik bir uyarı yapmak mı peygamber ahlakına yakışır?"
+    },
+    {
+      attr: "İsmet & Emânet",
+      q: "Sınavda kimsenin görmediği bir anda cevap anahtarına bakma fırsatın oldu. Ne yaparsın?",
+      options: [
+        "Sadece tek bir soruya bakarım, kimseye zararı olmaz",
+        "Kimse görmese de Allah’ın gördüğünü bilir, kendi emeğimle devam ederim"
+      ],
+      correct: 1,
+      okMsg: "Güçlü bir irade! Gizlide bile dürüst kalmak İsmet (günahtan sakınma) ve Emânet bilincinin meyvesidir.",
+      tryMsg: "Düşünelim: Tek bir soru bile olsa haksız kazanç, kendi emeğine ve dürüstlüğüne zarar vermez mi? Yeniden seç!"
+    },
+    {
+      attr: "Sıdk",
+      q: "Bir hatanı gizlersen ceza almayacaksın, söylersen sorumluluk alman gerekecek. Kararın ne olur?",
+      options: [
+        "Sonucuna katlanıp doğruyu söylerim",
+        "Olay unutulana kadar gizlerim"
+      ],
+      correct: 0,
+      okMsg: "Çok olgun bir duruş! Zor zamanda bile gerçeğin yanında durmak Sıdk (doğruluk) ve karakter sağlamlığıdır.",
+      tryMsg: "Tekrar değerlendir: Hatayı gizlemek kısa sürede rahatlatır gibi görünse de güveni ve vicdan huzurunu zedeler."
+    },
+    {
+      attr: "Emânet",
+      q: "Yakın bir arkadaşın sana güvendiği için kimseye söylememen gereken bir sırrını paylaştı.",
+      options: [
+        "Sadece en yakın diğer arkadaşıma söylerim",
+        "Aramız bozulsa bile o sırrı asla başkasına anlatmam"
+      ],
+      correct: 1,
+      okMsg: "Tebrikler! Sırrı korumak, güvene ihanet etmemek peygamberlerin Emânet sıfatının en güzel yansımasıdır.",
+      tryMsg: "İki kişi arasındaki sır üçüncüye geçtiğinde artık emanet zedelenmiş olur. Doğru seçeneği tekrar dene!"
+    },
+    {
+      attr: "Fetânet",
+      q: "Grup ödevinde iki arkadaşın fikir ayrılığı yüzünden küsüp projeyi bırakma noktasına geldi.",
+      options: [
+        "İkisinin de fikrini birleştiren orta bir yol bulup ekibi toplarım",
+        "Taraf tutup birini haklı çıkarırım"
+      ],
+      correct: 0,
+      okMsg: "Harika bir liderlik! Kriz anında birleştirici çözüm üretmek tıpkı Hacerü’l-Esved olayındaki gibi Fetânet örneğidir.",
+      tryMsg: "Bir tarafı tutmak kırgınlığı büyütebilir; herkesi kucaklayan birleştirici yolu seçmeyi tekrar dene!"
+    }
+  ]
+};
+let pqIdx = { basic: 0, deep: 0 };
+
+function renderProphetInteractiveCard() {
+  const slot = document.getElementById("prophet-interactive-slot");
+  if (!slot) return;
+  const mode = state.hideDeep ? "basic" : "deep";
+  const pool = PROPHET_INTERACTIVE_POOL[mode];
+  const idx = pqIdx[mode] % pool.length;
+  const item = pool[idx];
+  const isBasic = mode === "basic";
+  slot.innerHTML = `
+  <div class="prophet-quiz-card" id="prophet-quiz-card">
+    <div>
+      <div class="pq-head">
+        <div class="pq-title-wrap">
+          <span class="pq-icon-badge" aria-hidden="true">${isBasic ? "🌟" : "🧭"}</span>
+          <h4 class="pq-title">${isBasic ? "Hangi Özellik Lazım?" : "Peygamber İzinde Karar Anı"}</h4>
+        </div>
+        <button type="button" class="pq-next-btn" onclick="nextProphetInteractive()" title="Havuzdaki diğer soruya geç">Sonraki ↻ (${idx + 1}/${pool.length})</button>
+      </div>
+      <p class="pq-prompt">${item.q}</p>
+    </div>
+    <div>
+      <div class="pq-options ${isBasic ? "" : "pq-deep-opts"}" id="pq-options">
+        ${item.options.map((opt, i) => `<button type="button" class="pq-opt-btn" onclick="answerProphetInteractive(${i})">${opt}</button>`).join("")}
+      </div>
+      <div class="pq-feedback" id="pq-feedback" aria-live="polite"></div>
+    </div>
+  </div>`;
+}
+
+function nextProphetInteractive() {
+  const mode = state.hideDeep ? "basic" : "deep";
+  const pool = PROPHET_INTERACTIVE_POOL[mode];
+  pqIdx[mode] = (pqIdx[mode] + 1) % pool.length;
+  if (typeof playGentleChime === "function") playGentleChime("soft");
+  renderProphetInteractiveCard();
+}
+
+function answerProphetInteractive(choiceIdx) {
+  const mode = state.hideDeep ? "basic" : "deep";
+  const pool = PROPHET_INTERACTIVE_POOL[mode];
+  const item = pool[pqIdx[mode] % pool.length];
+  const card = document.getElementById("prophet-quiz-card");
+  const btns = document.querySelectorAll("#pq-options .pq-opt-btn");
+  const fb = document.getElementById("pq-feedback");
+  if (!card || !fb) return;
+  btns.forEach((b, i) => {
+    b.classList.remove("correct", "wrong");
+    if (i === choiceIdx) b.classList.add(choiceIdx === item.correct ? "correct" : "wrong");
+  });
+  if (choiceIdx === item.correct) {
+    card.classList.add("pq-celebrate");
+    fb.className = "pq-feedback show ok";
+    fb.textContent = "✅ " + item.okMsg;
+    if (typeof playGentleChime === "function") playGentleChime("success");
+    const icons = ["✨", "🌟", "🎉", "💚"];
+    for (let k = 0; k < 6; k++) {
+      const sp = document.createElement("span");
+      sp.className = "pq-sparkle";
+      sp.textContent = icons[k % icons.length];
+      sp.style.left = (18 + k * 13) + "%";
+      sp.style.top = "58%";
+      sp.style.setProperty("--tx", ((k - 2.5) * 14) + "px");
+      sp.style.setProperty("--ty", (-28 - (k % 3) * 12) + "px");
+      card.appendChild(sp);
+      setTimeout(() => sp.remove(), 920);
+    }
+  } else {
+    card.classList.remove("pq-celebrate");
+    fb.className = "pq-feedback show try";
+    fb.textContent = "💡 " + item.tryMsg;
+  }
+}
+
 function toggleDeepMode(fromParent = false) {
   window.__userInteracted = true;
   playSoftTabTap();
@@ -8534,12 +8782,14 @@ document.getElementById("kitap-grid").innerHTML = KITAP_LIST.map(k => `
 <p>${k.desc}</p>
 </div>
 `).join("");
-document.getElementById("peygamber-sifat-grid").innerHTML = PEYGAMBER_SIFATLARI.map((p, i) => `
+const pGrid = document.getElementById("peygamber-sifat-grid");
+pGrid.innerHTML = PEYGAMBER_SIFATLARI.map((p, i) => `
 <div class="kid-card emerald-tint">
 <div class="kid-card-head"><span class="kid-card-num">${i + 1}</span><h4>${p.emoji} ${p.name} (${p.tr})</h4></div>
 <p>${p.desc}</p>
 </div>
-`).join("");
+`).join("") + `<div id="prophet-interactive-slot"></div>`;
+renderProphetInteractiveCard();
 }
 function renderSehadetWords() {
 const grid = document.getElementById("sehadet-word-grid");
@@ -9457,10 +9707,10 @@ const total = soloQuestions.length;
 const poolTotal = state.hideDeep ? QUIZ_QUESTIONS.filter(q => !q.deep).length : QUIZ_QUESTIONS.length;
 const countBar = `
 <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px; padding:8px 10px; background:#f8fafc; border:1.5px solid var(--sand-border); border-radius:12px;">
-<span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">📚 ${state.hideDeep ? "Temel Mod: 80 soru havuzu (Derin Modda 160 soru)" : "Derin Mod: 160 soru havuzu (80 Temel + 80 Derin)"} • Her turda seçtiğin kadar rastgele soru gelir</span>
-<div style="display:flex; gap:5px; flex-wrap:wrap;">
-${[10, 20, 30, 40, 50].map(n => `<button type="button" class="qm-pill ${soloCount === n ? "active" : ""}" style="padding:4px 10px; font-size:0.76rem;" onclick="setSoloCount(${n})">${n} Soru</button>`).join("")}
-<button type="button" class="qm-pill ${soloCount === 0 ? "active" : ""}" style="padding:4px 10px; font-size:0.76rem;" onclick="setSoloCount(0)">Tümü (${poolTotal})</button>
+<span style="font-size:0.78rem; font-weight:800; color:var(--text-muted);">📚 ${state.hideDeep ? "Temel Mod: 100 soru havuzu (Derin Modda 200 soru)" : "Derin Mod: 200 soru havuzu (100 Temel + 100 Derin)"} • Her turda seçtiğin kadar rastgele soru gelir</span>
+<div class="quiz-count-pills" style="display:flex; gap:5px; flex-wrap:wrap; align-items:center;">
+${(state.hideDeep ? [10, 20, 30, 50, 75] : [10, 20, 30, 50, 100]).map(n => `<button type="button" class="qm-pill ${soloCount === n ? "active" : ""}" style="padding:4px 10px; font-size:0.76rem; white-space:nowrap;" onclick="setSoloCount(${n})">${n} Soru</button>`).join("")}
+<button type="button" class="qm-pill ${soloCount === 0 ? "active" : ""}" style="padding:4px 10px; font-size:0.76rem; white-space:nowrap;" onclick="setSoloCount(0)">Tümü (${poolTotal})</button>
 </div>
 </div>`;
 if (qIdx >= total) {
@@ -10701,11 +10951,11 @@ function renderTocModal() {
     { cat: "ibadet", title: "🕌 Şâfiî Mezhebinde İbadetler", items: HOME_CATALOG.filter(c => c.cat === "ibadet") },
     { cat: "yasam", title: "📖 Kur'an, Siyer & Ahlak", items: HOME_CATALOG.filter(c => c.cat === "yasam") },
     { cat: "oyun", title: "🏆 Etkileşimli Oyunlar & Araçlar", items: [
-      { emoji: "🎯", title: "Bilgi Yarışması (160 Soru)", page: "oyun", topic: "quiz" },
+      { emoji: "🎯", title: "Bilgi Yarışması (200 Soru)", page: "oyun", topic: "quiz" },
       { emoji: "🧩", title: "Eşleştirme Oyunu (10 Tur)", page: "oyun", topic: "match" },
       { emoji: "💧", title: "Abdesti Ne Bozar? (16 Soru)", page: "oyun", topic: "abdest-oyun" },
       { emoji: "⚖️", title: "Farz mı, Sünnet mi? (24 Soru)", page: "oyun", topic: "farz-oyun" },
-      { emoji: "🔢", title: "Sıralama Oyunu (8 Tur)", page: "oyun", topic: "sira-oyun" },
+      { emoji: "🔢", title: "Sıralama Oyunu (10 Tur)", page: "oyun", topic: "sira-oyun" },
       { emoji: "📖", title: "İslamî Kavramlar Sözlüğü (99 Kavram)", page: "home", topic: "__glossary__" }
     ]}
   ];
@@ -10917,7 +11167,7 @@ const ASRIN_YILDIZLARI = [
     msg: "En zor sorulara bile sabırla, nezaketle ve keskin bir zekâyla cevap verdi. Kur’an-ı Kerîm’in eşsiz mucize oluşunu ‘İ‘câzü’l-Kur’ân’ eseriyle ispatlayarak İslam düşüncesini zenginleştirdi. Karşına çıkan zorluklar karşısında sabırla çalışıp asla pes etme!"
   },
   {
-    name: "⭐ 4. İmam Gazzâlî (rh.a.)",
+    name: "⭐ 4. İmam Gazâlî (rh.a.)",
     basic: "🏅 İlim Kahramanı • Kalp ve Akıl Rehberi",
     deep: "🌿 Müceddid (Hicrî 5. Yüzyıl • Hüccetü’l-İslâm)",
     msg: "Bilgiyi güzel ahlakla birleştirdi; hem aklını hem kalbini birlikte eğitti. Meşhur ‘İhyâu Ulûmi’d-Dîn’ eseriyle ibadetlerin ruhunu, samimiyeti ve kalp temizliğini milyonlarca insana öğretti. Öğrendiklerini bugün günlük hayatında uygulamaya ne dersin?"
