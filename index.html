@@ -1020,9 +1020,23 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .stars-pills{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-bottom:12px;}
 @media (max-width:820px){.stars-pills{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media (max-width:480px){.stars-pills{grid-template-columns:repeat(2,minmax(0,1fr));}}
-.star-pill{border:1.8px solid #99f6e4;background:#ffffff;color:#0f766e;font-family:inherit;font-size:0.81rem;font-weight:800;padding:8px 7px;border-radius:13px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;transition:all 0.18s ease;box-shadow:0 2px 7px rgba(15,23,42,0.05);}
-.star-pill:hover{border-color:#0d9488;background:#f0fdfa;transform:translateY(-2px);}
-.star-pill.active{background:linear-gradient(135deg,#0d9488,#059669);border-color:#065f46;color:#ffffff;box-shadow:0 5px 14px rgba(5,150,105,0.28);transform:translateY(-2px);}
+.star-pill{border:2px solid #99f6e4;border-top-width:4px;background:#ffffff;color:#0f766e;font-family:inherit;font-size:0.81rem;font-weight:800;padding:9px 7px;border-radius:14px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-align:center;transition:all 0.18s ease;box-shadow:0 3px 9px rgba(15,23,42,0.07);}
+.star-pill:hover{transform:translateY(-2px);box-shadow:0 6px 15px rgba(15,23,42,0.12);}
+.star-pill[data-star="0"]{background:linear-gradient(145deg,#ffffff 12%,#d1fae5 100%);border-color:#34d399;border-top-color:#059669;color:#065f46;}
+.star-pill[data-star="1"]{background:linear-gradient(145deg,#ffffff 12%,#e0f2fe 100%);border-color:#38bdf8;border-top-color:#0284c7;color:#075985;}
+.star-pill[data-star="2"]{background:linear-gradient(145deg,#ffffff 12%,#fef3c7 100%);border-color:#fbbf24;border-top-color:#d97706;color:#92400e;}
+.star-pill[data-star="3"]{background:linear-gradient(145deg,#ffffff 12%,#ede9fe 100%);border-color:#a78bfa;border-top-color:#7c3aed;color:#5b21b6;}
+.star-pill[data-star="4"]{background:linear-gradient(145deg,#ffffff 12%,#ffe4e6 100%);border-color:#fb7185;border-top-color:#e11d48;color:#9f1239;}
+.star-pill[data-star="5"]{background:linear-gradient(145deg,#ffffff 12%,#ccfbf1 100%);border-color:#2dd4bf;border-top-color:#0d9488;color:#115e59;}
+.star-pill.active{color:#ffffff;transform:translateY(-2px) scale(1.02);}
+.star-pill[data-star="0"].active{background:linear-gradient(135deg,#047857,#10b981);border-color:#065f46;box-shadow:0 6px 16px rgba(5,150,105,0.34);}
+.star-pill[data-star="1"].active{background:linear-gradient(135deg,#0369a1,#0ea5e9);border-color:#075985;box-shadow:0 6px 16px rgba(2,132,199,0.34);}
+.star-pill[data-star="2"].active{background:linear-gradient(135deg,#b45309,#f59e0b);border-color:#92400e;box-shadow:0 6px 16px rgba(217,119,6,0.34);}
+.star-pill[data-star="3"].active{background:linear-gradient(135deg,#6d28d9,#8b5cf6);border-color:#5b21b6;box-shadow:0 6px 16px rgba(124,58,237,0.34);}
+.star-pill[data-star="4"].active{background:linear-gradient(135deg,#be123c,#f43f5e);border-color:#9f1239;box-shadow:0 6px 16px rgba(225,29,72,0.34);}
+.star-pill[data-star="5"].active{background:linear-gradient(135deg,#0f766e,#14b8a6);border-color:#115e59;box-shadow:0 6px 16px rgba(13,148,136,0.34);}
+.zikir-jump-btn{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:7px 14px;border-radius:999px;border:1.8px solid #10b981;background:linear-gradient(135deg,#ecfdf5,#d1fae5);color:#065f46;font-family:inherit;font-size:0.83rem;font-weight:800;cursor:pointer;box-shadow:0 3px 10px rgba(5,150,105,0.14);transition:all 0.16s ease;}
+.zikir-jump-btn:hover{background:linear-gradient(135deg,#059669,#10b981);border-color:#047857;color:#ffffff;transform:translateY(-1px);box-shadow:0 5px 14px rgba(5,150,105,0.26);}
 .star-pill-num{font-size:0.71rem;opacity:0.88;font-weight:900;}
 .star-pill-name{font-size:0.80rem;font-weight:800;line-height:1.22;white-space:nowrap;}
 .star-pill-rha{font-size:0.69rem;opacity:0.84;font-weight:800;line-height:1.1;}
@@ -4316,6 +4330,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="kid-card violet-tint">
 <div class="kid-card-head"><span class="kid-card-num">📿</span><h4>Zikir: Dil ile ve Kalp ile Allah'ı Anmak</h4></div>
 <p>Zikir, tasavvufun kalbidir: <em>“… Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur.” (Ra'd, 13/28)</em> Hem <strong>dil ile</strong> (<span class="arabic-inline arabic-nowrap" lang="ar">سُبْحَانَ اللّٰهِ</span>, <span class="arabic-inline arabic-nowrap" lang="ar">الْحَمْدُ لِلّٰهِ</span>, <span class="arabic-inline arabic-nowrap" lang="ar">اللّٰهُ أَكْبَرُ</span>, <span class="arabic-inline arabic-nowrap" lang="ar">لَا إِلٰهَ إِلَّا اللّٰهُ</span> ve salavât) hem de <strong>kalp ile</strong> her an Rabbimizi hatırlamaktır.</p>
+<div><button type="button" class="zikir-jump-btn" onclick="navigateTo('yasam','zikir')">📿 Şu an Allah’ı zikretmek istersen <span aria-hidden="true">➜</span> Zikirmatik’e Git</button></div>
 </div>
 </div>
 <div class="info-callout" style="margin-top:14px; background:linear-gradient(135deg,#ecfdf5,#fffbeb); border-color:#a7f3d0;">
@@ -4367,6 +4382,12 @@ Hz. Süleyman (a.s.) Mescid-i Aksâ’yı inşa edince, <span class="pusula-vers
 </div>
 <div style="margin-top:11px; padding:10px 14px; border-radius:12px; background:linear-gradient(135deg,#065f46,#047857,#059669); color:#ffffff; font-size:0.94rem; font-weight:700; line-height:1.58; text-align:center; box-shadow:0 4px 14px rgba(6,95,70,0.24);">
 🌱 <strong>Bu Emanete Nasıl Sahip Çıkarız?</strong> Çok okuyup ilim öğrenerek, ahlakımızı ve ibadetlerimizi güzelleştirerek, adalet ve merhametten asla ayrılmayarak ve dualarımızda Kudüs, Filistin ve Gazze’deki kardeşlerimizi hep hatırlayarak!
+</div>
+</div>
+<div style="margin-top:14px; padding:2.5px; border-radius:17px; background:linear-gradient(135deg,#059669 0%,#0ea5e9 34%,#f59e0b 68%,#e11d48 100%); box-shadow:0 7px 20px rgba(6,95,70,0.14);">
+<div style="background:linear-gradient(135deg,#fffdf7 0%,#f0fdf4 52%,#fff1f2 100%); border-radius:15px; padding:14px 16px;">
+<div style="font-size:0.99rem; font-weight:900; color:#065f46; margin-bottom:7px; line-height:1.42;">🕊️ İman ve Cesaret Diyarı Filistin; Gazze’nin Sabır Kahramanları 🛡️</div>
+<p style="margin:0; font-size:0.87rem; font-weight:600; line-height:1.62; color:var(--text-body);">Gazze; vatanını ve kutsal emanetlerini korurken canını feda eden aziz şehitlerin, yaralansa da yolundan dönmeyen yiğit gazilerin ve inancıyla direnen kahramanların diyarıdır. Onların bu büyük sabrı ve mücadelesi, bizlere iyilik ve adalet yolunda asla pes etmemeyi öğretir. Gazze, kutsal toprakları koruma yolunda can veren şehitlerin, yılmayan gazilerin ve büyük bir sabırla mücadele eden kahramanların yurdudur. Bizler de bu yiğit kardeşlerimizi dualarımızda hiç unutmuyoruz.</p>
 </div>
 </div>
 </div>
