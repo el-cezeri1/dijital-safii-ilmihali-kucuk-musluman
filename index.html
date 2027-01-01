@@ -1233,8 +1233,8 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .mosque-meta{display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:800;padding:3px 10px;border-radius:999px;background:#ecfdf5;color:#065f46;border:1px solid #6ee7b7;white-space:nowrap;flex-shrink:0;}
 .mosque-card.world-card .mosque-meta{background:#e0f2fe;color:#075985;border-color:#7dd3fc;}
 .mosque-card.featured-wide .mosque-meta{background:#fef3c7;color:#92400e;border-color:#fbbf24;}
-.mosque-card p{margin:0;font-size:0.87rem;line-height:1.6;color:#334155;flex:1;}
-.mosque-deep-note{margin-top:auto;padding:9px 11px;border-radius:11px;background:rgba(240,253,250,0.9);border:1px solid #ccfbf1;border-left:3.5px solid #0d9488;font-size:0.82rem;line-height:1.54;color:#1e293b;}
+.mosque-card p{margin:0;font-size:0.87rem;line-height:1.6;color:#334155;}
+.mosque-deep-note{margin-top:4px;flex:1;padding:9px 11px;border-radius:11px;background:rgba(240,253,250,0.9);border:1px solid #ccfbf1;border-left:3.5px solid #0d9488;font-size:0.82rem;line-height:1.54;color:#1e293b;}
 .mosque-card.world-card .mosque-deep-note{background:rgba(240,249,255,0.92);border-color:#bae6fd;border-left-color:#0284c7;}
 .mosque-card.featured-wide .mosque-deep-note{background:rgba(255,251,235,0.92);border-color:#fde68a;border-left-color:#d97706;}
 .mosque-explorer-box{margin-top:16px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 42%,#ecfdf5 100%);border:1.6px solid #fbbf24;border-left:5px solid #d97706;box-shadow:0 5px 16px rgba(217,119,6,0.10);}
@@ -1259,6 +1259,24 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .cami-sunnet-col.hadis-col{border-color:#fcd34d;background:linear-gradient(145deg,#ffffff 30%,#fffbeb 100%);}
 .cami-sunnet-col-title{font-size:0.9rem;font-weight:900;color:#065f46;display:flex;align-items:center;gap:6px;}
 .cami-sunnet-col.hadis-col .cami-sunnet-col-title{color:#92400e;}
+@keyframes camiAdimBorderFlow{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+.cami-adim-banner{margin-top:14px;padding:3px;border-radius:18px;background:linear-gradient(120deg,#10b981,#06b6d4,#f59e0b,#8b5cf6,#ec4899,#10b981);background-size:320% 320%;animation:camiAdimBorderFlow 6s ease infinite;box-shadow:0 6px 18px rgba(15,23,42,0.08);}
+.cami-adim-inner{border-radius:15px;padding:13px 17px;background:linear-gradient(135deg,#ffffff 0%,#f0fdf4 46%,#fffbeb 100%);display:flex;align-items:flex-start;gap:12px;}
+.cami-adim-icon{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#059669,#0d9488);color:#ffffff;font-size:1.2rem;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 3px 10px rgba(5,150,105,0.24);margin-top:2px;}
+.cami-adim-body{font-size:0.88rem;line-height:1.62;color:#1e293b;}
+.cami-adim-title{font-size:0.95rem;font-weight:900;color:#065f46;margin:0 0 4px;}
+@media(prefers-reduced-motion:reduce){.cami-adim-banner{animation:none;}}
+.mosque-glossary-strip{margin-top:14px;padding:13px 16px;border-radius:16px;background:linear-gradient(135deg,#f8fafc 0%,#ecfdf5 52%,#e0f2fe 100%);border:1.5px solid #99f6e4;border-left:5px solid #0d9488;box-shadow:0 4px 14px rgba(15,23,42,0.05);}
+.mosque-glossary-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 9px;font-size:0.92rem;font-weight:900;color:#0f766e;}
+.mosque-glossary-pill{font-size:0.73rem;font-weight:800;padding:2px 9px;border-radius:999px;background:#ccfbf1;color:#115e59;border:1px solid #5eead4;white-space:nowrap;}
+.mosque-glossary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch;}
+@media(max-width:760px){.mosque-glossary-grid{grid-template-columns:1fr;}}
+.mosque-glossary-item{background:rgba(255,255,255,0.95);border:1px solid #cbd5e1;border-top:3px solid #0d9488;border-radius:11px;padding:8px 10px;font-size:0.8rem;line-height:1.48;color:#334155;}
+.mosque-glossary-item:nth-child(2),.mosque-glossary-item:nth-child(5){border-top-color:#0284c7;}
+.mosque-glossary-item:nth-child(3),.mosque-glossary-item:nth-child(6){border-top-color:#d97706;}
+.mosque-glossary-term{display:inline-block;font-weight:900;color:#065f46;margin-right:3px;}
+.mosque-glossary-item:nth-child(2) .mosque-glossary-term,.mosque-glossary-item:nth-child(5) .mosque-glossary-term{color:#075985;}
+.mosque-glossary-item:nth-child(3) .mosque-glossary-term,.mosque-glossary-item:nth-child(6) .mosque-glossary-term{color:#92400e;}
 </style>
 </head>
 <body>
@@ -3383,15 +3401,24 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 </div>
 <div class="cami-sunnet-strip">
-<div class="cami-sunnet-strip-head"><span>✨ Mescid Sünneti &amp; Sahih Hadis-i Şerîf</span><span class="badge badge-sunnet">Şâfiî Fıkhı &amp; Buhârî–Müslim</span></div>
+<div class="cami-sunnet-strip-head"><span>✨ Mescid Sünneti &amp; Hadis-i Şerîf</span><span class="badge badge-sunnet">Şâfiî Fıkhı &amp; Buhârî–Müslim</span></div>
 <div class="cami-sunnet-grid">
 <div class="cami-sunnet-col">
 <div class="cami-sunnet-col-title"><span>🕌</span><span>Tahiyyetü’l-Mescid (Mescidi Selamlama Namazı)</span></div>
 <div>Abdestli olarak camiye girdiğimizde, henüz oturmadan önce <strong>2 rekât</strong> namaz kılmak <strong>Şâfiî mezhebinde müekked (kuvvetli) sünnettir</strong>. Buna <em>“mescidi selamlama”</em> anlamında <strong>Tahiyyetü’l-Mescid</strong> denir. Vaktin farzı veya ilk sünneti kılınırsa bu namaz da onların içinde yerine gelmiş olur; kerahet (namaz kılmanın mekruh olduğu) vakitlerde bile Şâfiî mezhebinde sebebi olan bu 2 rekât kılınabilir.</div>
 </div>
 <div class="cami-sunnet-col hadis-col">
-<div class="cami-sunnet-col-title"><span>📜</span><span>Mescide Girişle İlgili Sahih Hadis-i Şerîf</span></div>
+<div class="cami-sunnet-col-title"><span>📜</span><span>Mescide Girişle İlgili Hadis-i Şerîf</span></div>
 <div>Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: <strong>“Sizden biriniz mescide girdiğinde, iki rekât namaz kılmadan oturmasın.”</strong> <em>(Buhârî, Salât, 60; Müslim, Müsâfirîn, 69)</em>. Ayrıca bir başka sahih hadiste, mescide girerken <em>“Allah’ım! Bana rahmet kapılarını aç”</em>, çıkarken de <em>“Allah’ım! Senden lütfunu dilerim”</em> diye dua etmemizi tavsiye etmiştir <em>(Müslim, Müsâfirîn, 68)</em>.</div>
+</div>
+</div>
+</div>
+<div class="cami-adim-banner">
+<div class="cami-adim-inner">
+<div class="cami-adim-icon">👣</div>
+<div class="cami-adim-body">
+<div class="cami-adim-title">✨ Camiye Atılan Her Adım İbadettir!</div>
+<div>Peygamber Efendimiz (s.a.v.), <strong>“Kim evinde temizlenir (güzelce abdest alır), sonra Allah’ın farzlarından birini yerine getirmek üzere Allah’ın evlerinden birine (camiye) yürürse; attığı adımlardan biri bir günahını siler, diğeri ise derecesini yükseltir.”</strong> diye müjdelemiştir. <em>(Müslim)</em></div>
 </div>
 </div>
 </div>
@@ -3474,8 +3501,8 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="mosque-meta">📍 İstanbul • 1463–1470</span>
 </div>
 <h4 class="mosque-card-title">Fâtih Camii</h4>
-<p>İstanbul’un fâtihi Sultan II. Mehmed’in yaptırdığı ve etrafında okullar, kütüphane, hastane ile aşevi bulunan köklü bir ilim külliyesidir. Geniş avlusu asırlardır hem ibadetin hem de ilim yolculuğunun buluşma noktası olmuştur.</p>
-<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> İlk inşası Mimar Atik Sinan’a aittir; 1766 depreminde ağır hasar görünce Sultan III. Mustafa döneminde (1767–1771) yenilendi. Etrafındaki <em>Sahn-ı Semân Medreseleri</em>, Osmanlı’nın ilk büyük üniversitesi kabul edilir.</div>
+<p>İstanbul’un fâtihi Sultan II. Mehmed’in yaptırdığı ve etrafında okullar, kütüphane, hastane ile aşevi bulunan köklü bir ilim külliyesidir. Geniş avlusu ve Fâtih’in türbesi asırlardır ibadet ile ilim yolculuğunun en sıcak buluşma noktası olmuştur.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> İlk inşası Mimar Atik Sinan’a aittir; 1766 depreminde ağır hasar görünce Sultan III. Mustafa döneminde (1767–1771) yenilendi. Etrafındaki <em>Sahn-ı Semân Medreseleri</em> Osmanlı’nın ilk büyük üniversitesi kabul edilir ve Fâtih’in türbesi kıble yönündeki bahçede yer alır.</div>
 </div>
 
 <div class="mosque-card tr-card">
@@ -3538,7 +3565,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <h4 class="mosque-card-title">Mescid-i Aksâ</h4>
 <p>Müslümanların ilk kıblesi ve Peygamber Efendimizin (s.a.v.) İsrâ ve Mi‘râc gecesinde bütün peygamberlere imamlık yaptığı mübarek mescittir. Kıble Mescidi ve altın kubbeli Kubbetü’s-Sahrâ aynı kutsal avlunun (Harem-i Şerîf) parçalarıdır.</p>
-<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> İsrâ Sûresi’nin 1. ayetinde <em>“çevresi mübarek kılınan mescit”</em> diye zikredilir; Mekke ve Medine’den sonra özellikle ziyaret edilmesi tavsiye edilen üç büyük mescitten biridir.</div>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> İsrâ Sûresi’nin 1. ayetinde <em>“çevresi mübarek kılınan mescit”</em> diye zikredilir; Mekke ve Medine’den sonra özellikle ziyaret edilmesi tavsiye edilen üç büyük mescitten biridir ve Hz. Ömer’den (r.a.) beri ümmetin ortak emanetidir.</div>
 </div>
 
 <div class="mosque-card world-card">
@@ -3577,6 +3604,17 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="mosque-explorer-step-head"><span class="mosque-explorer-num">3</span><span>Cami Gezi Defteri Tut</span></div>
 <div>Gittiğin camilerin adını, şehrini, tarihini ve en sevdiğin özelliğini küçük bir deftere not et; yeni şehirler gördükçe kendi cami listeni sevgiyle büyüt!</div>
 </div>
+</div>
+</div>
+<div class="mosque-glossary-strip">
+<div class="mosque-glossary-head"><span>📖 Camilerdeki Sanat &amp; Mimari Kavramları</span><span class="mosque-glossary-pill">Mini Sözlük</span></div>
+<div class="mosque-glossary-grid">
+<div class="mosque-glossary-item"><span class="mosque-glossary-term">Hat:</span>Kur’an ayetlerini ve mübarek isimleri kamış kalemle güzel ve ölçülü yazma sanatı.</div>
+<div class="mosque-glossary-item"><span class="mosque-glossary-term">Çini:</span>Pişmiş toprağa mavi ve turkuaz desenler işlenerek yapılan parlak duvar süslemesi.</div>
+<div class="mosque-glossary-item"><span class="mosque-glossary-term">Külliye:</span>Merkezinde cami bulunan; okul, kütüphane, hastane ve aşevinden oluşan yapı topluluğu.</div>
+<div class="mosque-glossary-item"><span class="mosque-glossary-term">Kubbe &amp; Payanda:</span>Camiyi örten yarım küre tavan (kubbe) ile onu dıştan destekleyen sağlam duvar ayağı (payanda).</div>
+<div class="mosque-glossary-item"><span class="mosque-glossary-term">Mahfil &amp; Mihrap:</span>Müezzinin kamet getirdiği yüksek yer (mahfil) ve kıble yönünü gösteren oyuk bölüm (mihrap).</div>
+<div class="mosque-glossary-item"><span class="mosque-glossary-term">Vakfiye &amp; Medrese:</span>Bir hayır eserinin kurallarını yazan belge (vakfiye) ve tarihî İslam ilim okulu (medrese).</div>
 </div>
 </div>
 </div>
