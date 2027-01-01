@@ -1068,13 +1068,14 @@ body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 .np-step.vitir{background:#d1fae5;color:#065f46;border-color:#6ee7b7;}
 .np-arrow{color:#0d9488;font-weight:900;font-size:0.96rem;}
 .np-encourage{margin:0 0 11px;font-size:0.93rem;line-height:1.6;color:#1e293b;font-weight:600;padding:10px 13px;border-radius:12px;background:linear-gradient(135deg,#f0fdf4,#fffbeb);border-left:4px solid #10b981;}
-.np-detail-btn{border:1.5px solid #5eead4;background:#f0fdfa;color:#0f766e;font-family:inherit;font-size:0.83rem;font-weight:800;padding:7px 13px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all 0.18s ease;}
-.np-detail-btn:hover{background:#ccfbf1;border-color:#0d9488;}
+.np-detail-btn{width:100%;min-height:46px;border:1.6px solid #34d399;background:linear-gradient(135deg,#f0fdf4 0%,#dcfce7 100%);color:#065f46;font-family:inherit;font-size:0.86rem;font-weight:800;line-height:1.35;padding:10px 14px;border-radius:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:6px;box-shadow:0 2px 8px rgba(16,185,129,0.12);transition:all 0.18s ease;}
+.np-detail-btn:hover{background:linear-gradient(135deg,#dcfce7 0%,#bbf7d0 100%);border-color:#059669;transform:translateY(-1px);box-shadow:0 4px 12px rgba(5,150,105,0.18);}
 .np-detail-box{margin-top:9px;padding:10px 13px;border-radius:12px;background:linear-gradient(135deg,#f0fdfa 0%,#ecfdf5 100%);border:1.5px solid #5eead4;border-left:4px solid #0d9488;font-size:0.88rem;line-height:1.58;color:#065f46;font-weight:600;display:none;}
 .np-detail-box.open{display:block;}
-.np-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
-.np-niyet-btn{border:1.5px solid #fbbf24;background:#fffbeb;color:#92400e;font-family:inherit;font-size:0.83rem;font-weight:800;padding:7px 13px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all 0.18s ease;}
-.np-niyet-btn:hover{background:#fef3c7;border-color:#d97706;}
+.np-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch;width:100%;margin-top:2px;}
+@media(max-width:600px){.np-actions{grid-template-columns:1fr;}}
+.np-niyet-btn{width:100%;min-height:46px;border:1.6px solid #f59e0b;background:linear-gradient(135deg,#fefce8 0%,#fef3c7 100%);color:#92400e;font-family:inherit;font-size:0.86rem;font-weight:800;line-height:1.35;padding:10px 14px;border-radius:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:6px;box-shadow:0 2px 8px rgba(245,158,11,0.12);transition:all 0.18s ease;}
+.np-niyet-btn:hover{background:linear-gradient(135deg,#fef9c3 0%,#fde68a 100%);border-color:#d97706;transform:translateY(-1px);box-shadow:0 4px 12px rgba(217,119,6,0.18);}
 .np-niyet-box{margin-top:9px;padding:12px 14px;border-radius:13px;background:linear-gradient(135deg,#fffdf5 0%,#fffbeb 100%);border:1.5px solid #fcd34d;border-left:4px solid #d97706;display:none;}
 .np-niyet-box.open{display:block;}
 .np-niyet-list{display:flex;flex-direction:column;gap:7px;}
@@ -1087,7 +1088,18 @@ body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 .np-niyet-tip{margin:9px 0 0;padding-top:8px;border-top:1px dashed #fcd34d;font-size:0.84rem;line-height:1.52;color:#92400e;font-weight:700;}
 
 /* === v202: İlim Bayrağını Taşıyanlar (Asrın Yıldızları - 6 Rozet) === */
-.stars-strip{margin-top:18px;padding:16px 18px;border-radius:18px;background:#ffffff;border:1.8px solid #cbd5e1;box-shadow:0 6px 20px rgba(15,23,42,0.07);}
+.stars-glow-frame{margin-top:18px;padding:3px;border-radius:21px;background:linear-gradient(120deg,#10b981,#06b6d4,#f59e0b,#8b5cf6,#ec4899,#14b8a6,#10b981);background-size:320% 320%;animation:camiAdimBorderFlow 6s ease infinite;box-shadow:0 8px 24px rgba(14,116,144,0.14),0 0 14px rgba(251,191,36,0.16);}
+.stars-strip{margin-top:0;padding:16px 18px;border-radius:18px;background:linear-gradient(145deg,#ffffff 0%,#f8fafc 58%,#fffdf5 100%);border:none;}
+.altin-anahtar-strip{margin-top:14px;padding:2.5px;border-radius:16px;background:linear-gradient(120deg,#f59e0b,#10b981,#06b6d4,#f59e0b);background-size:260% 260%;animation:camiAdimBorderFlow 7s ease infinite;box-shadow:0 5px 16px rgba(217,119,6,0.12);}
+.altin-anahtar-inner{border-radius:13.5px;padding:12px 15px;background:linear-gradient(135deg,#fffbeb 0%,#fef9c3 32%,#ecfdf5 100%);display:flex;align-items:flex-start;gap:10px;font-size:0.87rem;font-weight:700;color:#78350f;line-height:1.58;}
+.altin-anahtar-ico{font-size:1.25rem;line-height:1.2;flex-shrink:0;margin-top:1px;}
+.namaz-kavram-acc{margin-top:11px;border-radius:16px;background:linear-gradient(145deg,#ffffff,#f0f9ff);border:1.8px solid #bae6fd;box-shadow:0 4px 14px rgba(14,116,144,0.06);overflow:hidden;}
+.namaz-kavram-toggle{width:100%;border:none;background:transparent;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;font-family:inherit;text-align:left;transition:background 0.16s ease;}
+.namaz-kavram-toggle:hover{background:rgba(186,230,253,0.28);}
+.namaz-kavram-toggle-title{font-size:0.96rem;font-weight:900;color:#075985;line-height:1.35;}
+.namaz-kavram-toggle-pill{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:999px;background:#e0f2fe;border:1.3px solid #7dd3fc;color:#0369a1;font-size:0.79rem;font-weight:800;white-space:nowrap;flex-shrink:0;}
+.namaz-kavram-body{display:none;padding:2px 15px 15px;border-top:1px dashed #bae6fd;}
+.namaz-kavram-body.open{display:block;}
 .stars-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
 .stars-title{margin:0;font-size:1.05rem;font-weight:900;color:#065f46;}
 .stars-intro{margin:0 0 13px;padding:12px 15px;border-radius:14px;background:linear-gradient(135deg,#ecfdf5 0%,#f0fdfa 55%,#fffbeb 100%);border:1.5px solid #99f6e4;border-left:5px solid #059669;box-shadow:0 3px 10px rgba(5,150,105,0.06);font-size:0.93rem;line-height:1.62;color:#1e293b;font-weight:600;}
@@ -2834,9 +2846,19 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <button id="namaz-next" class="btn btn-primary" onclick="changeNamazStep(1)">Sonraki →</button>
 </div>
 </div>
-<div class="card" style="background:linear-gradient(145deg,#ffffff,#f0f9ff); border:2px solid #bae6fd; margin-top:14px;">
-<h4 style="font-size:1.05rem; font-weight:900; color:#075985; margin:0 0 6px;">📌 Namazda Geçen Temel Kavramlar (Şâfiî)</h4>
-<p style="font-size:0.88rem; font-weight:600; color:var(--text-muted); margin:0 0 12px;">Namaz adımlarında geçen Arapça kavramların kısa ve kolay anlamları:</p>
+<div class="altin-anahtar-strip" aria-label="Altın Anahtar">
+<div class="altin-anahtar-inner">
+<span class="altin-anahtar-ico" aria-hidden="true">🔑</span>
+<div><strong>Altın Anahtar (Karıştırmamak İçin):</strong> <strong>İ'tidâl</strong> = <em>Ayakta</em> doğrulup beklemek &bull; <strong>Celse</strong> = <em>Oturup</em> (iki secde arası) beklemek &bull; <strong>Tuma'nîne</strong> = Rükû, İ'tidâl, Secde ve Celse'nin hepsinde <em>en az bir “<span class="arabic-inline arabic-nowrap" lang="ar">سُبْحَانَ اللّٰهِ</span>” diyecek kadar sakin duraklamak</em> (Şâfiî'de farzdır).</div>
+</div>
+</div>
+<div class="namaz-kavram-acc" id="namaz-kavram-acc">
+<button type="button" class="namaz-kavram-toggle" id="namaz-kavram-toggle" aria-expanded="false" aria-controls="namaz-kavram-body" onclick="toggleNamazKavramlar()">
+<span class="namaz-kavram-toggle-title">📌 Namazda Geçen Temel Kavramlar (Şâfiî) — Görmek için tıkla</span>
+<span class="namaz-kavram-toggle-pill" id="namaz-kavram-pill">Aç ▾</span>
+</button>
+<div class="namaz-kavram-body" id="namaz-kavram-body">
+<p style="font-size:0.86rem; font-weight:600; color:var(--text-muted); margin:10px 0 11px;">Namaz adımlarında geçen Arapça kavramların kısa ve kolay anlamları:</p>
 <div class="cards-grid-2" style="gap:10px;">
 <div class="kid-card emerald-tint" style="padding:11px 13px;">
 <div style="font-weight:900; color:var(--emerald-900); font-size:0.93rem;">🙌 İftitah Tekbiri</div>
@@ -2870,8 +2892,6 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div style="font-weight:900; color:#5b21b6; font-size:0.93rem;">👋 Selâm (Namazı Bitirmek)</div>
 <p style="margin:3px 0 0; font-size:0.85rem;">Son oturuşta dualardan sonra başı sağa çevirip “<span class="arabic-inline arabic-nowrap" lang="ar">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ</span>” diyerek namazdan çıkmaktır (Şâfiî'de ilk selâm rükün, sola verilen ikinci selâm sünnettir).</p>
 </div>
-<div style="grid-column:1 / -1; margin-top:4px; padding:11px 14px; border-radius:12px; background:linear-gradient(135deg,#fffbeb,#ecfdf5); border:1.5px solid #fcd34d; font-size:0.87rem; font-weight:700; color:#78350f; line-height:1.55;">
-🔑 <strong>Altın Anahtar (Karıştırmamak İçin):</strong> <strong>İ'tidâl</strong> = <em>Ayakta</em> doğrulup beklemek &bull; <strong>Celse</strong> = <em>Oturup</em> (iki secde arası) beklemek &bull; <strong>Tuma'nîne</strong> = Rükû, İ'tidâl, Secde ve Celse'nin hepsinde <em>en az bir “<span class="arabic-inline arabic-nowrap" lang="ar">سُبْحَانَ اللّٰهِ</span>” diyecek kadar sakin duraklamak</em> (Şâfiî'de farzdır).
 </div>
 </div>
 </div>
@@ -3685,6 +3705,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;"><h4 style="font-size:1.08rem; font-weight:900; color:var(--emerald-900); margin:0;">🌟 2. İnançta (İtikadda) Mezhep İmamımız: İmam Ebü'l-Hasan el-Eş'arî (rh.a.)</h4><span class="deep-badge deep-only">🌿 Derinleşen Bilgi • 10–14 Yaş</span></div>
 <div class="kunye-strip"><div class="kunye-item"><strong>Doğum</strong>H. 260 / M. 874 — Basra</div><div class="kunye-item"><strong>Vefat</strong>H. 324 / M. 936 — Bağdat</div><div class="kunye-item"><strong>En Meşhur Eserleri</strong><em>el-Lüma‘</em>, <em>el-İbâne</em>, <em>Makâlâtü'l-İslâmiyyîn</em></div><div class="kunye-item"><strong>Ayırt Edici Katkı</strong>Kur'an ve Sünnet'i aklî delillerle savunan Ehl-i Sünnet kelâm ekolü</div></div>
 <div id="imam-esari-grid" class="cards-grid-2"></div>
+<div class="stars-glow-frame">
 <div class="stars-strip" id="asrin-yildizlari-box">
 <div class="stars-head">
 <h4 class="stars-title">🌟 İlim Bayrağını Taşıyanlar (Asrın Yıldızları)</h4>
@@ -3707,6 +3728,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="star-deep-badge" id="star-card-deep"></span>
 </div>
 <p class="star-card-msg" id="star-card-msg"></p>
+</div>
 </div>
 </div>
 </div>
@@ -11914,6 +11936,17 @@ function toggleNamazNiyet() {
   btnEl.textContent = isOpen
     ? "🤲 Nasıl Niyet Ederim? (Gizle) ▴"
     : "🤲 Nasıl Niyet Ederim? (Öğrenmek için tıkla) ▾";
+  if (typeof playGentleChime === "function") playGentleChime(false);
+}
+
+function toggleNamazKavramlar() {
+  const bodyEl = document.getElementById("namaz-kavram-body");
+  const btnEl = document.getElementById("namaz-kavram-toggle");
+  const pillEl = document.getElementById("namaz-kavram-pill");
+  if (!bodyEl || !btnEl) return;
+  const isOpen = bodyEl.classList.toggle("open");
+  btnEl.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  if (pillEl) pillEl.textContent = isOpen ? "Kapat ▴" : "Aç ▾";
   if (typeof playGentleChime === "function") playGentleChime(false);
 }
 
