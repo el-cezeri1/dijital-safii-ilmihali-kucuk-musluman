@@ -990,8 +990,9 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 @media (max-width:560px){.mujde-strip{flex-direction:column;align-items:flex-start;padding:14px 14px;}.mujde-icon-box{width:50px;height:50px;}}
 
 /* === v202: İnteraktif Namaz Rehberi (Pastel Tek Kart) === */
-.vakit-legend-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 13px;border-radius:14px;background:linear-gradient(135deg,#f8fafc 0%,#f0fdf4 55%,#fffbeb 100%);border:1.5px solid #cbd5e1;box-shadow:0 3px 10px rgba(15,23,42,0.04);}
-.vakit-legend-items{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:0.81rem;font-weight:800;color:#1e293b;}
+.vakit-legend-bar{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 0 14px;padding:11px 14px;border-radius:14px;background:linear-gradient(135deg,#f8fafc 0%,#f0fdf4 55%,#fffbeb 100%);border:1.5px solid #cbd5e1;box-shadow:0 3px 10px rgba(15,23,42,0.04);}
+.vakit-legend-items{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:0.81rem;font-weight:800;color:#1e293b;}
+@media(max-width:720px){.vakit-legend-items{justify-content:center;}}
 .vl-item{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:#ffffff;border:1.2px solid #e2e8f0;}
 .vl-item.farz{border-color:#7dd3fc;color:#075985;background:#f0f9ff;}
 .vl-item.muekked{border-color:#d8b4fe;color:#5b21b6;background:#faf5ff;}
@@ -2684,10 +2685,10 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="vakit-legend-bar" aria-label="Renk anahtarı">
 <div class="vakit-legend-items">
 <span class="vl-item farz">🔵 Farz: Kesin kılınır</span>
-<span class="vl-item muekked">🟣 Müekked: Sevgili Peygamberimizin (s.a.v.) hiç bırakmadığı</span>
+<span class="vl-item muekked">🟣 Müekked: Sevgili Peygamberimizin (s.a.v.) hiç terk etmediği</span>
 <span class="vl-item gayri">🟡 Gayr-ı Müekked: İsteğe bağlı ekstra sevap</span>
 </div>
-<button type="button" class="vakit-legend-link" onclick="openRevatibSubtab()">🌿 Detayını Öğren →</button>
+<button type="button" class="vakit-legend-link" onclick="openRevatibSubtab()">🌿 Detaylarını Öğren →</button>
 </div>
 <div class="table-wrap">
 <table class="prayer-table">
@@ -2705,7 +2706,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <td class="col-vakit">🌅 Sabah</td>
 <td class="col-sunnet"><span class="rakat-pill rakat-muekked">2 Müekked</span></td>
 <td class="col-farz"><span class="rakat-pill rakat-farz">2 Farz</span></td>
-<td class="col-sunnet" style="color:#64748b;">—</td>
+<td class="col-sunnet" style="color:#64748b; font-weight:700;">Yok</td>
 <td class="col-not">2. rekâtta rükûdan sonra <strong>Kunut</strong> okunur.</td>
 </tr>
 <tr>
@@ -2719,7 +2720,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <td class="col-vakit">🌤️ İkindi</td>
 <td class="col-sunnet"><span class="rakat-pill rakat-sunnet">4 Gayr-ı Müekked</span></td>
 <td class="col-farz"><span class="rakat-pill rakat-farz">4 Farz</span></td>
-<td class="col-sunnet" style="color:#64748b;">—</td>
+<td class="col-sunnet" style="color:#64748b; font-weight:700;">Yok</td>
 <td class="col-not">Sünneti 2+2 şeklinde kılmak daha sevaplıdır (daha faziletli).</td>
 </tr>
 <tr>
@@ -2769,7 +2770,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 <div class="kosk-goal-bar" id="kosk-goal-bar">
 <div class="kosk-head">
-<h4 class="kosk-title"><span class="kosk-basic-only">🏰 Günün Hedefi: Cennette Bir Köşk!</span><span class="kosk-deep-only">✨ Günün Hedefi: Peygamberimizin (s.a.v.) İzinde 12 Rekât</span></h4>
+<h4 class="kosk-title">🏰 Günün Hedefi: Cennette Bir Köşk ve Peygamberimizin (s.a.v.) İzinde 12 Rekât</h4>
 <div class="kosk-meta">
 <span class="kosk-counter" id="kosk-counter">0 / 12 Rekât</span>
 <button type="button" class="kosk-reset-btn" onclick="resetKoskGoal()" title="Bugünkü işaretleri temizle">Sıfırla ↻</button>
@@ -3397,7 +3398,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <td class="col-vakit">🌅 Sabah</td>
 <td class="col-sunnet"><span class="rakat-pill rakat-muekked">2 Müekked</span></td>
 <td class="col-farz"><span class="rakat-pill rakat-farz">2 Farz</span></td>
-<td class="col-sunnet" style="color:#64748b;">— (Yok)</td>
+<td class="col-sunnet" style="color:#64748b; font-weight:700;">Yok</td>
 <td class="col-toplam"><strong>4 Rekât</strong></td>
 </tr>
 <tr>
@@ -3411,7 +3412,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <td class="col-vakit">🌤️ İkindi</td>
 <td class="col-sunnet"><span class="rakat-pill rakat-sunnet">4 Gayr-ı Müekked (2+2)</span></td>
 <td class="col-farz"><span class="rakat-pill rakat-farz">4 Farz</span></td>
-<td class="col-sunnet" style="color:#64748b;">— (Yok)</td>
+<td class="col-sunnet" style="color:#64748b; font-weight:700;">Yok</td>
 <td class="col-toplam"><strong>4 Rekât</strong> <span style="display:block; font-size:0.81rem; color:#334155; margin-top:2px;">İsteğe bağlı +4 ek ile <strong>8 Rekât</strong></span></td>
 </tr>
 <tr>
@@ -11475,10 +11476,26 @@ function renderKoskGoal() {
 
 function toggleKoskItem(key, idx) {
   const doneMap = loadKoskState();
+  let prevTotal = 0;
+  Object.keys(KOSK_RAKATS).forEach((k) => { if (doneMap[k]) prevTotal += KOSK_RAKATS[k]; });
   doneMap[key] = !doneMap[key];
   saveKoskState(doneMap);
+  let newTotal = 0;
+  Object.keys(KOSK_RAKATS).forEach((k) => { if (doneMap[k]) newTotal += KOSK_RAKATS[k]; });
   renderKoskGoal();
-  if (typeof playScaledStepChime === "function") playScaledStepChime(idx, 5);
+  if (prevTotal < 12 && newTotal >= 12) {
+    if (typeof launchConfetti === "function") launchConfetti();
+    if (typeof playGentleChime === "function") playGentleChime(true);
+    if (typeof openModal === "function") {
+      openModal(
+        "🏰🎉",
+        "Maşallah! Bugünün 12 Rekât Revâtib Sünnet Hedefini Tamamladın!",
+        "Peygamber Efendimizin (s.a.v.) izinde 12 rekât sünneti tamamlayarak cennette bir köşk müjdesine talip oldun. Rabbimiz bütün ibadetlerini kabul etsin!"
+      );
+    }
+  } else if (typeof playScaledStepChime === "function") {
+    playScaledStepChime(idx, 5);
+  }
 }
 
 function resetKoskGoal() {
