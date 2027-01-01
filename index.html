@@ -999,6 +999,8 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .vakit-legend-link{border:1.5px solid #34d399;background:linear-gradient(135deg,#ecfdf5,#d1fae5);color:#065f46;font-family:inherit;font-size:0.79rem;font-weight:800;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:all 0.16s ease;}
 .vakit-legend-link:hover{background:#a7f3d0;border-color:#059669;transform:translateY(-1px);}
 .kosk-goal-bar{margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fffbeb 0%,#ecfdf5 60%,#f0f9ff 100%);border:1.8px solid #fbbf24;border-left:5px solid #d97706;box-shadow:0 5px 16px rgba(217,119,6,0.10);}
+body.hide-deep-mode .kosk-deep-only{display:none!important;}
+body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 .kosk-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
 .kosk-title{margin:0;font-size:0.98rem;font-weight:900;color:#78350f;display:flex;align-items:center;gap:6px;}
 .kosk-meta{display:flex;align-items:center;gap:7px;}
@@ -1043,13 +1045,13 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .np-niyet-box{margin-top:9px;padding:12px 14px;border-radius:13px;background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 100%);border:1.5px solid #fcd34d;border-left:4px solid #d97706;display:none;}
 .np-niyet-box.open{display:block;}
 .np-niyet-list{display:flex;flex-direction:column;gap:7px;}
-.np-niyet-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;padding:8px 11px;border-radius:10px;background:rgba(255,255,255,0.94);border:1px solid #e2e8f0;font-size:0.94rem;line-height:1.58;color:#1e293b;font-weight:600;}
-.np-niyet-tag{display:inline-block;padding:3px 9px;border-radius:8px;font-size:0.85rem;font-weight:900;white-space:nowrap;border:1px solid transparent;}
+.np-niyet-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px;padding:7px 10px;border-radius:10px;background:rgba(255,255,255,0.94);border:1px solid #e2e8f0;font-size:0.86rem;line-height:1.54;color:#1e293b;font-weight:600;}
+.np-niyet-tag{display:inline-block;padding:2px 8px;border-radius:8px;font-size:0.78rem;font-weight:900;white-space:nowrap;border:1px solid transparent;}
 .np-niyet-tag.sunnet-m{background:#f3e8ff;color:#6b21a8;border-color:#d8b4fe;}
 .np-niyet-tag.sunnet-g{background:#fef3c7;color:#92400e;border-color:#fcd34d;}
 .np-niyet-tag.farz{background:#e0f2fe;color:#075985;border-color:#7dd3fc;}
 .np-niyet-tag.vitir{background:#d1fae5;color:#065f46;border-color:#6ee7b7;}
-.np-niyet-tip{margin:10px 0 0;padding-top:9px;border-top:1px dashed #cbd5e1;font-size:0.91rem;line-height:1.56;color:#065f46;font-weight:700;}
+.np-niyet-tip{margin:9px 0 0;padding-top:8px;border-top:1px dashed #cbd5e1;font-size:0.84rem;line-height:1.52;color:#065f46;font-weight:700;}
 
 /* === v202: İlim Bayrağını Taşıyanlar (Asrın Yıldızları - 6 Rozet) === */
 .stars-strip{margin-top:18px;padding:16px 18px;border-radius:18px;background:#ffffff;border:1.8px solid #cbd5e1;box-shadow:0 6px 20px rgba(15,23,42,0.07);}
@@ -2682,10 +2684,10 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="vakit-legend-bar" aria-label="Renk anahtarı">
 <div class="vakit-legend-items">
 <span class="vl-item farz">🔵 Farz: Kesin kılınır</span>
-<span class="vl-item muekked">🟣 Müekked: Peygamberimizin hiç bırakmadığı</span>
+<span class="vl-item muekked">🟣 Müekked: Sevgili Peygamberimizin (s.a.v.) hiç bırakmadığı</span>
 <span class="vl-item gayri">🟡 Gayr-ı Müekked: İsteğe bağlı ekstra sevap</span>
 </div>
-<button type="button" class="vakit-legend-link" onclick="openTopic('ibadet','sunnet-namazlar')">🌿 Detayını Öğren →</button>
+<button type="button" class="vakit-legend-link" onclick="openRevatibSubtab()">🌿 Detayını Öğren →</button>
 </div>
 <div class="table-wrap">
 <table class="prayer-table">
@@ -2748,8 +2750,8 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <span class="badge badge-farz">7–14 Yaş • Şâfiî Vakit Rehberi</span>
 </div>
 <div class="np-tabs" role="tablist" aria-label="Namaz Vakitleri">
-<button type="button" class="np-tab" data-vakit="sabah" onclick="selectNamazVakit('sabah',0)">🌅 Sabah</button>
-<button type="button" class="np-tab active" data-vakit="ogle" onclick="selectNamazVakit('ogle',1)">☀️ Öğle</button>
+<button type="button" class="np-tab active" data-vakit="sabah" onclick="selectNamazVakit('sabah',0)">🌅 Sabah</button>
+<button type="button" class="np-tab" data-vakit="ogle" onclick="selectNamazVakit('ogle',1)">☀️ Öğle</button>
 <button type="button" class="np-tab" data-vakit="ikindi" onclick="selectNamazVakit('ikindi',2)">🌤️ İkindi</button>
 <button type="button" class="np-tab" data-vakit="aksam" onclick="selectNamazVakit('aksam',3)">🌇 Akşam</button>
 <button type="button" class="np-tab" data-vakit="yatsi" onclick="selectNamazVakit('yatsi',4)">🌙 Yatsı</button>
@@ -2758,22 +2760,22 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="np-flow" id="np-flow"></div>
 <p class="np-encourage" id="np-encourage"></p>
 <div class="np-actions">
+<button type="button" class="np-niyet-btn" id="np-niyet-btn" onclick="toggleNamazNiyet()">🤲 Nasıl Niyet Ederim? (Öğrenmek için tıkla) ▾</button>
 <button type="button" class="np-detail-btn" id="np-detail-btn" onclick="toggleNamazIncelik()">💡 Neden &amp; Nasıl? (Şâfiî İnceliği) ▾</button>
-<button type="button" class="np-niyet-btn" id="np-niyet-btn" onclick="toggleNamazNiyet()">🤲 Nasıl Niyet Ederim? ▾</button>
 </div>
-<div class="np-detail-box" id="np-detail-box"></div>
 <div class="np-niyet-box" id="np-niyet-box"></div>
+<div class="np-detail-box" id="np-detail-box"></div>
 </div>
 </div>
 <div class="kosk-goal-bar" id="kosk-goal-bar">
 <div class="kosk-head">
-<h4 class="kosk-title">🏰 Günün Hedefi: Cennette Bir Köşk!</h4>
+<h4 class="kosk-title"><span class="kosk-basic-only">🏰 Günün Hedefi: Cennette Bir Köşk!</span><span class="kosk-deep-only">✨ Günün Hedefi: Peygamberimizin (s.a.v.) İzinde 12 Rekât</span></h4>
 <div class="kosk-meta">
 <span class="kosk-counter" id="kosk-counter">0 / 12 Rekât</span>
 <button type="button" class="kosk-reset-btn" onclick="resetKoskGoal()" title="Bugünkü işaretleri temizle">Sıfırla ↻</button>
 </div>
 </div>
-<p class="kosk-sub">Farzlara bağlı <strong>12 rekât</strong> revâtib sünneti (10 müekked + öğleden önce +2 ek) tamamladıkça aşağıdaki kutucuklara dokun; Peygamber Efendimizin (s.a.v.) müjdelediği büyük sevaba ortak ol <em>(Müslim, Tirmizî)</em>:</p>
+<p class="kosk-sub"><span class="kosk-basic-only">Farzlara bağlı <strong>12 rekât</strong> revâtib sünneti (10 müekked + öğleden önce +2 ek) tamamladıkça aşağıdaki kutucuklara dokun; Peygamber Efendimizin (s.a.v.) müjdelediği büyük sevaba ortak ol <em>(Müslim, Tirmizî)</em>:</span><span class="kosk-deep-only">Farz namazların yanına eklenen <strong>12 rekât</strong> revâtib sünnet, hem ibadetlerimizi eksiksiz kılar hem de Allah’a olan sevgimizi ve Peygamberimize (s.a.v.) bağlılığımızı gösterir. Peygamberimiz (s.a.v.) bu sünnetlere devam edenlere cennette bir köşk müjdelemiştir <em>(Müslim, Tirmizî)</em>:</span></p>
 <div class="kosk-track"><div class="kosk-fill" id="kosk-fill"></div></div>
 <div class="kosk-checks" id="kosk-checks">
 <button type="button" class="kosk-chip" data-key="sabah" data-rakat="2" onclick="toggleKoskItem('sabah',0)">⬜ 🌅 Sabah 2</button>
@@ -7527,6 +7529,13 @@ panel.classList.toggle("active", panel.id === `topic-${pageId}-${topicKey}`);
 });
 }
 }
+function openRevatibSubtab() {
+openTopic("ibadet", "sunnet-namazlar");
+const revBtn = document.querySelector('#topic-ibadet-sunnet-namazlar .subtab-btn[onclick*="revatib"]');
+if (revBtn) switchSubtab("sunnet", "revatib", revBtn);
+const panel = document.getElementById("topic-ibadet-sunnet-namazlar");
+if (panel) panel.scrollIntoView({ behavior: "smooth", block: "start" });
+}
 function switchSubtab(group, tabKey, clickedBtn) {
 stopSpeaking();
 const parent = clickedBtn.parentElement;
@@ -11397,7 +11406,7 @@ function selectNamazVakit(key, idx, silent) {
     niyetEl.innerHTML = `<div class="np-niyet-list">${rowsHtml}</div><p class="np-niyet-tip">📌 Unutma: Şâfiî mezhebinde kalpten niyet etmek farz, dil ile söylemek sünnettir; niyetini tam “<span class="arabic-inline arabic-nowrap" lang="ar">اللّٰهُ أَكْبَرُ</span>” derken kalbinden geçirmeyi unutma. 2+2 kılınan sünnetlerde iki bölümde de aynı şekilde niyet edilir.</p>`;
     niyetEl.classList.remove("open");
   }
-  if (niyetBtnEl) niyetBtnEl.textContent = "🤲 Nasıl Niyet Ederim? ▾";
+  if (niyetBtnEl) niyetBtnEl.textContent = "🤲 Nasıl Niyet Ederim? (Öğrenmek için tıkla) ▾";
   if (!silent && typeof playScaledStepChime === "function") {
     playScaledStepChime(idx, 5);
   }
@@ -11484,8 +11493,8 @@ function toggleNamazNiyet() {
   if (!niyetEl || !btnEl) return;
   const isOpen = niyetEl.classList.toggle("open");
   btnEl.textContent = isOpen
-    ? "🤲 Nasıl Niyet Ederim? ▴"
-    : "🤲 Nasıl Niyet Ederim? ▾";
+    ? "🤲 Nasıl Niyet Ederim? (Gizle) ▴"
+    : "🤲 Nasıl Niyet Ederim? (Öğrenmek için tıkla) ▾";
   if (typeof playGentleChime === "function") playGentleChime(false);
 }
 
@@ -11549,7 +11558,7 @@ function selectAsrinYildizi(idx, silent) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-  selectNamazVakit("ogle", 1, true);
+  selectNamazVakit("sabah", 0, true);
   renderKoskGoal();
   selectAsrinYildizi(0, true);
 });
