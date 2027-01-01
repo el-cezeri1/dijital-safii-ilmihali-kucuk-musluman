@@ -1349,15 +1349,22 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .mosque-glossary-item:nth-child(3) .mosque-glossary-term,.mosque-glossary-item:nth-child(6) .mosque-glossary-term{color:#92400e;}
 
 .sunnet-toggle-card{margin-top:14px;padding:14px 16px;}
-.sunnet-toggle-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px solid #6ee7b7;background:linear-gradient(135deg,#ecfdf5 0%,#f0fdfa 100%);color:#065f46;font-family:inherit;font-size:0.95rem;font-weight:900;padding:11px 15px;border-radius:13px;cursor:pointer;text-align:left;transition:all 0.18s ease;}
-.sunnet-toggle-btn:hover{background:linear-gradient(135deg,#d1fae5 0%,#ccfbf1 100%);border-color:#10b981;}
-.sunnet-toggle-btn .stb-arrow{font-size:0.88rem;font-weight:900;transition:transform 0.2s ease;flex-shrink:0;}
+.sunnet-toggle-btn{width:100%;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid #10b981;background:linear-gradient(135deg,#ecfdf5 0%,#d1fae5 100%);color:#065f46;font-family:inherit;font-size:1.02rem;font-weight:900;line-height:1.35;padding:12px 18px;border-radius:14px;cursor:pointer;text-align:center;box-shadow:0 3px 10px rgba(16,185,129,0.16);transition:all 0.18s ease;}
+.sunnet-toggle-btn:hover{background:linear-gradient(135deg,#d1fae5 0%,#a7f3d0 100%);border-color:#059669;transform:translateY(-1px);box-shadow:0 5px 14px rgba(5,150,105,0.22);}
+.sunnet-toggle-btn .stb-arrow{font-size:0.9rem;font-weight:900;transition:transform 0.2s ease;flex-shrink:0;}
 .sunnet-toggle-btn.open .stb-arrow{transform:rotate(180deg);}
-.sunnet-toggle-body{display:none;margin-top:12px;}
+.sunnet-toggle-body{display:none;margin-top:13px;}
 .sunnet-toggle-body.open{display:block;}
-.compact-rule-list{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:0.87rem;line-height:1.54;color:var(--text-body);}
-.compact-rule-list li{margin:0;}
-.compact-rule-note{margin:7px 0 0;font-size:0.83rem;line-height:1.48;color:#9f1239;font-weight:700;}
+.compact-rule-list{margin:6px 0 0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:6px;font-size:0.87rem;line-height:1.54;color:var(--text-body);}
+.compact-rule-list li{position:relative;padding-left:18px;margin:0;}
+.compact-rule-list li::before{content:"✦";position:absolute;left:0;top:1px;color:#059669;font-size:0.78rem;line-height:1.55;}
+.kid-card.gold-tint .compact-rule-list li::before{color:#d97706;}
+.kid-card.rose-tint .compact-rule-list li::before{color:#e11d48;}
+.kid-card.sky-tint .compact-rule-list li::before{color:#0284c7;}
+.thin-fiqh-strip{margin-top:12px;padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,#f0fdfa 0%,#ecfeff 100%);border:1.5px solid #67e8f9;border-left:4px solid #0891b2;font-size:0.85rem;line-height:1.56;color:#155e75;font-weight:700;}
+.thin-fiqh-strip strong{color:#0e7490;}
+.oruc-not-strip{margin-top:12px;padding:10px 14px;border-radius:12px;background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 100%);border:1.5px solid #fcd34d;border-left:4px solid #d97706;font-size:0.85rem;line-height:1.56;color:#78350f;font-weight:700;}
+.oruc-not-strip strong{color:#92400e;}
 </style>
 </head>
 <body>
@@ -2561,26 +2568,29 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 </div>
 <div class="card sunnet-toggle-card">
-<button type="button" class="sunnet-toggle-btn" id="abdest-sunnet-btn" onclick="toggleSunnetPanel('abdest-sunnet-body', this)"><span>✨ Şâfiî’de Abdestin Başlıca Sünnetleri <span style="font-weight:700; font-size:0.83rem; color:#047857;">(Öğrenmek için tıkla)</span></span><span class="stb-arrow">▾</span></button>
+<button type="button" class="sunnet-toggle-btn" id="abdest-sunnet-btn" onclick="toggleSunnetPanel('abdest-sunnet-body', this)"><span>✨ Şâfiî’de Abdestin Başlıca Sünnetleri (Öğrenmek için tıkla)</span><span class="stb-arrow">▾</span></button>
 <div class="sunnet-toggle-body" id="abdest-sunnet-body">
 <div class="cards-grid-2">
 <div class="kid-card emerald-tint">
 <div class="kid-card-head"><span style="font-size:1.35rem;">💧</span><h4>Başlangıç ve Yıkama Sünnetleri</h4></div>
 <ul class="compact-rule-list">
-<li><strong>Besmele ve Eller:</strong> Başlarken Besmele çekmek ve elleri bileklere kadar 3 kez yıkamak.</li>
-<li><strong>Misvak, Ağız ve Burun:</strong> Misvak kullanmak (veya diş fırçalamak), ağza (<em>mazmaza</em>) ve burna (<em>istinşâk</em>) 3’er kez su vermek.</li>
-<li><strong>Sağdan Başlamak &amp; 3’er Kez:</strong> Yıkanan organları 3’er kez yıkamak, kol ve ayaklara sağdan başlamak.</li>
+<li><strong>Besmele ve Eller:</strong> Abdeste Besmele ile başlamak ve elleri bileklere kadar 3 kez yıkamak.</li>
+<li><strong>Misvak Kullanmak:</strong> Ağzı yıkamadan önce misvakla (veya diş fırçasıyla) dişleri temizlemek.</li>
+<li><strong>Ağız ve Burun:</strong> Ağza (<em>mazmaza</em>) ve burna (<em>istinşâk</em>) 3’er kez su verip güzelce temizlemek.</li>
+<li><strong>Sağdan &amp; 3’er Kez:</strong> Yıkanan organları 3’er kez yıkamak; kolları ve ayakları yıkamaya sağdan başlamak.</li>
 </ul>
 </div>
 <div class="kid-card sky-tint">
 <div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Mesih, Edep ve Bitiş Sünnetleri</h4></div>
 <ul class="compact-rule-list">
-<li><strong>Başın Tamamı &amp; Kulaklar:</strong> Başın tamamını ve ardından kulakların içini-dışını 3’er kez meshetmek.</li>
-<li><strong>Parmak Araları &amp; Peş Peşe:</strong> Parmak aralarını ovalamak (<em>hilallemek</em>) ve organlar kurumadan ara vermeden abdesti tamamlamak (<em>müvâlât</em>).</li>
-<li><strong>İsraf Etmemek &amp; Dua:</strong> Suyu ölçülü kullanmak, kıbleye yönelmek ve abdest bitince Kelime-i Şehâdet okuyup dua etmek.</li>
+<li><strong>Başın Tamamı &amp; Kulaklar:</strong> Başın tamamını ve ardından kulakların içini-dışını yeni suyla 3’er kez meshetmek.</li>
+<li><strong>Parmak Araları:</strong> El ve ayak parmaklarının aralarını birbirine geçirerek (<em>hilallemek</em>) temizlemek.</li>
+<li><strong>Peş Peşe Almak:</strong> Bir organ kurumadan diğerine geçerek abdesti ara vermeden (<em>müvâlât</em>) tamamlamak.</li>
+<li><strong>İsraf Etmemek &amp; Dua:</strong> Suyu ölçülü kullanmak, kıbleye yönelmek ve bitince Kelime-i Şehâdet okuyup dua etmek.</li>
 </ul>
 </div>
 </div>
+<div class="thin-fiqh-strip">💡 <strong>Şâfiî İnceliği (Ense Meshi):</strong> Şâfiî mezhebinin temel kaynaklarına göre abdestte boynu (enseyi) meshetmek sünnet değildir ve yapılmaz. Hanefî mezhebinde ise edep (<em>müstehap</em> — yapılması güzel görülen) olarak uygulanır; bu bir mezhep farklılığıdır, her Müslüman kendi mezhebinin ölçüsüne göre abdest alır.</div>
 </div>
 </div>
 </div>
@@ -2967,25 +2977,25 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div id="namaz-rukun-grid" class="cards-grid-3"></div>
 </div>
 <div class="card sunnet-toggle-card">
-<button type="button" class="sunnet-toggle-btn" id="namaz-sunnet-btn" onclick="toggleSunnetPanel('namaz-sunnet-body', this)"><span>🌿 Şâfiî’de Namazın Sünnetleri: Eb‘âz &amp; Hey’ât <span style="font-weight:700; font-size:0.83rem; color:#047857;">(Aç / Kapa)</span></span><span class="stb-arrow">▾</span></button>
+<button type="button" class="sunnet-toggle-btn" id="namaz-sunnet-btn" onclick="toggleSunnetPanel('namaz-sunnet-body', this)"><span>🌿 Şâfiî’de Namazın Sünnetleri: Eb‘âz &amp; Hey’ât (Aç / Kapa)</span><span class="stb-arrow">▾</span></button>
 <div class="sunnet-toggle-body" id="namaz-sunnet-body">
 <div class="cards-grid-2">
 <div class="kid-card gold-tint">
-<div class="kid-card-head"><span style="font-size:1.35rem;">🌟</span><h4>Eb‘âz Sünnetleri (Sehiv Secdesi Gerektirenler)</h4></div>
+<div class="kid-card-head"><span style="font-size:1.35rem;">🌟</span><h4>Eb‘âz Sünnetleri (Kuvvetli Sünnetler)</h4></div>
 <ul class="compact-rule-list">
-<li><strong>İlk Oturuş &amp; Teşehhüd:</strong> 3 ve 4 rekâtlı namazlarda 2. rekât sonunda oturup <em>Ettehiyyâtü</em> okumak.</li>
-<li><strong>Salavâtlar:</strong> İlk oturuşta Peygamberimize (s.a.v.) kısa salavât, son oturuşta âline (ailesine) de salavât getirmek.</li>
-<li><strong>Kunut Duası:</strong> Sabah farzının 2. rekâtında (ve Ramazan’ın ikinci yarısında Vitir’de) rükûdan sonra ayakta Kunut okumak.</li>
-<li><strong>Kuralı:</strong> Unutulursa namaz bozulmaz; selam vermeden hemen önce <strong>sehiv (yanılma) secdesi</strong> yapılır.</li>
+<li><strong>İlk Oturuş &amp; Teşehhüd:</strong> 3 ve 4 rekâtlı namazlarda 2. rekât sonunda oturmak ve Tahiyyat (<em>teşehhüd</em>) duasını okumak.</li>
+<li><strong>Salavât Getirmek:</strong> İlk oturuşta Peygamberimize (s.a.v.) kısa salavât, son oturuşta ise ailesine (<em>âline</em>) de salavât okumak.</li>
+<li><strong>Kunut Duası:</strong> Sabah namazının farzında 2. rekâtta (ve Ramazan’ın ikinci yarısında Vitir’de) rükûdan sonra ayakta Kunut duasını okumak.</li>
+<li><strong>Unutulursa Ne Olur?</strong> Bunlardan biri unutulursa namaz bozulmaz; selam vermeden hemen önce <strong>sehiv (yanılma) secdesi</strong> yapılarak telafi edilir.</li>
 </ul>
 </div>
 <div class="kid-card emerald-tint">
 <div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Hey’ât Sünnetleri (Namazı Güzelleştirenler)</h4></div>
 <ul class="compact-rule-list">
-<li><strong>Ellerin Hareketi:</strong> İftitah tekbirinde, rükûya giderken, rükûdan kalkarken ve ilk oturuştan kalkarken elleri omuz hizasına kaldırmak; sağ eli sol bilek üzerine bağlamak.</li>
-<li><strong>Dualar &amp; Tesbihler:</strong> <em>Veccehtü</em>, <em>Eûzü</em>, <em>Âmîn</em>, Fâtiha’dan sonra sûre okumak, geçiş tekbirleri, rükû/secde tesbihleri ve iki secde arası dua.</li>
-<li><strong>Oturuş &amp; 2. Selam:</strong> İlk oturuşta <em>iftirâş</em>, son oturuşta <em>teverrük</em> üzere oturmak ve sola ikinci selamı vermek.</li>
-<li><strong>Kuralı:</strong> Unutulursa namaz bozulmaz ve <strong>sehiv secdesi gerekmez</strong>; uygulamak sevabı ve huşûyu artırır.</li>
+<li><strong>Ellerin Hareketi:</strong> Başlangıç tekbirinde, rükûya giderken, rükûdan ve ilk oturuştan kalkarken elleri omuz hizasına kaldırmak; sağ eli sol bilek üzerine bağlamak.</li>
+<li><strong>Dualar &amp; Tesbihler:</strong> Açılış duası, Eûzü, Âmîn, Fâtiha’dan sonra sûre okumak, geçiş tekbirleri, rükû/secde tesbihleri ve iki secde arası dua.</li>
+<li><strong>Oturuş &amp; 2. Selam:</strong> İlk oturuşta <em>iftirâş</em> (sol ayağı yatırıp üzerine oturmak), son oturuşta <em>teverrük</em> (sol ayağı sağın altından çıkarıp yere oturmak) ve sola ikinci selam.</li>
+<li><strong>Unutulursa Ne Olur?</strong> Bunlardan biri unutulursa namaz bozulmaz ve <strong>sehiv secdesi gerekmez</strong>; uygulamak sevabı ve <em>huşû</em>yu (kalp huzurunu) artırır.</li>
 </ul>
 </div>
 </div>
@@ -3456,25 +3466,26 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="kid-card rose-tint">
 <div class="kid-card-head"><span class="kid-card-num">3</span><h4>Orucu Neler Bozar?</h4></div>
-<p style="margin-bottom:4px;">Oruçlu olduğunu bilerek şu durumları yapmak orucu bozar:</p>
+<p style="margin-bottom:4px;">Şâfiî mezhebine göre oruçlu olduğunu bilerek şunları yapmak orucu bozar:</p>
 <ul class="compact-rule-list">
-<li><strong>Yemek ve içmek:</strong> Az da olsa bilerek bir şey yiyip içmek.</li>
-<li><strong>Vücuda giren maddeler:</strong> Ağız, burun, kulak veya diğer açık yollardan içeriye ilaç ya da sıvı girmesi (damla, şurup vb.).</li>
+<li><strong>Yemek ve içmek:</strong> Az da olsa bilerek bir şey yemek veya içmek.</li>
+<li><strong>Ağızdan ilaç almak:</strong> Oruçlu iken bilerek hap, şurup veya benzeri bir ilacı yutmak.</li>
 <li><strong>Kendi isteğiyle kusmak:</strong> Bilerek ve zorlayarak kusmak.</li>
+<li><strong>Vakit hatası yapmak:</strong> İmsak vakti girdiği hâlde yemeye devam etmek ya da güneş batmadan iftar etmek.</li>
 </ul>
-<p class="compact-rule-note">Not: Yalan söylemek ve kalp kırmak orucu bozmaz ama sevabını azaltır.</p>
 </div>
 <div class="kid-card sky-tint">
 <div class="kid-card-head"><span class="kid-card-num gold">4</span><h4>Orucu Neler Bozmaz?</h4></div>
 <p style="margin-bottom:4px;">Şâfiî mezhebine göre şu durumlar oruca zarar vermez:</p>
 <ul class="compact-rule-list">
-<li><strong>Unutarak yiyip içmek:</strong> Oruçlu olduğunu tamamen unutarak yemek-içmek (hatırlayınca hemen bırakılmalıdır).</li>
-<li><strong>İstemsiz durumlar:</strong> Kendi isteği dışında (kendiliğinden) kusmak ve tükürüğünü yutmak.</li>
+<li><strong>Unutarak yiyip içmek:</strong> Oruçlu olduğunu tamamen unutarak yemek-içmek (hatırlayınca hemen bırakılır).</li>
+<li><strong>Kendi tükürüğünü yutmak:</strong> Ağızda doğal olarak biriken tükürüğü yutmak.</li>
+<li><strong>İstemsiz kusmak:</strong> Kendi isteği dışında, elinde olmadan (kendiliğinden) kusmak.</li>
 <li><strong>Temizlik ve bakım:</strong> Ağza-burna su kaçırmadan abdest almak, banyo yapmak, misvak kullanmak ve güzel koku koklamak.</li>
-<li><strong>Aşı ve kan:</strong> Damardan veya kas içine yapılan tedavi iğneleri (besleyici serum hariç) ve kan vermek.</li>
 </ul>
 </div>
 </div>
+<div class="oruc-not-strip">📌 <strong>Not &amp; Araştırma İpucu:</strong> Yalan söylemek ve kalp kırmak orucu bozmaz ama sevabını azaltır. Günlük hayatta karşılaşılabilen özel sağlık durumları hakkında ise <strong>Şâfiî mezhebinin temel kaynaklarına</strong> ve <strong>Diyanet İşleri Başkanlığı’nın fetvalarına</strong> bakarak doğru bilgiyi araştırabiliriz.</div>
 <div class="info-callout deep-card" style="margin-top:14px;"><div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;"><h4 style="margin:0; color:#92400e;">⚖️ Şâfiî Mezhebine Göre Kaza ve Oruç Fidyesi</h4><span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span></div><p style="margin:0 0 8px; font-size:0.87rem; font-weight:700; line-height:1.55;">Yolculuk veya geçici hastalık sebebiyle tutulamayan Ramazan oruçları iyileşince gününe gün <strong>kaza</strong> (sonradan telafi) edilir. İyileşme umudu olmayan hastalık veya ileri yaşlılık sebebiyle oruç tutamayan kimseler ise tutamadıkları günler için <strong>fidye</strong> verirler (İmam Nevevî, <em>Minhâcü't-Tâlibîn</em>):</p><ul style="margin:0; padding-left:18px; font-size:0.86rem; font-weight:600; line-height:1.58; color:var(--text-body);"><li><strong>Ne kadar verilir?</strong> Tutulamayan her bir gün için yörede en çok tüketilen temel gıdadan <strong>1 müd</strong> (orta büyüklükte iki elin birleştirilerek doldurduğu <strong>iki avuç dolusu</strong>, yaklaşık <strong>600–750 gr</strong>) verilir.</li><li><strong>Kime verilir?</strong> Fidye yalnızca <strong>fakirlere</strong> (temel ihtiyacını karşılayamayanlara) ve <strong>miskinlere</strong> (geliri ihtiyacına yetmeyen yoksullara) verilir. Birden fazla günün fidyesi tek bir ihtiyaç sahibine topluca verilebileceği gibi ayrı ayrı yoksullara da dağıtılabilir.</li><li><strong>Ne zaman verilir?</strong> Şâfiî mezhebinde fidye Ramazan girmeden veya henüz günü gelmeden peşinen ödenmez; ya gün gün (o günün gecesi veya imsak vakti girdikten sonra) ya da Ramazan sonunda tutulamayan günler topluca ödenir.</li><li><strong>Gecikme Fidyesi Notu:</strong> Geçerli bir özür yokken kazaya kalan oruç bir sonraki Ramazan'a kadar geciktirilirse hem <strong>kaza</strong> (sonradan tutma) hem de her gün için <strong>1 müd</strong> gecikme fidyesi gerekir.</li></ul></div>
 <div class="info-callout deep-card" style="margin-top:12px; background:linear-gradient(145deg,#f0fdfa,#fffbeb); border-color:#5eead4;"><div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;"><h4 style="margin:0; color:#0f766e;">🔎 Karıştırmayalım: Fitre (Fıtır Sadakası) ile Fidye Arasındaki Fark</h4><span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span></div><ul style="margin:0; padding-left:18px; font-size:0.86rem; font-weight:600; line-height:1.58; color:var(--text-body);"><li><strong>Fitre (Fıtır Sadakası):</strong> Oruç tutsun veya tutmasın, bayram gecesi temel ihtiyacından fazla malı olan her Müslümanın Ramazan Bayramı'na kavuşma şükrü olarak kişi başı <strong>1 sâ'</strong> (<strong>4 müd</strong>, yaklaşık <strong>2,5–3 kg</strong> temel gıda) verdiği farz sadakadır; bayram namazından önce verilmesi sünnettir.</li><li><strong>Fidye:</strong> Yalnızca yaşlılık veya iyileşme umudu olmayan hastalık sebebiyle oruç tutamayan (veya kazasını mazeretsiz bir sonraki Ramazan'a bırakan) kimselerin tutamadıkları <strong>her bir gün için 1 müd</strong> (yaklaşık <strong>600–750 gr</strong> temel gıda) olarak fakir ve miskinlere verdikleri oruç bedelidir.</li><li><strong>Kısaca Akılda Tut:</strong> <em>Fitre</em> = Bayram şükrüdür (<strong>kişi başı 1 sâ' = 4 müd</strong>); <em>Fidye</em> = Tutulamayan orucun bedelidir (<strong>gün başı 1 müd</strong>).</li><li><strong>Para (Nakit) ile Verme Notu:</strong> Şâfiî mezhebinde asıl olan temel gıda maddesi vermektir; ancak ihtiyaç sahibi için daha faydalı olduğunda hem <strong>fitreyi</strong> hem de <strong>fidyeyi</strong> <strong>Hanefî mezhebinin görüşüne uyarak (taklit ederek)</strong> para (nakit) olarak vermek caizdir.</li></ul></div>
 </div>
