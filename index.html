@@ -1090,7 +1090,8 @@ body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 .stars-strip{margin-top:18px;padding:16px 18px;border-radius:18px;background:#ffffff;border:1.8px solid #cbd5e1;box-shadow:0 6px 20px rgba(15,23,42,0.07);}
 .stars-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
 .stars-title{margin:0;font-size:1.05rem;font-weight:900;color:#065f46;}
-.stars-intro{margin:0 0 12px;font-size:0.93rem;line-height:1.58;color:#1e293b;font-weight:600;}
+.stars-intro{margin:0 0 13px;padding:12px 15px;border-radius:14px;background:linear-gradient(135deg,#ecfdf5 0%,#f0fdfa 55%,#fffbeb 100%);border:1.5px solid #99f6e4;border-left:5px solid #059669;box-shadow:0 3px 10px rgba(5,150,105,0.06);font-size:0.93rem;line-height:1.62;color:#1e293b;font-weight:600;}
+.stars-intro-cta{display:inline-flex;align-items:center;gap:6px;margin-top:8px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,0.92);border:1.2px solid #6ee7b7;color:#065f46;font-size:0.84rem;font-weight:800;box-shadow:0 2px 6px rgba(5,150,105,0.08);}
 .stars-pills{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-bottom:12px;}
 @media (max-width:820px){.stars-pills{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media (max-width:480px){.stars-pills{grid-template-columns:repeat(2,minmax(0,1fr));}}
@@ -1114,7 +1115,31 @@ body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 .star-pill-num{font-size:0.71rem;opacity:0.88;font-weight:900;}
 .star-pill-name{font-size:0.80rem;font-weight:800;line-height:1.22;white-space:nowrap;}
 .star-pill-rha{font-size:0.69rem;opacity:0.84;font-weight:800;line-height:1.1;}
-.star-card{background:#fffdf7;border:1.8px solid #fcd34d;border-left:5px solid #f59e0b;border-radius:14px;padding:13px 15px;box-shadow:0 4px 12px rgba(217,119,6,0.08);}
+.star-card{background:#f0fdf4;border:1.8px solid #6ee7b7;border-left:5px solid #059669;border-radius:14px;padding:13px 15px;box-shadow:0 4px 12px rgba(5,150,105,0.09);transition:background 0.22s ease,border-color 0.22s ease,box-shadow 0.22s ease;}
+.star-card[data-star="0"]{background:linear-gradient(135deg,#f0fdf4 0%,#ecfdf5 100%);border-color:#6ee7b7;border-left-color:#059669;box-shadow:0 4px 14px rgba(5,150,105,0.10);}
+.star-card[data-star="0"] .star-card-name{color:#065f46;}
+.star-card[data-star="0"] .star-card-msg{color:#134e4a;}
+.star-card[data-star="0"] .star-basic-badge,.star-card[data-star="0"] .star-deep-badge{background:#d1fae5;border-color:#34d399;color:#065f46;}
+.star-card[data-star="1"]{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%);border-color:#7dd3fc;border-left-color:#0284c7;box-shadow:0 4px 14px rgba(2,132,199,0.10);}
+.star-card[data-star="1"] .star-card-name{color:#075985;}
+.star-card[data-star="1"] .star-card-msg{color:#0c4a6e;}
+.star-card[data-star="1"] .star-basic-badge,.star-card[data-star="1"] .star-deep-badge{background:#e0f2fe;border-color:#38bdf8;color:#075985;}
+.star-card[data-star="2"]{background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 100%);border-color:#fcd34d;border-left-color:#d97706;box-shadow:0 4px 14px rgba(217,119,6,0.10);}
+.star-card[data-star="2"] .star-card-name{color:#92400e;}
+.star-card[data-star="2"] .star-card-msg{color:#451a03;}
+.star-card[data-star="2"] .star-basic-badge,.star-card[data-star="2"] .star-deep-badge{background:#fef3c7;border-color:#fbbf24;color:#92400e;}
+.star-card[data-star="3"]{background:linear-gradient(135deg,#f5f3ff 0%,#ede9fe 100%);border-color:#c4b5fd;border-left-color:#7c3aed;box-shadow:0 4px 14px rgba(124,58,237,0.10);}
+.star-card[data-star="3"] .star-card-name{color:#5b21b6;}
+.star-card[data-star="3"] .star-card-msg{color:#2e1065;}
+.star-card[data-star="3"] .star-basic-badge,.star-card[data-star="3"] .star-deep-badge{background:#ede9fe;border-color:#a78bfa;color:#5b21b6;}
+.star-card[data-star="4"]{background:linear-gradient(135deg,#fff1f2 0%,#ffe4e6 100%);border-color:#fda4af;border-left-color:#e11d48;box-shadow:0 4px 14px rgba(225,29,72,0.10);}
+.star-card[data-star="4"] .star-card-name{color:#9f1239;}
+.star-card[data-star="4"] .star-card-msg{color:#4c0519;}
+.star-card[data-star="4"] .star-basic-badge,.star-card[data-star="4"] .star-deep-badge{background:#ffe4e6;border-color:#fb7185;color:#9f1239;}
+.star-card[data-star="5"]{background:linear-gradient(135deg,#f0fdfa 0%,#ccfbf1 100%);border-color:#5eead4;border-left-color:#0d9488;box-shadow:0 4px 14px rgba(13,148,136,0.10);}
+.star-card[data-star="5"] .star-card-name{color:#115e59;}
+.star-card[data-star="5"] .star-card-msg{color:#134e4a;}
+.star-card[data-star="5"] .star-basic-badge,.star-card[data-star="5"] .star-deep-badge{background:#ccfbf1;border-color:#2dd4bf;color:#115e59;}
 .star-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
 .star-card-name{font-size:1.01rem;font-weight:900;color:#065f46;}
 .star-basic-badge{display:inline-flex;align-items:center;gap:4px;padding:3px 10px;border-radius:999px;background:#fef3c7;border:1px solid #fbbf24;color:#92400e;font-size:0.76rem;font-weight:800;}
@@ -3409,7 +3434,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="cami-sunnet-col hadis-col">
 <div class="cami-sunnet-col-title"><span>📜</span><span>Mescide Girişle İlgili Hadis-i Şerîf</span></div>
-<div>Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: <strong>“Sizden biriniz mescide girdiğinde, iki rekât namaz kılmadan oturmasın.”</strong> <em>(Buhârî, Salât, 60; Müslim, Müsâfirîn, 69)</em>. Ayrıca bir başka sahih hadiste, mescide girerken <em>“Allah’ım! Bana rahmet kapılarını aç”</em>, çıkarken de <em>“Allah’ım! Senden lütfunu dilerim”</em> diye dua etmemizi tavsiye etmiştir <em>(Müslim, Müsâfirîn, 68)</em>.</div>
+<div>Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: <strong>“Sizden biriniz mescide girdiğinde, iki rekât namaz kılmadan oturmasın.”</strong> <em>(Buhârî, Salât, 60; Müslim, Müsâfirîn, 69)</em>. Ayrıca bir başka hadiste, mescide girerken <em>“Allah’ım! Bana rahmet kapılarını aç”</em>, çıkarken de <em>“Allah’ım! Senden lütfunu dilerim”</em> diye dua etmemizi tavsiye etmiştir <em>(Müslim, Müsâfirîn, 68)</em>; böylece camiye girişimiz duayla bereketlenir.</div>
 </div>
 </div>
 </div>
@@ -3639,7 +3664,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="star-basic-badge">🏅 7–10 Yaş • İlim Kahramanları</span>
 <span class="star-deep-badge">🌿 10–14 Yaş • Müceddid (İlmi Canlandıran Âlimler)</span>
 </div>
-<p class="stars-intro">🌟 <strong>İlim Bayrağı Hiç Yere Düşmedi!</strong> Hanefî, Mâlikî, Şâfiî ve Hanbelî mezhepleri ile Mâturîdî ve Eş‘arî geleneğinin omuz omuza büyüttüğü ortak Ehl-i Sünnet mirasımızda, İmam Şâfiî (rh.a.) ve İmam Eş‘arî’nin (rh.a.) yaktığı ilim meşalesini her yüzyılda büyük âlimler devraldı. Bu çizginin öncü yıldızlarını tanımak için dokun!</p>
+<div class="stars-intro"><div>🌟 <strong>İlim Bayrağı Hiç Yere Düşmedi!</strong> Hanefî, Mâlikî, Şâfiî ve Hanbelî mezhepleri ile Mâturîdî ve Eş‘arî geleneğinin omuz omuza büyüttüğü ortak Ehl-i Sünnet mirasımızda, İmam Şâfiî (rh.a.) ve İmam Eş‘arî’nin (rh.a.) yaktığı ilim meşalesini her yüzyılda büyük âlimler devraldı. Onlar da kaleme aldıkları eşsiz eserlerle bu mirası daha da zenginleştirip bizlere ulaştırdı.</div><span class="stars-intro-cta">👇 Bu çizginin öncü yıldızlarını tanımak için dokun!</span></div>
 <div class="stars-pills" role="tablist" aria-label="Asrın Yıldızları">
 <button type="button" class="star-pill active" data-star="0" onclick="selectAsrinYildizi(0)"><span class="star-pill-num">⭐ 1. Yıldız</span><span class="star-pill-name">İmam Şâfiî</span><span class="star-pill-rha">(rh.a.)</span></button>
 <button type="button" class="star-pill" data-star="1" onclick="selectAsrinYildizi(1)"><span class="star-pill-num">⭐ 2. Yıldız</span><span class="star-pill-name">İmam Eş‘arî</span><span class="star-pill-rha">(rh.a.)</span></button>
@@ -3648,7 +3673,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <button type="button" class="star-pill" data-star="4" onclick="selectAsrinYildizi(4)"><span class="star-pill-num">⭐ 5. Yıldız</span><span class="star-pill-name">Fahreddin er-Râzî</span><span class="star-pill-rha">(rh.a.)</span></button>
 <button type="button" class="star-pill" data-star="5" onclick="selectAsrinYildizi(5)"><span class="star-pill-num">⭐ 6. Yıldız</span><span class="star-pill-name">İmam Nevevî</span><span class="star-pill-rha">(rh.a.)</span></button>
 </div>
-<div class="star-card" id="asrin-yildizi-card">
+<div class="star-card" id="asrin-yildizi-card" data-star="0">
 <div class="star-card-top">
 <span class="star-card-name" id="star-card-name"></span>
 <span class="star-basic-badge" id="star-card-basic"></span>
@@ -11901,10 +11926,12 @@ function selectAsrinYildizi(idx, silent) {
   document.querySelectorAll("#asrin-yildizlari-box .star-pill").forEach((btn) => {
     btn.classList.toggle("active", Number(btn.dataset.star) === idx);
   });
+  const cEl = document.getElementById("asrin-yildizi-card");
   const nEl = document.getElementById("star-card-name");
   const bEl = document.getElementById("star-card-basic");
   const dEl = document.getElementById("star-card-deep");
   const mEl = document.getElementById("star-card-msg");
+  if (cEl) cEl.setAttribute("data-star", String(idx));
   if (nEl) nEl.textContent = item.name;
   if (bEl) bEl.textContent = item.basic;
   if (dEl) dEl.textContent = item.deep;
