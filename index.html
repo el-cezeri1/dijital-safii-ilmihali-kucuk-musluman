@@ -1347,6 +1347,17 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .mosque-glossary-term{display:inline-block;font-weight:900;color:#065f46;margin-right:3px;}
 .mosque-glossary-item:nth-child(2) .mosque-glossary-term,.mosque-glossary-item:nth-child(5) .mosque-glossary-term{color:#075985;}
 .mosque-glossary-item:nth-child(3) .mosque-glossary-term,.mosque-glossary-item:nth-child(6) .mosque-glossary-term{color:#92400e;}
+
+.sunnet-toggle-card{margin-top:14px;padding:14px 16px;}
+.sunnet-toggle-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border:1.5px solid #6ee7b7;background:linear-gradient(135deg,#ecfdf5 0%,#f0fdfa 100%);color:#065f46;font-family:inherit;font-size:0.95rem;font-weight:900;padding:11px 15px;border-radius:13px;cursor:pointer;text-align:left;transition:all 0.18s ease;}
+.sunnet-toggle-btn:hover{background:linear-gradient(135deg,#d1fae5 0%,#ccfbf1 100%);border-color:#10b981;}
+.sunnet-toggle-btn .stb-arrow{font-size:0.88rem;font-weight:900;transition:transform 0.2s ease;flex-shrink:0;}
+.sunnet-toggle-btn.open .stb-arrow{transform:rotate(180deg);}
+.sunnet-toggle-body{display:none;margin-top:12px;}
+.sunnet-toggle-body.open{display:block;}
+.compact-rule-list{margin:6px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:5px;font-size:0.87rem;line-height:1.54;color:var(--text-body);}
+.compact-rule-list li{margin:0;}
+.compact-rule-note{margin:7px 0 0;font-size:0.83rem;line-height:1.48;color:#9f1239;font-weight:700;}
 </style>
 </head>
 <body>
@@ -2549,6 +2560,29 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <button id="abdest-next" class="btn btn-primary" onclick="changeAbdestStep(1)">Sonraki →</button>
 </div>
 </div>
+<div class="card sunnet-toggle-card">
+<button type="button" class="sunnet-toggle-btn" id="abdest-sunnet-btn" onclick="toggleSunnetPanel('abdest-sunnet-body', this)"><span>✨ Şâfiî’de Abdestin Başlıca Sünnetleri <span style="font-weight:700; font-size:0.83rem; color:#047857;">(Öğrenmek için tıkla)</span></span><span class="stb-arrow">▾</span></button>
+<div class="sunnet-toggle-body" id="abdest-sunnet-body">
+<div class="cards-grid-2">
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">💧</span><h4>Başlangıç ve Yıkama Sünnetleri</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Besmele ve Eller:</strong> Başlarken Besmele çekmek ve elleri bileklere kadar 3 kez yıkamak.</li>
+<li><strong>Misvak, Ağız ve Burun:</strong> Misvak kullanmak (veya diş fırçalamak), ağza (<em>mazmaza</em>) ve burna (<em>istinşâk</em>) 3’er kez su vermek.</li>
+<li><strong>Sağdan Başlamak &amp; 3’er Kez:</strong> Yıkanan organları 3’er kez yıkamak, kol ve ayaklara sağdan başlamak.</li>
+</ul>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Mesih, Edep ve Bitiş Sünnetleri</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Başın Tamamı &amp; Kulaklar:</strong> Başın tamamını ve ardından kulakların içini-dışını 3’er kez meshetmek.</li>
+<li><strong>Parmak Araları &amp; Peş Peşe:</strong> Parmak aralarını ovalamak (<em>hilallemek</em>) ve organlar kurumadan ara vermeden abdesti tamamlamak (<em>müvâlât</em>).</li>
+<li><strong>İsraf Etmemek &amp; Dua:</strong> Suyu ölçülü kullanmak, kıbleye yönelmek ve abdest bitince Kelime-i Şehâdet okuyup dua etmek.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
 </div>
 <div id="abdest-panel-bozan" class="subtab-panel">
 <div class="card card-warm">
@@ -2677,6 +2711,10 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <strong>• 🌸 Kız Çocukları &amp; Uzun Saç İnceliği:</strong> Şâfiî mezhebinde gusül alırken suyun mutlaka <strong>saç diplerine ve tüm saç tellerine</strong> ulaşması gerekir; sıkı örgü varsa suyun diplere işlemesine dikkat edilir.
 </p>
 </div>
+<div class="info-callout" style="margin-top:14px; margin-bottom:0; background:linear-gradient(135deg,#ecfeff,#f0fdfa); border-color:#67e8f9;">
+<h4 style="color:#0e7490;">🌿 Gusül Âdâbı</h4>
+<p style="font-weight:700; color:#155e75; margin:0; line-height:1.58;">Banyoda yalnız bile olsak edep yerlerimizi örterek yıkanmak ve suyu israf etmemek, Peygamber Efendimizin (s.a.v.) bizlere öğrettiği çok güzel bir edep ve sünnettir.</p>
+</div>
 </div>
 </div>
 <div id="gusul-panel-teyemmum" class="subtab-panel">
@@ -2714,6 +2752,22 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <strong>• Bozanlar:</strong> Abdesti bozan her durum teyemmümü de bozar. Ayrıca namaza başlamadan önce suyun bulunması veya su kullanma engelinin kalkması teyemmümü bozar.<br/>
 <strong>• Şâfiî Farkı:</strong> Şâfiî mezhebinde bir teyemmümle yalnızca <strong>bir farz namaz</strong> (ve istenildiği kadar <strong>nâfile</strong> —farz dışında Allah rızası için fazladan kılınan sünnet ve gönüllü— namaz) kılınabilir.
 </p>
+</div>
+<div class="cards-grid-2" style="margin-top:14px;">
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">⏰</span><h4>Başlamadan Önceki 2 Şart</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Vakit:</strong> Farz namaz için mutlaka namaz vaktinin girmiş (ezanın okunmuş) olması gerekir.</li>
+<li><strong>Su Aramak:</strong> Vakit girdikten sonra etrafta suyun aranmış olması şarttır.</li>
+</ul>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Sünnetleri ve Püf Noktası</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Sünnetler:</strong> Besmele ile başlamak, fazla tozu silkelemek, sağ koldan ve yüzün üstünden başlamak.</li>
+<li><strong>Dikkat:</strong> Tozun cilde değmesi için yüzük, saat ve bileklikleri mutlaka çıkar!</li>
+</ul>
+</div>
 </div>
 </div>
 </div>
@@ -2836,7 +2890,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div id="topic-ibadet-namaz" class="topic-panel">
 <div class="subtabs namaz-grid">
 <button class="subtab-btn hero-tab active" onclick="switchSubtab('namaz', 'steps', this)"><span class="tab-num">1</span><span>🧎 Adım Adım Namaz</span></button>
-<button class="subtab-btn" onclick="switchSubtab('namaz', 'farzlar', this)"><span class="tab-num">2</span><span>📋 Namazın Farzları (5+13)</span></button>
+<button class="subtab-btn" onclick="switchSubtab('namaz', 'farzlar', this)"><span class="tab-num">2</span><span>📋 Farzlar &amp; Sünnetler</span></button>
 <button class="subtab-btn" onclick="switchSubtab('namaz', 'table', this)"><span class="tab-num">3</span><span>📅 5 Vakit &amp; Vitir</span></button>
 <button class="subtab-btn" onclick="switchSubtab('namaz', 'rules', this)"><span class="tab-num">4</span><span id="namaz-rules-tab-label">🌟 15 Altın Kural</span></button>
 <button class="subtab-btn" onclick="switchSubtab('namaz', 'bozanlar', this)"><span class="tab-num">5</span><span>⚠️ Namazı Bozanlar</span></button>
@@ -2911,6 +2965,31 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <h3 style="font-size:1.16rem; font-weight:900; color:var(--text-dark); margin-bottom:8px;">🏛️ Şâfiî Mezhebine Göre Namazın 13 Rüknü (İçindeki Farzlar)</h3>
 <p style="font-weight:600; color:var(--text-muted); margin-bottom:12px;">Rükünler namazın ana direkleridir. Her birini sırasıyla ve acele etmeden (tuma'nîne ile) yaparız:</p>
 <div id="namaz-rukun-grid" class="cards-grid-3"></div>
+</div>
+<div class="card sunnet-toggle-card">
+<button type="button" class="sunnet-toggle-btn" id="namaz-sunnet-btn" onclick="toggleSunnetPanel('namaz-sunnet-body', this)"><span>🌿 Şâfiî’de Namazın Sünnetleri: Eb‘âz &amp; Hey’ât <span style="font-weight:700; font-size:0.83rem; color:#047857;">(Aç / Kapa)</span></span><span class="stb-arrow">▾</span></button>
+<div class="sunnet-toggle-body" id="namaz-sunnet-body">
+<div class="cards-grid-2">
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🌟</span><h4>Eb‘âz Sünnetleri (Sehiv Secdesi Gerektirenler)</h4></div>
+<ul class="compact-rule-list">
+<li><strong>İlk Oturuş &amp; Teşehhüd:</strong> 3 ve 4 rekâtlı namazlarda 2. rekât sonunda oturup <em>Ettehiyyâtü</em> okumak.</li>
+<li><strong>Salavâtlar:</strong> İlk oturuşta Peygamberimize (s.a.v.) kısa salavât, son oturuşta âline (ailesine) de salavât getirmek.</li>
+<li><strong>Kunut Duası:</strong> Sabah farzının 2. rekâtında (ve Ramazan’ın ikinci yarısında Vitir’de) rükûdan sonra ayakta Kunut okumak.</li>
+<li><strong>Kuralı:</strong> Unutulursa namaz bozulmaz; selam vermeden hemen önce <strong>sehiv (yanılma) secdesi</strong> yapılır.</li>
+</ul>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Hey’ât Sünnetleri (Namazı Güzelleştirenler)</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Ellerin Hareketi:</strong> İftitah tekbirinde, rükûya giderken, rükûdan kalkarken ve ilk oturuştan kalkarken elleri omuz hizasına kaldırmak; sağ eli sol bilek üzerine bağlamak.</li>
+<li><strong>Dualar &amp; Tesbihler:</strong> <em>Veccehtü</em>, <em>Eûzü</em>, <em>Âmîn</em>, Fâtiha’dan sonra sûre okumak, geçiş tekbirleri, rükû/secde tesbihleri ve iki secde arası dua.</li>
+<li><strong>Oturuş &amp; 2. Selam:</strong> İlk oturuşta <em>iftirâş</em>, son oturuşta <em>teverrük</em> üzere oturmak ve sola ikinci selamı vermek.</li>
+<li><strong>Kuralı:</strong> Unutulursa namaz bozulmaz ve <strong>sehiv secdesi gerekmez</strong>; uygulamak sevabı ve huşûyu artırır.</li>
+</ul>
+</div>
+</div>
+</div>
 </div>
 <div class="info-callout" style="margin-top:14px; background:linear-gradient(135deg,#fdf4ff,#faf5ff); border-color:#e9d5ff;">
 <h4 style="color:#6b21a8;">🌸 Hanımlar İçin Namazda 2 Genel İncelik (Uyarı ve Cemaat)</h4>
@@ -3377,11 +3456,23 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="kid-card rose-tint">
 <div class="kid-card-head"><span class="kid-card-num">3</span><h4>Orucu Neler Bozar?</h4></div>
-<p>Oruçlu olduğunu bilerek bir şey yemek, içmek veya ağızdan ilaç almak orucu bozar. Oruçlu iken yalan söylemek ve kalp kırmak ise orucun sevabını azaltır.</p>
+<p style="margin-bottom:4px;">Oruçlu olduğunu bilerek şu durumları yapmak orucu bozar:</p>
+<ul class="compact-rule-list">
+<li><strong>Yemek ve içmek:</strong> Az da olsa bilerek bir şey yiyip içmek.</li>
+<li><strong>Vücuda giren maddeler:</strong> Ağız, burun, kulak veya diğer açık yollardan içeriye ilaç ya da sıvı girmesi (damla, şurup vb.).</li>
+<li><strong>Kendi isteğiyle kusmak:</strong> Bilerek ve zorlayarak kusmak.</li>
+</ul>
+<p class="compact-rule-note">Not: Yalan söylemek ve kalp kırmak orucu bozmaz ama sevabını azaltır.</p>
 </div>
 <div class="kid-card sky-tint">
 <div class="kid-card-head"><span class="kid-card-num gold">4</span><h4>Orucu Neler Bozmaz?</h4></div>
-<p>Oruçlu olduğunu tamamen <strong>unutarak</strong> yemek-içmek (hatırlayınca hemen bırakılır), yutkunmak, ağza su kaçırmadan abdest almak ve güzel koku koklamak orucu bozmaz.</p>
+<p style="margin-bottom:4px;">Şâfiî mezhebine göre şu durumlar oruca zarar vermez:</p>
+<ul class="compact-rule-list">
+<li><strong>Unutarak yiyip içmek:</strong> Oruçlu olduğunu tamamen unutarak yemek-içmek (hatırlayınca hemen bırakılmalıdır).</li>
+<li><strong>İstemsiz durumlar:</strong> Kendi isteği dışında (kendiliğinden) kusmak ve tükürüğünü yutmak.</li>
+<li><strong>Temizlik ve bakım:</strong> Ağza-burna su kaçırmadan abdest almak, banyo yapmak, misvak kullanmak ve güzel koku koklamak.</li>
+<li><strong>Aşı ve kan:</strong> Damardan veya kas içine yapılan tedavi iğneleri (besleyici serum hariç) ve kan vermek.</li>
+</ul>
 </div>
 </div>
 <div class="info-callout deep-card" style="margin-top:14px;"><div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;"><h4 style="margin:0; color:#92400e;">⚖️ Şâfiî Mezhebine Göre Kaza ve Oruç Fidyesi</h4><span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span></div><p style="margin:0 0 8px; font-size:0.87rem; font-weight:700; line-height:1.55;">Yolculuk veya geçici hastalık sebebiyle tutulamayan Ramazan oruçları iyileşince gününe gün <strong>kaza</strong> (sonradan telafi) edilir. İyileşme umudu olmayan hastalık veya ileri yaşlılık sebebiyle oruç tutamayan kimseler ise tutamadıkları günler için <strong>fidye</strong> verirler (İmam Nevevî, <em>Minhâcü't-Tâlibîn</em>):</p><ul style="margin:0; padding-left:18px; font-size:0.86rem; font-weight:600; line-height:1.58; color:var(--text-body);"><li><strong>Ne kadar verilir?</strong> Tutulamayan her bir gün için yörede en çok tüketilen temel gıdadan <strong>1 müd</strong> (orta büyüklükte iki elin birleştirilerek doldurduğu <strong>iki avuç dolusu</strong>, yaklaşık <strong>600–750 gr</strong>) verilir.</li><li><strong>Kime verilir?</strong> Fidye yalnızca <strong>fakirlere</strong> (temel ihtiyacını karşılayamayanlara) ve <strong>miskinlere</strong> (geliri ihtiyacına yetmeyen yoksullara) verilir. Birden fazla günün fidyesi tek bir ihtiyaç sahibine topluca verilebileceği gibi ayrı ayrı yoksullara da dağıtılabilir.</li><li><strong>Ne zaman verilir?</strong> Şâfiî mezhebinde fidye Ramazan girmeden veya henüz günü gelmeden peşinen ödenmez; ya gün gün (o günün gecesi veya imsak vakti girdikten sonra) ya da Ramazan sonunda tutulamayan günler topluca ödenir.</li><li><strong>Gecikme Fidyesi Notu:</strong> Geçerli bir özür yokken kazaya kalan oruç bir sonraki Ramazan'a kadar geciktirilirse hem <strong>kaza</strong> (sonradan tutma) hem de her gün için <strong>1 müd</strong> gecikme fidyesi gerekir.</li></ul></div>
@@ -11942,6 +12033,12 @@ function resetKoskGoal() {
   if (typeof playGentleChime === "function") playGentleChime(false);
 }
 
+function toggleSunnetPanel(bodyId, btnEl) {
+  const body = document.getElementById(bodyId);
+  if (!body) return;
+  const isOpen = body.classList.toggle('open');
+  if (btnEl) btnEl.classList.toggle('open', isOpen);
+}
 function toggleNamazNiyet() {
   const niyetEl = document.getElementById("np-niyet-box");
   const btnEl = document.getElementById("np-niyet-btn");
