@@ -990,6 +990,32 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 @media (max-width:560px){.mujde-strip{flex-direction:column;align-items:flex-start;padding:14px 14px;}.mujde-icon-box{width:50px;height:50px;}}
 
 /* === v202: İnteraktif Namaz Rehberi (Pastel Tek Kart) === */
+.vakit-legend-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 13px;border-radius:14px;background:linear-gradient(135deg,#f8fafc 0%,#f0fdf4 55%,#fffbeb 100%);border:1.5px solid #cbd5e1;box-shadow:0 3px 10px rgba(15,23,42,0.04);}
+.vakit-legend-items{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:0.81rem;font-weight:800;color:#1e293b;}
+.vl-item{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:#ffffff;border:1.2px solid #e2e8f0;}
+.vl-item.farz{border-color:#7dd3fc;color:#075985;background:#f0f9ff;}
+.vl-item.muekked{border-color:#d8b4fe;color:#5b21b6;background:#faf5ff;}
+.vl-item.gayri{border-color:#fcd34d;color:#92400e;background:#fffbeb;}
+.vakit-legend-link{border:1.5px solid #34d399;background:linear-gradient(135deg,#ecfdf5,#d1fae5);color:#065f46;font-family:inherit;font-size:0.79rem;font-weight:800;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:all 0.16s ease;}
+.vakit-legend-link:hover{background:#a7f3d0;border-color:#059669;transform:translateY(-1px);}
+.kosk-goal-bar{margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fffbeb 0%,#ecfdf5 60%,#f0f9ff 100%);border:1.8px solid #fbbf24;border-left:5px solid #d97706;box-shadow:0 5px 16px rgba(217,119,6,0.10);}
+.kosk-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
+.kosk-title{margin:0;font-size:0.98rem;font-weight:900;color:#78350f;display:flex;align-items:center;gap:6px;}
+.kosk-meta{display:flex;align-items:center;gap:7px;}
+.kosk-counter{font-size:0.80rem;font-weight:900;padding:3px 10px;border-radius:999px;background:#fef3c7;color:#92400e;border:1.2px solid #f59e0b;}
+.kosk-counter.done{background:#059669;color:#ffffff;border-color:#047857;}
+.kosk-reset-btn{border:1.2px solid #cbd5e1;background:#ffffff;color:#475569;font-family:inherit;font-size:0.74rem;font-weight:800;padding:3px 9px;border-radius:999px;cursor:pointer;}
+.kosk-reset-btn:hover{background:#f1f5f9;color:#0f172a;}
+.kosk-sub{margin:0 0 10px;font-size:0.83rem;font-weight:600;color:#334155;line-height:1.48;}
+.kosk-track{width:100%;height:9px;border-radius:999px;background:rgba(148,163,184,0.26);overflow:hidden;margin-bottom:10px;}
+.kosk-fill{height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#10b981);transition:width 0.28s ease;}
+.kosk-checks{display:flex;flex-wrap:wrap;gap:7px;}
+.kosk-chip{border:1.6px solid #d8b4fe;background:#ffffff;color:#5b21b6;font-family:inherit;font-size:0.80rem;font-weight:800;padding:6px 11px;border-radius:11px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all 0.16s ease;}
+.kosk-chip:hover{background:#faf5ff;border-color:#a855f7;transform:translateY(-1px);}
+.kosk-chip.checked{background:linear-gradient(135deg,#059669,#10b981);border-color:#047857;color:#ffffff;box-shadow:0 3px 10px rgba(5,150,105,0.24);}
+.kosk-done-msg{display:none;margin:10px 0 0;padding:8px 11px;border-radius:10px;background:#dcfce7;border:1.2px solid #4ade80;color:#14532d;font-size:0.84rem;font-weight:800;line-height:1.45;}
+.kosk-done-msg.show{display:block;}
+.np-cemaat-note{display:inline-block;margin-left:4px;font-size:0.80rem;font-weight:700;color:#0369a1;}
 .namaz-planner{margin-top:16px;padding:16px 18px;border-radius:18px;background:linear-gradient(145deg,#f0fdf4 0%,#fefce8 52%,#f0f9ff 100%);border:2px solid #86efac;box-shadow:0 6px 20px rgba(16,185,129,0.10);}
 .np-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:12px;}
 .np-title{margin:0;font-size:1.04rem;font-weight:900;color:#065f46;}
@@ -2652,19 +2678,14 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 <div id="namaz-panel-table" class="subtab-panel">
 <div class="card">
-<h3 style="font-size:1.15rem; font-weight:900; color:var(--text-dark); margin-bottom:12px;">📅 Şâfiî Mezhebine Göre 5 Vakit Namaz & Vitir</h3>
-<div class="cards-grid-2" style="margin:0 0 10px; gap:10px;">
-<div class="kid-card violet-tint" style="margin:0; padding:11px 14px; border-left:5px solid #8b5cf6;">
-<div style="font-weight:900; color:#5b21b6; font-size:0.9rem; margin-bottom:4px;">💜 Müekked (Kuvvetli) Sünnet Nedir?</div>
-<p style="margin:0; font-size:0.84rem; line-height:1.52;">Peygamber Efendimizin (s.a.v.) neredeyse hiç terk etmeden düzenli olarak kıldığı çok kuvvetli ve bereketli sünnetlerdir. Biz de Sevgili Peygamberimizi (s.a.v.) severek takip edelim ve bu sünnetleri aksatmamaya özen gösterelim.</p>
+<h3 style="font-size:1.15rem; font-weight:900; color:var(--text-dark); margin-bottom:10px;">📅 Şâfiî Mezhebine Göre 5 Vakit Namaz &amp; Vitir</h3>
+<div class="vakit-legend-bar" aria-label="Renk anahtarı">
+<div class="vakit-legend-items">
+<span class="vl-item farz">🔵 Farz: Kesin kılınır</span>
+<span class="vl-item muekked">🟣 Müekked: Peygamberimizin hiç bırakmadığı</span>
+<span class="vl-item gayri">🟡 Gayr-ı Müekked: İsteğe bağlı ekstra sevap</span>
 </div>
-<div class="kid-card gold-tint" style="margin:0; padding:11px 14px; border-left:5px solid #f59e0b;">
-<div style="font-weight:900; color:#92400e; font-size:0.9rem; margin-bottom:4px;">💛 Gayr-ı Müekked (İsteğe Bağlı) Sünnet Nedir?</div>
-<p style="margin:0; font-size:0.84rem; line-height:1.52;">Peygamber Efendimizin (s.a.v.) bazen kılıp bazen bıraktığı güzel ve sevaplı sünnetlerdir. İmkânımız ve vaktimiz olduğunda bunları da kılarak ekstra sevap kazanır, Efendimizin izinden yürürüz.</p>
-</div>
-</div>
-<div class="info-callout" style="margin:0 0 14px; padding:11px 14px; background:linear-gradient(135deg,#ecfdf5,#fffbeb); border:1.5px solid #6ee7b7; border-left:5px solid #059669;">
-<p style="margin:0; font-size:0.86rem; font-weight:700; color:#065f46; line-height:1.58;"><span class="bm-hl">✨ Biliyor musun?</span> Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
+<button type="button" class="vakit-legend-link" onclick="openTopic('ibadet','sunnet-namazlar')">🌿 Detayını Öğren →</button>
 </div>
 <div class="table-wrap">
 <table class="prayer-table">
@@ -2743,6 +2764,25 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="np-detail-box" id="np-detail-box"></div>
 <div class="np-niyet-box" id="np-niyet-box"></div>
 </div>
+</div>
+<div class="kosk-goal-bar" id="kosk-goal-bar">
+<div class="kosk-head">
+<h4 class="kosk-title">🏰 Günün Hedefi: Cennette Bir Köşk!</h4>
+<div class="kosk-meta">
+<span class="kosk-counter" id="kosk-counter">0 / 12 Rekât</span>
+<button type="button" class="kosk-reset-btn" onclick="resetKoskGoal()" title="Bugünkü işaretleri temizle">Sıfırla ↻</button>
+</div>
+</div>
+<p class="kosk-sub">Farzlara bağlı <strong>12 rekât</strong> revâtib sünneti (10 müekked + öğleden önce +2 ek) tamamladıkça aşağıdaki kutucuklara dokun; Peygamber Efendimizin (s.a.v.) müjdelediği büyük sevaba ortak ol <em>(Müslim, Tirmizî)</em>:</p>
+<div class="kosk-track"><div class="kosk-fill" id="kosk-fill"></div></div>
+<div class="kosk-checks" id="kosk-checks">
+<button type="button" class="kosk-chip" data-key="sabah" data-rakat="2" onclick="toggleKoskItem('sabah',0)">⬜ 🌅 Sabah 2</button>
+<button type="button" class="kosk-chip" data-key="ogle_once" data-rakat="4" onclick="toggleKoskItem('ogle_once',1)">⬜ ☀️ Öğle Önce 2+2</button>
+<button type="button" class="kosk-chip" data-key="ogle_sonra" data-rakat="2" onclick="toggleKoskItem('ogle_sonra',2)">⬜ ☀️ Öğle Sonra 2</button>
+<button type="button" class="kosk-chip" data-key="aksam" data-rakat="2" onclick="toggleKoskItem('aksam',3)">⬜ 🌇 Akşam Sonra 2</button>
+<button type="button" class="kosk-chip" data-key="yatsi" data-rakat="2" onclick="toggleKoskItem('yatsi',4)">⬜ 🌙 Yatsı Sonra 2</button>
+</div>
+<p class="kosk-done-msg" id="kosk-done-msg">🎉 Maşallah! Bugünün 12 rekât revâtib sünnet hedefini tamamladın. Rabbimiz bütün ibadetlerini kabul etsin!</p>
 </div>
 </div>
 </div>
@@ -3332,8 +3372,12 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <p style="margin:0; font-size:0.84rem; line-height:1.52;">Peygamber Efendimizin (s.a.v.) bazen kılıp bazen bıraktığı güzel ve sevaplı sünnetlerdir. İmkânımız ve vaktimiz olduğunda bunları da kılarak ekstra sevap kazanır, Efendimizin izinden yürürüz.</p>
 </div>
 </div>
-<div class="info-callout" style="margin:0 0 14px; padding:11px 14px; background:linear-gradient(135deg,#ecfdf5,#fffbeb); border:1.5px solid #6ee7b7; border-left:5px solid #059669;">
-<p style="margin:0; font-size:0.86rem; font-weight:700; color:#065f46; line-height:1.58;"><span class="bm-hl">✨ Biliyor musun?</span> Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
+<div class="info-callout" style="margin:0 0 14px; padding:12px 14px; background:linear-gradient(135deg,#ecfdf5,#fffbeb); border:1.5px solid #6ee7b7; border-left:5px solid #059669;">
+<div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:6px;">
+<span class="bm-hl">✨ Biliyor musun?</span>
+<span style="font-size:0.77rem; font-weight:900; padding:3px 10px; border-radius:999px; background:#fef3c7; color:#92400e; border:1.2px solid #f59e0b;">🏰 Cennette Köşk Müjdesi • 12 Rekât</span>
+</div>
+<p style="margin:0; font-size:0.86rem; font-weight:700; color:#065f46; line-height:1.58;">Şâfiî mezhebinde farzlara bağlı <strong>müekked (kuvvetli) revâtib sünnetler 10 rekâttır</strong> (sabahtan önce 2, öğleden önce 2 ve sonra 2, akşamdan sonra 2, yatsıdan sonra 2). Öğleden önceki sünneti <strong>+2 rekâtla 4’e tamamlayarak</strong> her gün <strong>12 rekât</strong> revâtib sünnete devam eden Müslüman için Sevgili Peygamberimiz (s.a.v.), <strong>Allah’ın Cennet’te bir köşk (ev) inşa edeceğini</strong> müjdelemiştir <em>(Müslim, Tirmizî)</em>.</p>
 </div>
 <div class="table-wrap" style="margin-bottom:16px;">
 <table class="prayer-table">
@@ -11259,7 +11303,7 @@ const NAMAZ_REHBERI_DATA = {
     incelik: "Şâfiî mezhebinde Sabah namazının farzında, 2. rekâtta rükûdan doğrulduktan sonra eller açılarak Kunut Duası okunur.",
     niyetler: [
       { tag: "2 Müekked Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için sabah namazının sünnetini kılmaya.”" },
-      { tag: "2 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için sabah namazının farzını kılmaya.”" }
+      { tag: "2 Rekât Farz", cls: "farz", text: '“Niyet ettim Allah rızası için sabah namazının farzını kılmaya.” <span class="np-cemaat-note">(Cemaatle kılınıyorsa sonuna: <strong>“… uydum hazır olan imama”</strong> eklenir.)</span>' }
     ]
   },
   ogle: {
@@ -11273,7 +11317,7 @@ const NAMAZ_REHBERI_DATA = {
     niyetler: [
       { tag: "İlk 2 Rekât (Müekked Sünnet)", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için öğle namazının ilk sünnetini kılmaya.”" },
       { tag: "Ek +2 Rekât (Sünnet)", cls: "sunnet-g", text: "Aynı şekilde niyet edilir: “Niyet ettim Allah rızası için öğle namazının ilk sünnetini kılmaya.”" },
-      { tag: "4 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için öğle namazının farzını kılmaya.”" },
+      { tag: "4 Rekât Farz", cls: "farz", text: '“Niyet ettim Allah rızası için öğle namazının farzını kılmaya.” <span class="np-cemaat-note">(Cemaatle kılınıyorsa sonuna: <strong>“… uydum hazır olan imama”</strong> eklenir.)</span>' },
       { tag: "Son 2 Rekât (Müekked Sünnet)", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için öğle namazının son sünnetini kılmaya.”" },
       { tag: "Ek +2 Rekât (Sünnet)", cls: "sunnet-g", text: "Aynı şekilde niyet edilir: “Niyet ettim Allah rızası için öğle namazının son sünnetini kılmaya.”" }
     ]
@@ -11288,7 +11332,7 @@ const NAMAZ_REHBERI_DATA = {
     niyetler: [
       { tag: "İlk 2 Sünnet (2+2)", cls: "sunnet-g", text: "“Niyet ettim Allah rızası için ikindi namazının sünnetini kılmaya.”" },
       { tag: "Sonraki 2 Sünnet (2+2)", cls: "sunnet-g", text: "Aynı şekilde niyet edilir: “Niyet ettim Allah rızası için ikindi namazının sünnetini kılmaya.”" },
-      { tag: "4 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için ikindi namazının farzını kılmaya.”" }
+      { tag: "4 Rekât Farz", cls: "farz", text: '“Niyet ettim Allah rızası için ikindi namazının farzını kılmaya.” <span class="np-cemaat-note">(Cemaatle kılınıyorsa sonuna: <strong>“… uydum hazır olan imama”</strong> eklenir.)</span>' }
     ]
   },
   aksam: {
@@ -11301,7 +11345,7 @@ const NAMAZ_REHBERI_DATA = {
     incelik: "3 rekâtlı Akşam farzının ilk oturuşunda (2. rekâtta) Tahiyyat duasından sonra kısa Salavât (Allahümme salli alâ Muhammed) okunur.",
     niyetler: [
       { tag: "2 Gayr-ı Müekked İlk Sünnet", cls: "sunnet-g", text: "“Niyet ettim Allah rızası için akşam namazının ilk sünnetini kılmaya.”" },
-      { tag: "3 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için akşam namazının farzını kılmaya.”" },
+      { tag: "3 Rekât Farz", cls: "farz", text: '“Niyet ettim Allah rızası için akşam namazının farzını kılmaya.” <span class="np-cemaat-note">(Cemaatle kılınıyorsa sonuna: <strong>“… uydum hazır olan imama”</strong> eklenir.)</span>' },
       { tag: "2 Müekked Son Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için akşam namazının son sünnetini kılmaya.”" }
     ]
   },
@@ -11316,7 +11360,7 @@ const NAMAZ_REHBERI_DATA = {
     incelik: "Şâfiî mezhebinde Vitir namazı en az 1, en güzel şekliyle 3 rekât kılınır. 3 rekât kılınırken önce 2 rekât kılıp selam verilir, sonra 1 rekât daha kılınır.",
     niyetler: [
       { tag: "2 Gayr-ı Müekked İlk Sünnet", cls: "sunnet-g", text: "“Niyet ettim Allah rızası için yatsı namazının ilk sünnetini kılmaya.”" },
-      { tag: "4 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için yatsı namazının farzını kılmaya.”" },
+      { tag: "4 Rekât Farz", cls: "farz", text: '“Niyet ettim Allah rızası için yatsı namazının farzını kılmaya.” <span class="np-cemaat-note">(Cemaatle kılınıyorsa sonuna: <strong>“… uydum hazır olan imama”</strong> eklenir.)</span>' },
       { tag: "2 Müekked Son Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için yatsı namazının son sünnetini kılmaya.”" },
       { tag: "Vitir (2 + 1 Rekât)", cls: "vitir", text: "İlk 2 rekâtta: “Niyet ettim Allah rızası için vitir namazından iki rekât kılmaya.” • Son 1 rekâtta: “Niyet ettim Allah rızası için vitir namazını (son bir rekâtını) kılmaya.”" }
     ]
@@ -11350,7 +11394,7 @@ function selectNamazVakit(key, idx, silent) {
     const rowsHtml = data.niyetler
       .map((n) => `<div class="np-niyet-row"><span class="np-niyet-tag ${n.cls}">${n.tag}</span><span>${n.text}</span></div>`)
       .join("");
-    niyetEl.innerHTML = `<div class="np-niyet-list">${rowsHtml}</div><p class="np-niyet-tip">📌 Unutma: Şâfiî mezhebinde kalpten niyet etmek farz, dil ile söylemek sünnettir; niyetini tam “<span class="arabic-inline arabic-nowrap" lang="ar">اللّٰهُ أَكْبَرُ</span>” (Allâhu Ekber) derken kalbinden geçirmeyi unutma. 2+2 kılınan sünnetlerde iki bölümde de aynı şekilde niyet edilir.</p>`;
+    niyetEl.innerHTML = `<div class="np-niyet-list">${rowsHtml}</div><p class="np-niyet-tip">📌 Unutma: Şâfiî mezhebinde kalpten niyet etmek farz, dil ile söylemek sünnettir; niyetini tam “<span class="arabic-inline arabic-nowrap" lang="ar">اللّٰهُ أَكْبَرُ</span>” derken kalbinden geçirmeyi unutma. 2+2 kılınan sünnetlerde iki bölümde de aynı şekilde niyet edilir.</p>`;
     niyetEl.classList.remove("open");
   }
   if (niyetBtnEl) niyetBtnEl.textContent = "🤲 Nasıl Niyet Ederim? ▾";
@@ -11367,6 +11411,70 @@ function toggleNamazIncelik() {
   btnEl.textContent = isOpen
     ? "💡 Neden & Nasıl? (Şâfiî İnceliği) ▴"
     : "💡 Neden & Nasıl? (Şâfiî İnceliği) ▾";
+  if (typeof playGentleChime === "function") playGentleChime(false);
+}
+
+const KOSK_GOAL_KEY = "safii_kosk_goal_v1";
+const KOSK_LABELS = {
+  sabah: "🌅 Sabah 2",
+  ogle_once: "☀️ Öğle Önce 2+2",
+  ogle_sonra: "☀️ Öğle Sonra 2",
+  aksam: "🌇 Akşam Sonra 2",
+  yatsi: "🌙 Yatsı Sonra 2"
+};
+const KOSK_RAKATS = { sabah: 2, ogle_once: 4, ogle_sonra: 2, aksam: 2, yatsi: 2 };
+
+function getTodayKey() {
+  const d = new Date();
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+
+function loadKoskState() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(KOSK_GOAL_KEY) || "null");
+    if (raw && raw.day === getTodayKey() && raw.done && typeof raw.done === "object") return raw.done;
+  } catch (e) {}
+  return {};
+}
+
+function saveKoskState(doneMap) {
+  try {
+    localStorage.setItem(KOSK_GOAL_KEY, JSON.stringify({ day: getTodayKey(), done: doneMap }));
+  } catch (e) {}
+}
+
+function renderKoskGoal() {
+  const doneMap = loadKoskState();
+  let total = 0;
+  document.querySelectorAll("#kosk-checks .kosk-chip").forEach((btn) => {
+    const k = btn.dataset.key;
+    const isChecked = !!doneMap[k];
+    if (isChecked) total += KOSK_RAKATS[k] || 0;
+    btn.classList.toggle("checked", isChecked);
+    btn.textContent = (isChecked ? "✅ " : "⬜ ") + (KOSK_LABELS[k] || "");
+  });
+  const counterEl = document.getElementById("kosk-counter");
+  const fillEl = document.getElementById("kosk-fill");
+  const doneEl = document.getElementById("kosk-done-msg");
+  if (counterEl) {
+    counterEl.textContent = total + " / 12 Rekât";
+    counterEl.classList.toggle("done", total >= 12);
+  }
+  if (fillEl) fillEl.style.width = Math.min(100, Math.round((total / 12) * 100)) + "%";
+  if (doneEl) doneEl.classList.toggle("show", total >= 12);
+}
+
+function toggleKoskItem(key, idx) {
+  const doneMap = loadKoskState();
+  doneMap[key] = !doneMap[key];
+  saveKoskState(doneMap);
+  renderKoskGoal();
+  if (typeof playScaledStepChime === "function") playScaledStepChime(idx, 5);
+}
+
+function resetKoskGoal() {
+  saveKoskState({});
+  renderKoskGoal();
   if (typeof playGentleChime === "function") playGentleChime(false);
 }
 
@@ -11442,6 +11550,7 @@ function selectAsrinYildizi(idx, silent) {
 
 document.addEventListener("DOMContentLoaded", () => {
   selectNamazVakit("ogle", 1, true);
+  renderKoskGoal();
   selectAsrinYildizi(0, true);
 });
 
