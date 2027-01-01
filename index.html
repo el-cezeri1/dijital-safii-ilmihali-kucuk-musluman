@@ -1029,7 +1029,10 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .kosk-shortcut-btn:hover{transform:translateY(-1px);border-color:#d97706;background:linear-gradient(135deg,#fef3c7 0%,#fde68a 55%,#d1fae5 100%);box-shadow:0 5px 14px rgba(217,119,6,0.16);}
 .kosk-goal-bar.kosk-highlight{box-shadow:0 0 0 4px rgba(245,158,11,0.35),0 10px 26px rgba(15,23,42,0.10);transition:box-shadow 0.3s ease;}
 .vakit-legend-link:hover{background:#a7f3d0;border-color:#059669;transform:translateY(-1px);}
-.kosk-goal-bar{margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fffbeb 0%,#ecfdf5 60%,#f0f9ff 100%);border:1.8px solid #fbbf24;border-left:5px solid #d97706;box-shadow:0 5px 16px rgba(217,119,6,0.10);}
+.kosk-goal-bar{margin-top:0;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 60%,#f0f9ff 100%);border:1.5px solid #fde68a;box-shadow:0 4px 12px rgba(15,23,42,0.05);}
+.revatib-combo-glow{margin-top:16px;padding:3px;border-radius:21px;background:linear-gradient(120deg,#10b981,#06b6d4,#f59e0b,#8b5cf6,#ec4899,#14b8a6,#10b981);background-size:320% 320%;animation:camiAdimBorderFlow 6s ease infinite;box-shadow:0 8px 24px rgba(14,116,144,0.14),0 0 14px rgba(251,191,36,0.16);}
+.revatib-combo-inner{border-radius:18px;padding:16px;background:linear-gradient(145deg,#ffffff 0%,#f8fafc 55%,#fffdf7 100%);}
+.revatib-mid-divider{height:2.5px;margin:14px 4px;border-radius:999px;background:linear-gradient(90deg,#10b981,#06b6d4,#f59e0b,#8b5cf6,#10b981);background-size:260% 260%;animation:camiAdimBorderFlow 7s ease infinite;opacity:0.72;}
 body.hide-deep-mode .kosk-deep-only{display:none!important;}
 body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 .kosk-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;}
@@ -1089,7 +1092,8 @@ body:not(.hide-deep-mode) .kosk-basic-only{display:none!important;}
 
 /* === v202: İlim Bayrağını Taşıyanlar (Asrın Yıldızları - 6 Rozet) === */
 .imam-glow-frame{margin-bottom:20px;padding:2.8px;border-radius:21px;background-size:280% 280%;animation:camiAdimBorderFlow 7s ease infinite;}
-.imam-glow-frame.imam-safii-frame{background:linear-gradient(120deg,#10b981,#14b8a6,#f59e0b,#059669,#10b981);box-shadow:0 8px 22px rgba(5,150,105,0.12);}
+.imam-glow-frame.imam-safii-frame{background:linear-gradient(120deg,#0ea5e9,#10b981,#f59e0b,#8b5cf6,#06b6d4,#10b981);background-size:300% 300%;box-shadow:0 8px 24px rgba(16,185,129,0.16);}
+.imam-safii-frame #imam-safii-grid .kid-card.violet-tint{background:linear-gradient(145deg,#ffffff 0%,#f0fdf4 55%,#fefce8 100%);border:1.5px solid #86efac;box-shadow:0 4px 12px rgba(16,185,129,0.08);}
 .imam-glow-frame.imam-esari-frame{background:linear-gradient(120deg,#0284c7,#06b6d4,#6366f1,#0ea5e9,#0284c7);box-shadow:0 8px 22px rgba(2,132,199,0.12);}
 .imam-glow-inner{border-radius:18.2px;padding:16px 18px;background:linear-gradient(145deg,#ffffff 0%,#f8fafc 65%,#fffdf7 100%);}
 .imam-safii-frame .imam-glow-inner{background:linear-gradient(145deg,#ffffff 0%,#f0fdf4 68%,#fffdf5 100%);}
@@ -2577,7 +2581,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <li><strong>Besmele ve Eller:</strong> Abdeste Besmele ile başlamak ve elleri bileklere kadar 3 kez yıkamak.</li>
 <li><strong>Misvak Kullanmak:</strong> Ağzı yıkamadan önce misvakla (veya diş fırçasıyla) dişleri temizlemek.</li>
 <li><strong>Ağız ve Burun:</strong> Ağza (<em>mazmaza</em>) ve burna (<em>istinşâk</em>) 3’er kez su verip güzelce temizlemek.</li>
-<li><strong>Sağdan &amp; 3’er Kez:</strong> Yıkanan organları 3’er kez yıkamak; kolları ve ayakları yıkamaya sağdan başlamak.</li>
+<li><strong>Sağdan &amp; 3’er Kez:</strong> Yıkanan organları 3’er kez yıkamak, meshedilen organları 3’er kez meshetmek; kolları ve ayakları yıkamaya sağdan başlamak.</li>
 </ul>
 </div>
 <div class="kid-card sky-tint">
@@ -2984,7 +2988,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="kid-card-head"><span style="font-size:1.35rem;">🌟</span><h4>Eb‘âz Sünnetleri (Sehiv Secdesi Gerektirenler)</h4></div>
 <ul class="compact-rule-list">
 <li><strong>İlk Oturuş &amp; Teşehhüd:</strong> 3 ve 4 rekâtlı namazlarda 2. rekât sonunda oturmak ve Tahiyyat (<em>teşehhüd</em>) duasını okumak.</li>
-<li><strong>Salavât Getirmek:</strong> İlk oturuşta Peygamberimize (s.a.v.) kısa salavât — <em>“Allâhümme salli alâ Seyyidinâ Muhammed”</em>, son oturuşta ise ailesine (<em>âline</em>) de <em>“ve alâ âli Seyyidinâ Muhammed”</em> diye salavât okumak.</li>
+<li><strong>Salavât Getirmek:</strong> İlk oturuşta Peygamberimize (s.a.v.) kısa salavât (<span class="arabic-inline arabic-nowrap" lang="ar">اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ</span>), son oturuşta ise ailesine (<em>âline</em>) de (<span class="arabic-inline arabic-nowrap" lang="ar">وَعَلٰى اٰلِ سَيِّدِنَا مُحَمَّدٍ</span>) diye salavât okumak.</li>
 <li><strong>Kunut Duası:</strong> Sabah namazının farzında 2. rekâtta (ve Ramazan’ın ikinci yarısında Vitir’de) rükûdan sonra ayakta Kunut duasını okumak.</li>
 <li><strong>Unutulursa Ne Olur?</strong> Bunlardan biri unutulursa namaz bozulmaz; selam vermeden hemen önce <strong>sehiv (yanılma) secdesi</strong> yapılarak telafi edilir.</li>
 </ul>
@@ -2993,7 +2997,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Hey’ât Sünnetleri (Sehiv Secdesi Gerektirmeyenler)</h4></div>
 <ul class="compact-rule-list">
 <li><strong>Ellerin Hareketi:</strong> Başlangıç tekbirinde, rükûya giderken, rükûdan ve ilk oturuştan kalkarken elleri omuz hizasına kaldırmak; sağ eli sol bilek üzerine bağlamak.</li>
-<li><strong>Dualar &amp; Tesbihler:</strong> Açılış duası, Eûzü, Âmîn, Fâtiha’dan sonra sûre okumak, geçiş tekbirleri, rükû/secde tesbihleri ve iki secde arası dua.</li>
+<li><strong>Dualar &amp; Tesbihler:</strong> Açılış duası (<em>Veccehtü</em>), İstiaze (<span class="arabic-inline arabic-nowrap" lang="ar">أَعُوذُ بِاللّٰهِ…</span>), Fâtiha’dan sonra <span class="arabic-inline arabic-nowrap" lang="ar">آمِينَ</span> demek, sûre okumak, geçiş tekbirleri, rükû/secde tesbihleri ve iki secde arası dua.</li>
 <li><strong>Oturuş &amp; 2. Selam:</strong> İlk oturuşta <em>iftirâş</em> (sol ayağı yatırıp üzerine oturmak), son oturuşta <em>teverrük</em> (sol ayağı sağın altından çıkarıp yere oturmak) ve sola ikinci selam.</li>
 <li><strong>Unutulursa Ne Olur?</strong> Bunlardan biri unutulursa namaz bozulmaz ve <strong>sehiv secdesi gerekmez</strong>; uygulamak sevabı ve <em>huşû</em>yu (kalp huzurunu) artırır.</li>
 </ul>
@@ -3918,6 +3922,8 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </tbody>
 </table>
 </div>
+<div class="revatib-combo-glow">
+<div class="revatib-combo-inner">
 <div class="cards-grid-2">
 <div class="kid-card emerald-tint">
 <div class="kid-card-head"><span style="font-size:1.55rem;">📊</span><h4>Revâtib Sünnetlerin Toplamı (22 Rekât)</h4></div>
@@ -3928,6 +3934,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <p>Şâfiî mezhebinde <strong>Vitir namazı</strong>, yatsı namazından sonra kılınan en faziletli <strong>müekked (kuvvetli) sünnettir</strong>. En az <strong>1 rekât</strong> kılınabilir; ancak en güzel (kâmil) en azı <strong>3 rekât (2 + 1 şeklinde</strong> — önce 2 rekât kılıp selam vererek, ardından 1 rekât kılarak), <strong>en fazlası ise 11 rekât</strong>tır.</p>
 </div>
 </div>
+<div class="revatib-mid-divider" aria-hidden="true"></div>
 <div class="kosk-goal-bar" id="kosk-goal-bar">
 <div class="kosk-head">
 <h4 class="kosk-title">🏰 Günün Hedefi: Cennette Bir Köşk ve Peygamberimizin (s.a.v.) İzinde 12 Rekât</h4>
@@ -3946,6 +3953,8 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <button type="button" class="kosk-chip" data-key="yatsi" data-rakat="2" onclick="toggleKoskItem('yatsi',4)">⬜ 🌙 Yatsı Sonra 2 Rekât</button>
 </div>
 <p class="kosk-done-msg" id="kosk-done-msg">🎉 Maşallah! Bugünün 12 rekât revâtib sünnet hedefini tamamladın. Rabbimiz bütün ibadetlerini kabul etsin!</p>
+</div>
+</div>
 </div>
 </div>
 <div id="sunnet-panel-diger" class="subtab-panel">
