@@ -1149,6 +1149,89 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .pq-sparkle{position:absolute;pointer-events:none;font-size:1rem;animation:pqPop 0.9s ease-out forwards;z-index:4;}
 @keyframes pqPop{0%{opacity:1;transform:translate(0,0) scale(0.7);}100%{opacity:0;transform:translate(var(--tx,0px),var(--ty,-36px)) scale(1.25);}}
 
+
+/* === v220: CANLI ÇOK RENKLİ ALT SEKME DÜĞMELERİ (TÜM BÖLÜMLER) === */
+.subtabs{background:linear-gradient(145deg,#ffffff,#f0fdf4);border:1.8px solid #a7f3d0;padding:8px;gap:8px;border-radius:16px;}
+.subtabs .subtab-btn{font-weight:900;border-width:1.8px;box-shadow:0 2px 6px rgba(15,23,42,0.05);transition:all 0.2s ease;}
+.subtabs .subtab-btn:hover{transform:translateY(-1px);}
+.subtabs .subtab-btn:nth-child(1){background:linear-gradient(145deg,#ffffff,#ecfdf5);border-color:#6ee7b7;color:#065f46;}
+.subtabs .subtab-btn:nth-child(1) .tab-num{background:linear-gradient(135deg,#059669,#10b981);color:#ffffff;}
+.subtabs .subtab-btn:nth-child(1):hover{background:#d1fae5;border-color:#059669;}
+.subtabs .subtab-btn:nth-child(1).active{background:linear-gradient(135deg,#047857,#10b981) !important;color:#ffffff !important;border-color:transparent !important;box-shadow:0 5px 14px rgba(5,150,105,0.32) !important;}
+.subtabs .subtab-btn:nth-child(1).active .tab-num{background:#ffffff !important;color:#047857 !important;}
+
+.subtabs .subtab-btn:nth-child(2){background:linear-gradient(145deg,#ffffff,#f0f9ff);border-color:#7dd3fc;color:#075985;}
+.subtabs .subtab-btn:nth-child(2) .tab-num{background:linear-gradient(135deg,#0284c7,#38bdf8);color:#ffffff;}
+.subtabs .subtab-btn:nth-child(2):hover{background:#e0f2fe;border-color:#0284c7;}
+.subtabs .subtab-btn:nth-child(2).active{background:linear-gradient(135deg,#0369a1,#0284c7) !important;color:#ffffff !important;border-color:transparent !important;box-shadow:0 5px 14px rgba(2,132,199,0.32) !important;}
+.subtabs .subtab-btn:nth-child(2).active .tab-num{background:#ffffff !important;color:#0369a1 !important;}
+
+.subtabs .subtab-btn:nth-child(3){background:linear-gradient(145deg,#ffffff,#fffbeb);border-color:#fcd34d;color:#92400e;}
+.subtabs .subtab-btn:nth-child(3) .tab-num{background:linear-gradient(135deg,#d97706,#f59e0b);color:#ffffff;}
+.subtabs .subtab-btn:nth-child(3):hover{background:#fef3c7;border-color:#d97706;}
+.subtabs .subtab-btn:nth-child(3).active{background:linear-gradient(135deg,#b45309,#d97706) !important;color:#ffffff !important;border-color:transparent !important;box-shadow:0 5px 14px rgba(217,119,6,0.32) !important;}
+.subtabs .subtab-btn:nth-child(3).active .tab-num{background:#ffffff !important;color:#b45309 !important;}
+
+.subtabs .subtab-btn:nth-child(4){background:linear-gradient(145deg,#ffffff,#f5f3ff);border-color:#c4b5fd;color:#5b21b6;}
+.subtabs .subtab-btn:nth-child(4) .tab-num{background:linear-gradient(135deg,#7c3aed,#8b5cf6);color:#ffffff;}
+.subtabs .subtab-btn:nth-child(4):hover{background:#ede9fe;border-color:#7c3aed;}
+.subtabs .subtab-btn:nth-child(4).active{background:linear-gradient(135deg,#6d28d9,#7c3aed) !important;color:#ffffff !important;border-color:transparent !important;box-shadow:0 5px 14px rgba(124,58,237,0.32) !important;}
+.subtabs .subtab-btn:nth-child(4).active .tab-num{background:#ffffff !important;color:#6d28d9 !important;}
+
+.subtabs .subtab-btn:nth-child(5){background:linear-gradient(145deg,#ffffff,#fff1f2);border-color:#fda4af;color:#9f1239;}
+.subtabs .subtab-btn:nth-child(5) .tab-num{background:linear-gradient(135deg,#e11d48,#f43f5e);color:#ffffff;}
+.subtabs .subtab-btn:nth-child(5):hover{background:#ffe4e6;border-color:#e11d48;}
+.subtabs .subtab-btn:nth-child(5).active{background:linear-gradient(135deg,#be123c,#e11d48) !important;color:#ffffff !important;border-color:transparent !important;box-shadow:0 5px 14px rgba(225,29,72,0.30) !important;}
+.subtabs .subtab-btn:nth-child(5).active .tab-num{background:#ffffff !important;color:#be123c !important;}
+
+.subtabs .subtab-btn:nth-child(6){background:linear-gradient(145deg,#ffffff,#ecfeff);border-color:#67e8f9;color:#155e75;}
+.subtabs .subtab-btn:nth-child(6) .tab-num{background:linear-gradient(135deg,#0891b2,#06b6d4);color:#ffffff;}
+.subtabs .subtab-btn:nth-child(6):hover{background:#cffafe;border-color:#0891b2;}
+.subtabs .subtab-btn:nth-child(6).active{background:linear-gradient(135deg,#0e7490,#0891b2) !important;color:#ffffff !important;border-color:transparent !important;box-shadow:0 5px 14px rgba(8,145,178,0.30) !important;}
+.subtabs .subtab-btn:nth-child(6).active .tab-num{background:#ffffff !important;color:#0e7490 !important;}
+
+/* Özel kahraman sekmeleri koru */
+.subtabs.namaz-grid .subtab-btn.hero-tab{background:linear-gradient(145deg,#fffbeb,#ecfdf5);border:2px solid #f59e0b;color:#064e3b;box-shadow:0 3px 10px rgba(245,158,11,0.18);}
+.subtabs.namaz-grid .subtab-btn.hero-tab .tab-num{background:linear-gradient(135deg,#d97706,#f59e0b);color:#ffffff;}
+.subtabs.namaz-grid .subtab-btn.hero-tab.active{background:linear-gradient(135deg,#065f46,#059669) !important;color:#ffffff !important;border:2px solid #fbbf24 !important;box-shadow:0 5px 15px rgba(6,95,70,0.34) !important;}
+.subtabs.namaz-grid .subtab-btn.hero-tab.active .tab-num{background:#fbbf24 !important;color:#064e3b !important;}
+.subtabs.namaz-grid .subtab-btn:nth-child(6){background:linear-gradient(145deg,#ffffff,#f5f3ff);border-color:#c4b5fd;color:#5b21b6;}
+.subtabs.namaz-grid .subtab-btn:nth-child(6) .tab-num{background:linear-gradient(135deg,#7c3aed,#8b5cf6);}
+.subtabs.namaz-grid .subtab-btn:nth-child(6).active{background:linear-gradient(135deg,#6d28d9,#7c3aed) !important;color:#ffffff !important;}
+.subtabs.namaz-grid .subtab-btn:nth-child(6).active .tab-num{background:#ffffff !important;color:#6d28d9 !important;}
+.subtabs.grid-5.ahlak-tabs .subtab-btn:nth-child(5){background:linear-gradient(145deg,#fffbeb,#ecfdf5);border:2px solid #f59e0b;color:#064e3b;box-shadow:0 3px 10px rgba(245,158,11,0.18);}
+.subtabs.grid-5.ahlak-tabs .subtab-btn:nth-child(5) .tab-num{background:linear-gradient(135deg,#d97706,#f59e0b);color:#ffffff;}
+.subtabs.grid-5.ahlak-tabs .subtab-btn:nth-child(5).active{background:linear-gradient(135deg,#065f46,#059669) !important;color:#ffffff !important;border:2px solid #fbbf24 !important;}
+.subtabs.grid-5.ahlak-tabs .subtab-btn:nth-child(5).active .tab-num{background:#fbbf24 !important;color:#064e3b !important;}
+
+/* === v220: ÜLKEMİZDEN & DÜNYADAN ÖNCÜ CAMİLER SEKMESİ === */
+.mosque-intro-banner{padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#ecfdf5 0%,#f0f9ff 55%,#fffbeb 100%);border:1.6px solid #6ee7b7;margin-bottom:16px;font-size:0.9rem;line-height:1.6;color:#1e293b;font-weight:600;}
+.mosque-group-title{display:flex;align-items:center;gap:9px;margin:16px 0 10px;padding:8px 13px;border-radius:12px;font-size:1rem;font-weight:900;color:#064e3b;background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:1.5px solid #6ee7b7;}
+.mosque-group-title.world{color:#0c4a6e;background:linear-gradient(135deg,#f0f9ff,#e0f2fe);border-color:#7dd3fc;}
+.mosque-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px;}
+@media(max-width:760px){.mosque-grid{grid-template-columns:1fr;}}
+.mosque-card{background:#ffffff;border:1.6px solid #e2e8f0;border-radius:16px;padding:13px 15px;box-shadow:0 3px 10px rgba(15,23,42,0.04);display:flex;flex-direction:column;gap:7px;transition:transform 0.18s ease,box-shadow 0.18s ease;}
+.mosque-card:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(15,23,42,0.08);}
+.mosque-card.tr-card{border-top:4px solid #059669;background:linear-gradient(180deg,#f0fdf4 0%,#ffffff 34%);}
+.mosque-card.world-card{border-top:4px solid #0284c7;background:linear-gradient(180deg,#f0f9ff 0%,#ffffff 34%);}
+.mosque-card.featured-wide{grid-column:1 / -1;border-top:4px solid #d97706;background:linear-gradient(135deg,#fffbeb 0%,#ffffff 50%,#ecfdf5 100%);}
+.mosque-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;}
+.mosque-card-title{display:flex;align-items:center;gap:8px;font-size:0.97rem;font-weight:900;color:#0f172a;margin:0;}
+.mosque-num{width:24px;height:24px;border-radius:999px;background:linear-gradient(135deg,#059669,#10b981);color:#ffffff;font-size:0.78rem;font-weight:900;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;}
+.mosque-card.world-card .mosque-num{background:linear-gradient(135deg,#0284c7,#38bdf8);}
+.mosque-card.featured-wide .mosque-num{background:linear-gradient(135deg,#d97706,#f59e0b);}
+.mosque-meta{display:inline-flex;align-items:center;gap:4px;font-size:0.75rem;font-weight:800;padding:3px 9px;border-radius:999px;background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0;white-space:nowrap;}
+.mosque-card.world-card .mosque-meta{background:#e0f2fe;color:#075985;border-color:#7dd3fc;}
+.mosque-card.featured-wide .mosque-meta{background:#fef3c7;color:#92400e;border-color:#fcd34d;}
+.mosque-card p{margin:0;font-size:0.87rem;line-height:1.58;color:#334155;}
+.mosque-deep-note{margin-top:2px;padding:8px 10px;border-radius:10px;background:rgba(241,245,249,0.85);border-left:3.5px solid #0d9488;font-size:0.82rem;line-height:1.54;color:#1e293b;}
+.mosque-explorer-box{margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fffbeb 0%,#fef3c7 45%,#ecfdf5 100%);border:1.6px solid #fcd34d;border-left:5px solid #d97706;box-shadow:0 4px 12px rgba(217,119,6,0.08);}
+.mosque-explorer-head{font-size:0.95rem;font-weight:900;color:#92400e;margin:0 0 8px;display:flex;align-items:center;gap:7px;}
+.mosque-explorer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;}
+@media(max-width:760px){.mosque-explorer-grid{grid-template-columns:1fr;}}
+.mosque-explorer-step{background:rgba(255,255,255,0.92);border:1px solid #fde68a;border-radius:12px;padding:9px 11px;font-size:0.83rem;line-height:1.52;color:#1e293b;}
+.mosque-explorer-step strong{color:#065f46;}
+
 </style>
 </head>
 <body>
@@ -3247,9 +3330,10 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="card">
 <h3 style="font-size:1.2rem; font-weight:900; color:var(--text-dark); margin-bottom:6px;">🕌 Cami Âdâbı & Cemaatle Namaz</h3>
 <p style="font-weight:600; color:var(--text-muted); margin-bottom:12px;">Camiler Allah'ın evleridir. Cemaatle kılınan namaz, tek başına kılınan namazdan 27 derece daha faziletlidir!</p>
-<div class="subtabs grid-2">
+<div class="subtabs grid-3">
 <button class="subtab-btn active" onclick="switchSubtab('cami', 'adab', this)"><span class="tab-num">1</span><span>🕌 Cami Âdâbı &amp; Duaları</span></button>
 <button class="subtab-btn" onclick="switchSubtab('cami', 'gorev', this)"><span class="tab-num">2</span><span>👳 Camide Kim Kimdir?</span></button>
+<button class="subtab-btn" onclick="switchSubtab('cami', 'camiler', this)"><span class="tab-num">3</span><span>🏛️ Ülkemizden &amp; Dünyadan 10 Cami</span></button>
 </div>
 <div id="cami-panel-adab" class="subtab-panel active">
 <div id="cami-grid" class="cards-grid-2"></div>
@@ -3323,6 +3407,116 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="kid-card">
 <div class="kid-card-head"><span class="kid-card-num gold">✨</span><h4>Saf Tutmak &amp; İmama Uymak</h4></div>
 <p>Safları omuz omuza, düzgün ve boşluksuz tutar; namazda imama uyarak rükû ve secdede ondan önce hareket etmeyiz. Düzgün saf tutmak cemaatteki kardeşlik ve birlik bilincini güçlendirir.</p>
+</div>
+</div>
+</div>
+<div id="cami-panel-camiler" class="subtab-panel">
+<div class="mosque-intro-banner">
+🌍 Camiler sadece namaz kılınan mekânlar değil; tarihimizin, sanatımızın, ilmin ve kardeşliğin kalbidir. Gel, ülkemizden ve İslam dünyasından <strong>10 öncü camiyi</strong> yakından tanıyalım ve bir gün her birini ziyaret etme hayali kuralım!
+</div>
+
+<div class="mosque-group-title"><span>🇹🇷</span><span>Ülkemizden 5 Öncü Cami</span></div>
+<div class="mosque-grid">
+<div class="mosque-card tr-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">1</span><span>Ayasofya-i Kebîr Câmi-i Şerîfi</span></h4>
+<span class="mosque-meta">📍 İstanbul • 537 / 1453</span>
+</div>
+<p>Fâtih Sultan Mehmed’in İstanbul’u fethettikten sonra ilk Cuma namazını kıldığı, 55 metreyi aşan dev kubbesiyle gökyüzüne açılan büyük emanetimizdir. İçerideki devasa hat levhaları (Allah, Muhammed ve dört halife isimleri) görenleri hayran bırakır.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> 537’de inşa edilen yapı, 1453’te fetihle birlikte vakfiye düzenlenerek camiye dönüştürüldü. Kubbeyi destekleyen payandaların bir kısmı Mimar Sinan tarafından güçlendirildi; dev hat levhaları 19. yüzyılda Kazasker Mustafa İzzet Efendi tarafından yazıldı.</div>
+</div>
+
+<div class="mosque-card tr-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">2</span><span>Fâtih Camii</span></h4>
+<span class="mosque-meta">📍 İstanbul • 1463–1470</span>
+</div>
+<p>İstanbul’un fâtihi Sultan II. Mehmed’in yaptırdığı ve etrafında okullar, kütüphane, hastane ile aşevi bulunan köklü bir ilim külliyesidir. Geniş avlusu asırlardır hem ibadetin hem de ilim yolculuğunun buluşma noktası olmuştur.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> İlk inşası Mimar Atik Sinan’a aittir; 1766 depreminde ağır hasar görünce Sultan III. Mustafa döneminde (1767–1771) yenilendi. Etrafındaki <em>Sahn-ı Semân Medreseleri</em>, Osmanlı’nın ilk büyük üniversitesi kabul edilir.</div>
+</div>
+
+<div class="mosque-card tr-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">3</span><span>Süleymaniye Camii</span></h4>
+<span class="mosque-meta">📍 İstanbul • 1550–1557</span>
+</div>
+<p>Büyük mimar Mimar Sinan’ın <em>“kalfalık eserim”</em> dediği bu şaheser, sesi caminin her köşesine eşit yayan gizli küpleri ve kandil isini toplayıp hat mürekkebine dönüştüren <strong>is odası</strong> ile tam bir zekâ harikasıdır.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Kanûnî Sultan Süleyman adına inşa edilen camide kubbe içi akustiği sağlayan 64 boş küp yer alır; örümcek ağlarını uzak tutmak için kandillere devekuşu yumurtaları asılması, bilimle estetiği buluşturan inceliklerdendir.</div>
+</div>
+
+<div class="mosque-card tr-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">4</span><span>Sultanahmet Camii (Mavi Cami)</span></h4>
+<span class="mosque-meta">📍 İstanbul • 1609–1616</span>
+</div>
+<p>Tam <strong>6 zarif minaresi</strong> ve iç duvarlarını süsleyen 20 bini aşkın mavi-turkuaz İznik çinisiyle bütün dünyada <em>“Mavi Cami” (Blue Mosque)</em> diye tanınır. Sultan I. Ahmed’in temel kazısında bizzat çalıştığı bir gönül eseridir.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Mimar Sinan’ın öğrencisi Sedefkâr Mehmed Ağa tarafından tasarlanmıştır; 260’tan fazla penceresi sayesinde iç mekân gün boyu ferah ışık alır ve klasik Osmanlı mimarisinin en görkemli örneklerindendir.</div>
+</div>
+
+<div class="mosque-card tr-card featured-wide">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">5</span><span>Selimiye Camii (Mimar Sinan’ın Ustalık Eseri)</span></h4>
+<span class="mosque-meta">📍 Edirne • 1568–1575</span>
+</div>
+<p>Büyük usta Mimar Sinan’ın 80 yaşını aşmışken tamamladığı ve <em>“ustalık eserim”</em> dediği eşsiz camidir. Devasa kubbesi 8 sütun üzerine öyle dengeli oturur ki içerisi tek parça ferah bir gökyüzü gibidir; müezzin mahfilindeki <strong>ters lale</strong> motifi de çocukların en sevdiği gizli detaydır!</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Sultan II. Selim döneminde inşa edilip 2011’de UNESCO Dünya Mirası Listesi’ne giren Selimiye’nin 4 zarif minaresi yaklaşık 71 metre yüksekliğindedir; Anadolu’nun en eski camisi <strong>Diyarbakır Ulu Camii (639)</strong> ve <strong>Bursa Ulu Camii (1399)</strong> ile birlikte ülkemizin en değerli mimari hazinelerindendir.</div>
+</div>
+</div>
+
+<div class="mosque-group-title world"><span>🌍</span><span>İslam Dünyasından 5 Öncü Cami</span></div>
+<div class="mosque-grid">
+<div class="mosque-card world-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">1</span><span>Mescid-i Harâm &amp; Kâbe-i Muazzama</span></h4>
+<span class="mosque-meta">📍 Mekke • Yeryüzünün İlk Mabedi</span>
+</div>
+<p>Hz. İbrâhim (a.s.) ile oğlu Hz. İsmâil’in (a.s.) temellerini yükselttiği Kâbe-i Muazzama’yı çevreleyen en büyük mescittir. Bütün Müslümanlar her gün beş vakit namazda buraya yönelerek aynı kıblede birleşir.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Kur’an-ı Kerîm’de <em>“insanlar için kurulan ilk ev”</em> (Âl-i İmrân, 3/96) olarak anılır; tavaf alanı (<em>metâf</em>), Makâm-ı İbrâhim ve Safâ–Merve tepeleriyle hac ve umre ibadetinin merkezidir.</div>
+</div>
+
+<div class="mosque-card world-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">2</span><span>Mescid-i Nebevî</span></h4>
+<span class="mosque-meta">📍 Medine • 622 (Hicret Yılı)</span>
+</div>
+<p>Peygamber Efendimizin (s.a.v.) Medine’ye hicret ettiğinde sahâbîlerle omuz omuza taş taşıyarak inşa ettiği mübarek mescittir. Yeşil Kubbesi’nin altında Efendimizin (s.a.v.) kabr-i şerifi ve <em>“cennet bahçelerinden bir bahçe”</em> olan <strong>Ravza-i Mutahhara</strong> bulunur.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Sadece ibadet değil, <strong>Ashâb-ı Suffe</strong> ile İslam tarihinin ilk yatılı ilim okulu da burada kurulmuştur; tarih boyunca genişletilerek milyonlarca misafiri ağırlayan bir huzur mekânına dönüşmüştür.</div>
+</div>
+
+<div class="mosque-card world-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">3</span><span>Mescid-i Aksâ</span></h4>
+<span class="mosque-meta">📍 Kudüs • İlk Kıblemiz</span>
+</div>
+<p>Müslümanların ilk kıblesi ve Peygamber Efendimizin (s.a.v.) İsrâ ve Mi‘râc gecesinde bütün peygamberlere imamlık yaptığı mübarek mescittir. Kıble Mescidi ve altın kubbeli Kubbetü’s-Sahrâ aynı kutsal avlunun (Harem-i Şerîf) parçalarıdır.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> İsrâ Sûresi’nin 1. ayetinde <em>“çevresi mübarek kılınan mescit”</em> diye zikredilir; Mekke ve Medine’den sonra özellikle ziyaret edilmesi tavsiye edilen üç büyük mescitten biridir.</div>
+</div>
+
+<div class="mosque-card world-card">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">4</span><span>Kurtuba Ulu Camii</span></h4>
+<span class="mosque-meta">📍 Endülüs (İspanya) • 785</span>
+</div>
+<p>Endülüs İslam medeniyetinin Avrupa’da bıraktığı en büyüleyici sanat eserlerinden biridir. İçindeki yüzlerce <strong>kırmızı-beyaz çizgili çift katlı kemer</strong>, bir hurma bahçesinin serin gölgesini andırır.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Endülüs Emevî Emîri I. Abdurrahman tarafından 785’te başlatılıp sonraki halifelerce genişletilmiştir; 850’den fazla sütunu, altın mozaikli mihrabı ve çevresindeki kütüphaneleriyle Avrupa’ya ilim ve sanat ilhamı vermiştir.</div>
+</div>
+
+<div class="mosque-card world-card featured-wide">
+<div class="mosque-card-top">
+<h4 class="mosque-card-title"><span class="mosque-num">5</span><span>El-Ezher Camii (Bin Yıllık Cami-Üniversite)</span></h4>
+<span class="mosque-meta">📍 Kahire (Mısır) • 970–972</span>
+</div>
+<p>Bin yılı aşkın süredir kapılarını hem namaza hem de öğrencilere açık tutan meşhur <strong>cami-üniversitedir</strong>. Dünyanın dört bir yanından gelen çocuklar ve gençler burada Kur’an, hadis, fıkıh ve Arapça öğrenerek ilim yolculuğuna çıkmıştır.</p>
+<div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> 970’te temeli atılıp 972’de ibadete açılan El-Ezher, kesintisiz eğitim geleneğiyle dünyanın en eski üniversitelerinden biri kabul edilir; İslam medeniyetinde <em>cami ile ilmin ayrılmaz bir bütün</em> olduğunun en canlı kanıtıdır.</div>
+</div>
+</div>
+
+<div class="mosque-explorer-box">
+<div class="mosque-explorer-head"><span>🧭</span><span>Küçük Gezginin Cami Ziyaret Rehberi</span></div>
+<div class="mosque-explorer-grid">
+<div class="mosque-explorer-step"><strong>1. Mahallenden Başla:</strong> Ailenle yaşadığın şehirdeki camileri ziyaret et; sağ ayakla girip <em>“Allâhümmeftah lî ebvâbe rahmetik”</em> duasını oku.</div>
+<div class="mosque-explorer-step"><strong>2. Sanat Detaylarını Keşfet:</strong> Mihrap, minber, kubbe, çiniler ve hat yazılarına dikkatle bak; her caminin kendine özgü hikâyesini sor.</div>
+<div class="mosque-explorer-step"><strong>3. Cami Gezi Defteri Tut:</strong> Gittiğin camilerin adını, şehrini ve en sevdiğin özelliğini küçük bir deftere not et; yeni şehirler gördükçe listeni büyüt!</div>
 </div>
 </div>
 </div>
