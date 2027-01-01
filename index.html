@@ -990,9 +990,9 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 @media (max-width:560px){.mujde-strip{flex-direction:column;align-items:flex-start;padding:14px 14px;}.mujde-icon-box{width:50px;height:50px;}}
 
 /* === v202: İnteraktif Namaz Rehberi (Pastel Tek Kart) === */
-.vakit-legend-bar{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 0 14px;padding:11px 14px;border-radius:14px;background:linear-gradient(135deg,#f8fafc 0%,#f0fdf4 55%,#fffbeb 100%);border:1.5px solid #cbd5e1;box-shadow:0 3px 10px rgba(15,23,42,0.04);}
-.vakit-legend-items{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:0.81rem;font-weight:800;color:#1e293b;}
-@media(max-width:720px){.vakit-legend-items{justify-content:center;}}
+.vakit-legend-bar{display:flex;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:9px 13px;border-radius:14px;background:linear-gradient(135deg,#f8fafc 0%,#f0fdf4 55%,#fffbeb 100%);border:1.5px solid #cbd5e1;box-shadow:0 3px 10px rgba(15,23,42,0.04);}
+.vakit-legend-items{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:0.79rem;font-weight:800;color:#1e293b;}
+@media(max-width:720px){.vakit-legend-bar{justify-content:center;}.vakit-legend-items{justify-content:center;}}
 .vl-item{display:inline-flex;align-items:center;gap:5px;padding:3px 9px;border-radius:999px;background:#ffffff;border:1.2px solid #e2e8f0;}
 .vl-item.farz{border-color:#7dd3fc;color:#075985;background:#f0f9ff;}
 .vl-item.muekked{border-color:#d8b4fe;color:#5b21b6;background:#faf5ff;}
@@ -2685,8 +2685,8 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="vakit-legend-bar" aria-label="Renk anahtarı">
 <div class="vakit-legend-items">
 <span class="vl-item farz">🔵 Farz: Kesin kılınır</span>
-<span class="vl-item muekked">🟣 Müekked: Sevgili Peygamberimizin (s.a.v.) hiç terk etmediği</span>
-<span class="vl-item gayri">🟡 Gayr-ı Müekked: İsteğe bağlı ekstra sevap</span>
+<span class="vl-item muekked">🟣 Müekked (kuvvetli) sünnetler</span>
+<span class="vl-item gayri">🟡 Gayr-ı Müekked (isteğe bağlı ek) sünnetler: Ekstra sevap</span>
 </div>
 <button type="button" class="vakit-legend-link" onclick="openRevatibSubtab()">🌿 Detaylarını Öğren →</button>
 </div>
@@ -2776,7 +2776,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <button type="button" class="kosk-reset-btn" onclick="resetKoskGoal()" title="Bugünkü işaretleri temizle">Sıfırla ↻</button>
 </div>
 </div>
-<p class="kosk-sub"><span class="kosk-basic-only">Farzlara bağlı <strong>12 rekât</strong> revâtib sünneti (10 müekked + öğleden önce +2 ek) tamamladıkça aşağıdaki kutucuklara dokun; Peygamber Efendimizin (s.a.v.) müjdelediği büyük sevaba ortak ol <em>(Müslim, Tirmizî)</em>:</span><span class="kosk-deep-only">Farz namazların yanına eklenen <strong>12 rekât</strong> revâtib sünnet, hem ibadetlerimizi eksiksiz kılar hem de Allah’a olan sevgimizi ve Peygamberimize (s.a.v.) bağlılığımızı gösterir. Peygamberimiz (s.a.v.) bu sünnetlere devam edenlere cennette bir köşk müjdelemiştir <em>(Müslim, Tirmizî)</em>:</span></p>
+<p class="kosk-sub"><span class="kosk-basic-only">Farzlara bağlı <strong>12 rekât</strong> revâtib sünneti tamamladıkça aşağıdaki kutucuklara dokun; Sevgili Peygamberimiz (s.a.v.), bu sünnetlere devam edenlere Allah’ın Cennet’te bir köşk (ev) inşa edeceğini müjdelemiştir <em>(Müslim, Tirmizî)</em>:</span><span class="kosk-deep-only">Farz namazların yanına eklenen <strong>12 rekât</strong> revâtib sünnet, hem ibadetlerimizi eksiksiz kılar hem de Allah’a olan sevgimizi ve Peygamberimize (s.a.v.) bağlılığımızı gösterir. Sevgili Peygamberimiz (s.a.v.), bu sünnetlere devam edenlere Allah’ın Cennet’te bir köşk (ev) inşa edeceğini müjdelemiştir <em>(Müslim, Tirmizî)</em>:</span></p>
 <div class="kosk-track"><div class="kosk-fill" id="kosk-fill"></div></div>
 <div class="kosk-checks" id="kosk-checks">
 <button type="button" class="kosk-chip" data-key="sabah" data-rakat="2" onclick="toggleKoskItem('sabah',0)">⬜ 🌅 Sabah 2</button>
