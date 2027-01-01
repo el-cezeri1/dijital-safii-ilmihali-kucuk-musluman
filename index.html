@@ -1011,6 +1011,19 @@ body.hide-deep-mode .subtabs-hide-one.grid-4 { grid-template-columns: repeat(3, 
 .np-detail-btn:hover{background:#ccfbf1;border-color:#0d9488;}
 .np-detail-box{margin-top:9px;padding:10px 13px;border-radius:12px;background:#f0f9ff;border:1.5px dashed #38bdf8;font-size:0.88rem;line-height:1.58;color:#0c4a6e;font-weight:600;display:none;}
 .np-detail-box.open{display:block;}
+.np-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.np-niyet-btn{border:1.5px solid #fbbf24;background:#fffbeb;color:#92400e;font-family:inherit;font-size:0.83rem;font-weight:800;padding:7px 13px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all 0.18s ease;}
+.np-niyet-btn:hover{background:#fef3c7;border-color:#d97706;}
+.np-niyet-box{margin-top:9px;padding:12px 14px;border-radius:13px;background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 100%);border:1.5px solid #fcd34d;border-left:4px solid #d97706;display:none;}
+.np-niyet-box.open{display:block;}
+.np-niyet-list{display:flex;flex-direction:column;gap:7px;}
+.np-niyet-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px;padding:7px 10px;border-radius:10px;background:rgba(255,255,255,0.92);border:1px solid #e2e8f0;font-size:0.85rem;line-height:1.52;color:#1e293b;font-weight:600;}
+.np-niyet-tag{display:inline-block;padding:2px 8px;border-radius:8px;font-size:0.76rem;font-weight:900;white-space:nowrap;border:1px solid transparent;}
+.np-niyet-tag.sunnet-m{background:#f3e8ff;color:#6b21a8;border-color:#d8b4fe;}
+.np-niyet-tag.sunnet-g{background:#fef3c7;color:#92400e;border-color:#fcd34d;}
+.np-niyet-tag.farz{background:#e0f2fe;color:#075985;border-color:#7dd3fc;}
+.np-niyet-tag.vitir{background:#d1fae5;color:#065f46;border-color:#6ee7b7;}
+.np-niyet-tip{margin:9px 0 0;padding-top:8px;border-top:1px dashed #cbd5e1;font-size:0.81rem;line-height:1.5;color:#065f46;font-weight:700;}
 
 /* === v202: İlim Bayrağını Taşıyanlar (Asrın Yıldızları - 6 Rozet) === */
 .stars-strip{margin-top:18px;padding:16px 18px;border-radius:18px;background:#ffffff;border:1.8px solid #cbd5e1;box-shadow:0 6px 20px rgba(15,23,42,0.07);}
@@ -2723,8 +2736,12 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="np-card" id="np-dynamic-card">
 <div class="np-flow" id="np-flow"></div>
 <p class="np-encourage" id="np-encourage"></p>
+<div class="np-actions">
 <button type="button" class="np-detail-btn" id="np-detail-btn" onclick="toggleNamazIncelik()">💡 Neden &amp; Nasıl? (Şâfiî İnceliği) ▾</button>
+<button type="button" class="np-niyet-btn" id="np-niyet-btn" onclick="toggleNamazNiyet()">🤲 Nasıl Niyet Ederim? ▾</button>
+</div>
 <div class="np-detail-box" id="np-detail-box"></div>
+<div class="np-niyet-box" id="np-niyet-box"></div>
 </div>
 </div>
 </div>
@@ -11231,7 +11248,7 @@ async function shareIlmihalApp() {
 })();
 
 
-// === v202: İnteraktif Namaz Rehberi (Şâfiî) ===
+// === v202/v212: İnteraktif Namaz Rehberi (Şâfiî + Niyet Rehberi) ===
 const NAMAZ_REHBERI_DATA = {
   sabah: {
     steps: [
@@ -11239,7 +11256,11 @@ const NAMAZ_REHBERI_DATA = {
       { label: "2 Farz", cls: "farz" }
     ],
     encourage: "Güne Rabbimizin huzurunda başlamak bütün günü bereketlendirir. Önce 2 rekât müekked sünneti, ardından 2 rekât farzı huşû ile kılarak sabahına nur katabilirsin.",
-    incelik: "Şâfiî mezhebinde Sabah namazının farzında, 2. rekâtta rükûdan doğrulduktan sonra eller açılarak Kunut Duası okunur."
+    incelik: "Şâfiî mezhebinde Sabah namazının farzında, 2. rekâtta rükûdan doğrulduktan sonra eller açılarak Kunut Duası okunur.",
+    niyetler: [
+      { tag: "2 Müekked Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için sabah namazının sünnetini kılmaya.”" },
+      { tag: "2 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için sabah namazının farzını kılmaya.”" }
+    ]
   },
   ogle: {
     steps: [
@@ -11248,7 +11269,14 @@ const NAMAZ_REHBERI_DATA = {
       { label: "2 Müekked Sünnet (+2 Ek)", cls: "sunnet-m" }
     ],
     encourage: "Günün ortasında kalbini dinlendirmek için 4 rekât farz namazını özenle kıl. Öncesinde ve sonrasında kılacağın 2’şer (dilersen 4’er) rekât sünnetle Peygamber Efendimizin (s.a.v.) güzel yoluna uyup sevabını artırabilirsin.",
-    incelik: "Öğle sünnetini 4 rekât olarak kılacaksan, tek selamla değil 2+2 şeklinde iki ayrı namaz gibi selam vererek kılmak gerekir."
+    incelik: "Öğle sünnetini 4 rekât olarak kılacaksan, tek selamla değil 2+2 şeklinde iki ayrı namaz gibi selam vererek kılmak gerekir.",
+    niyetler: [
+      { tag: "İlk 2 Müekked Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için öğle namazının ilk sünnetini kılmaya.”" },
+      { tag: "Ek +2 İlk Sünnet (2+2)", cls: "sunnet-g", text: "Aynı şekilde niyet edilir: “Niyet ettim Allah rızası için öğle namazının ilk sünnetini kılmaya.”" },
+      { tag: "4 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için öğle namazının farzını kılmaya.”" },
+      { tag: "Son 2 Müekked Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için öğle namazının son sünnetini kılmaya.”" },
+      { tag: "Ek +2 Son Sünnet (2+2)", cls: "sunnet-g", text: "Aynı şekilde niyet edilir: “Niyet ettim Allah rızası için öğle namazının son sünnetini kılmaya.”" }
+    ]
   },
   ikindi: {
     steps: [
@@ -11256,7 +11284,12 @@ const NAMAZ_REHBERI_DATA = {
       { label: "4 Farz", cls: "farz" }
     ],
     encourage: "İkindi vaktinde 4 rekât farz namazımızı vaktinde ve özenle kılarız. İmkânın olduğunda farzdan önce 4 rekât sünneti de kılarsan, Peygamber Efendimizin (s.a.v.) “İkindiden önce dört rekât namaz kılana Allah merhamet etsin” duasına nail olma müjdesine ortak olabilirsin.",
-    incelik: "İkindi sünnetini 4 rekât kılarken tek seferde 4 kılmak yerine 2+2 şeklinde selam vererek kılmak Şâfiî mezhebinde daha faziletlidir."
+    incelik: "İkindi sünnetini 4 rekât kılarken tek seferde 4 kılmak yerine 2+2 şeklinde selam vererek kılmak Şâfiî mezhebinde daha faziletlidir.",
+    niyetler: [
+      { tag: "İlk 2 Sünnet (2+2)", cls: "sunnet-g", text: "“Niyet ettim Allah rızası için ikindi namazının sünnetini kılmaya.”" },
+      { tag: "Sonraki 2 Sünnet (2+2)", cls: "sunnet-g", text: "Aynı şekilde niyet edilir: “Niyet ettim Allah rızası için ikindi namazının sünnetini kılmaya.”" },
+      { tag: "4 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için ikindi namazının farzını kılmaya.”" }
+    ]
   },
   aksam: {
     steps: [
@@ -11265,7 +11298,12 @@ const NAMAZ_REHBERI_DATA = {
       { label: "2 Müekked Sünnet", cls: "sunnet-m" }
     ],
     encourage: "Akşamın 3 rekât farzını vakit geçirmeden kıldıktan sonra, Peygamber Efendimizin (s.a.v.) hiç terk etmediği 2 rekât müekked son sünneti de özenle kılıp namazını güzelleştirebilirsin.",
-    incelik: "3 rekâtlı Akşam farzının ilk oturuşunda (2. rekâtta) Tahiyyat duasından sonra kısa Salavât (Allahümme salli alâ Muhammed) okunur."
+    incelik: "3 rekâtlı Akşam farzının ilk oturuşunda (2. rekâtta) Tahiyyat duasından sonra kısa Salavât (Allahümme salli alâ Muhammed) okunur.",
+    niyetler: [
+      { tag: "2 Gayr-ı Müekked İlk Sünnet", cls: "sunnet-g", text: "“Niyet ettim Allah rızası için akşam namazının ilk sünnetini kılmaya.”" },
+      { tag: "3 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için akşam namazının farzını kılmaya.”" },
+      { tag: "2 Müekked Son Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için akşam namazının son sünnetini kılmaya.”" }
+    ]
   },
   yatsi: {
     steps: [
@@ -11275,7 +11313,13 @@ const NAMAZ_REHBERI_DATA = {
       { label: "Vitir (En az 1 / İdeal 3 Rekât)", cls: "vitir" }
     ],
     encourage: "Günü güzel bir kullukla tamamlamak için 4 rekât yatsı farzını ve ardından 2 rekât son sünneti kıl. Geceyi de Peygamber Efendimizin (s.a.v.) çok önem verdiği Vitir namazıyla süsleyerek gönül huzuruyla uyuyabilirsin.",
-    incelik: "Şâfiî mezhebinde Vitir namazı en az 1, en güzel şekliyle 3 rekât kılınır. 3 rekât kılınırken önce 2 rekât kılıp selam verilir, sonra 1 rekât daha kılınır."
+    incelik: "Şâfiî mezhebinde Vitir namazı en az 1, en güzel şekliyle 3 rekât kılınır. 3 rekât kılınırken önce 2 rekât kılıp selam verilir, sonra 1 rekât daha kılınır.",
+    niyetler: [
+      { tag: "2 Gayr-ı Müekked İlk Sünnet", cls: "sunnet-g", text: "“Niyet ettim Allah rızası için yatsı namazının ilk sünnetini kılmaya.”" },
+      { tag: "4 Rekât Farz", cls: "farz", text: "“Niyet ettim Allah rızası için yatsı namazının farzını kılmaya.”" },
+      { tag: "2 Müekked Son Sünnet", cls: "sunnet-m", text: "“Niyet ettim Allah rızası için yatsı namazının son sünnetini kılmaya.”" },
+      { tag: "Vitir (2 + 1 Rekât)", cls: "vitir", text: "İlk 2 rekâtta: “Niyet ettim Allah rızası için vitir namazından iki rekât kılmaya.” • Son 1 rekâtta: “Niyet ettim Allah rızası için vitir namazını (son bir rekâtını) kılmaya.”" }
+    ]
   }
 };
 
@@ -11289,6 +11333,8 @@ function selectNamazVakit(key, idx, silent) {
   const encEl = document.getElementById("np-encourage");
   const detEl = document.getElementById("np-detail-box");
   const btnEl = document.getElementById("np-detail-btn");
+  const niyetEl = document.getElementById("np-niyet-box");
+  const niyetBtnEl = document.getElementById("np-niyet-btn");
   if (flowEl) {
     flowEl.innerHTML = data.steps
       .map((s) => `<span class="np-step ${s.cls}">${s.label}</span>`)
@@ -11300,6 +11346,14 @@ function selectNamazVakit(key, idx, silent) {
     detEl.classList.remove("open");
   }
   if (btnEl) btnEl.textContent = "💡 Neden & Nasıl? (Şâfiî İnceliği) ▾";
+  if (niyetEl && Array.isArray(data.niyetler)) {
+    const rowsHtml = data.niyetler
+      .map((n) => `<div class="np-niyet-row"><span class="np-niyet-tag ${n.cls}">${n.tag}</span><span>${n.text}</span></div>`)
+      .join("");
+    niyetEl.innerHTML = `<div class="np-niyet-list">${rowsHtml}</div><p class="np-niyet-tip">📌 Unutma: Şâfiî mezhebinde kalpten niyet etmek farz, dil ile söylemek sünnettir. 2+2 kılınan sünnetlerde iki bölümde de aynı niyet yapılır.</p>`;
+    niyetEl.classList.remove("open");
+  }
+  if (niyetBtnEl) niyetBtnEl.textContent = "🤲 Nasıl Niyet Ederim? ▾";
   if (!silent && typeof playScaledStepChime === "function") {
     playScaledStepChime(idx, 5);
   }
@@ -11313,6 +11367,17 @@ function toggleNamazIncelik() {
   btnEl.textContent = isOpen
     ? "💡 Neden & Nasıl? (Şâfiî İnceliği) ▴"
     : "💡 Neden & Nasıl? (Şâfiî İnceliği) ▾";
+  if (typeof playGentleChime === "function") playGentleChime(false);
+}
+
+function toggleNamazNiyet() {
+  const niyetEl = document.getElementById("np-niyet-box");
+  const btnEl = document.getElementById("np-niyet-btn");
+  if (!niyetEl || !btnEl) return;
+  const isOpen = niyetEl.classList.toggle("open");
+  btnEl.textContent = isOpen
+    ? "🤲 Nasıl Niyet Ederim? ▴"
+    : "🤲 Nasıl Niyet Ederim? ▾";
   if (typeof playGentleChime === "function") playGentleChime(false);
 }
 
