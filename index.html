@@ -1251,6 +1251,14 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .mosque-explorer-step:nth-child(2) .mosque-explorer-num{background:#0284c7;}
 .mosque-explorer-step:nth-child(3) .mosque-explorer-num{background:#d97706;}
 
+.cami-sunnet-strip{margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#f0fdfa 0%,#ecfdf5 55%,#fffdf5 100%);border:1.5px solid #6ee7b7;border-left:5px solid #059669;box-shadow:0 4px 14px rgba(15,23,42,0.05);}
+.cami-sunnet-strip-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 10px;font-size:0.95rem;font-weight:900;color:#065f46;}
+.cami-sunnet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch;}
+@media(max-width:760px){.cami-sunnet-grid{grid-template-columns:1fr;}}
+.cami-sunnet-col{background:rgba(255,255,255,0.94);border:1.5px solid #a7f3d0;border-radius:13px;padding:11px 13px;font-size:0.86rem;line-height:1.6;color:#1e293b;display:flex;flex-direction:column;gap:5px;}
+.cami-sunnet-col.hadis-col{border-color:#fcd34d;background:linear-gradient(145deg,#ffffff 30%,#fffbeb 100%);}
+.cami-sunnet-col-title{font-size:0.9rem;font-weight:900;color:#065f46;display:flex;align-items:center;gap:6px;}
+.cami-sunnet-col.hadis-col .cami-sunnet-col-title{color:#92400e;}
 </style>
 </head>
 <body>
@@ -3374,6 +3382,19 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="meaning-box"><span class="meaning-label">Anlamı</span>“Allah’ım! Senden lütfunu ve bolluğunu dilerim.”</div>
 </div>
 </div>
+<div class="cami-sunnet-strip">
+<div class="cami-sunnet-strip-head"><span>✨ Mescid Sünneti &amp; Sahih Hadis-i Şerîf</span><span class="badge badge-sunnet">Şâfiî Fıkhı &amp; Buhârî–Müslim</span></div>
+<div class="cami-sunnet-grid">
+<div class="cami-sunnet-col">
+<div class="cami-sunnet-col-title"><span>🕌</span><span>Tahiyyetü’l-Mescid (Mescidi Selamlama Namazı)</span></div>
+<div>Abdestli olarak camiye girdiğimizde, henüz oturmadan önce <strong>2 rekât</strong> namaz kılmak <strong>Şâfiî mezhebinde müekked (kuvvetli) sünnettir</strong>. Buna <em>“mescidi selamlama”</em> anlamında <strong>Tahiyyetü’l-Mescid</strong> denir. Vaktin farzı veya ilk sünneti kılınırsa bu namaz da onların içinde yerine gelmiş olur; kerahet (namaz kılmanın mekruh olduğu) vakitlerde bile Şâfiî mezhebinde sebebi olan bu 2 rekât kılınabilir.</div>
+</div>
+<div class="cami-sunnet-col hadis-col">
+<div class="cami-sunnet-col-title"><span>📜</span><span>Mescide Girişle İlgili Sahih Hadis-i Şerîf</span></div>
+<div>Peygamber Efendimiz (s.a.v.) şöyle buyurmuştur: <strong>“Sizden biriniz mescide girdiğinde, iki rekât namaz kılmadan oturmasın.”</strong> <em>(Buhârî, Salât, 60; Müslim, Müsâfirîn, 69)</em>. Ayrıca bir başka sahih hadiste, mescide girerken <em>“Allah’ım! Bana rahmet kapılarını aç”</em>, çıkarken de <em>“Allah’ım! Senden lütfunu dilerim”</em> diye dua etmemizi tavsiye etmiştir <em>(Müslim, Müsâfirîn, 68)</em>.</div>
+</div>
+</div>
+</div>
 </div>
 <div id="cami-panel-gorev" class="subtab-panel">
 <p style="font-weight:600; color:var(--text-muted); margin-bottom:12px;">Camiye gittiğimizde herkesin çok güzel bir görevi vardır. Gel, camideki görevlileri ve bölümleri yakından tanıyalım:</p>
@@ -3463,7 +3484,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="mosque-meta">📍 İstanbul • 1550–1557</span>
 </div>
 <h4 class="mosque-card-title">Süleymaniye Camii</h4>
-<p>Büyük mimar Mimar Sinan’ın <em>“kalfalık eserim”</em> dediği bu şaheser, sesi caminin her köşesine eşit yayan gizli küpleri ve kandil isini toplayıp hat mürekkebine dönüştüren <strong>is odası</strong> ile tam bir zekâ harikasıdır.</p>
+<p>Büyük mimar Mimar Sinan’ın <em>“kalfalık eserim”</em> dediği bu şaheser, sesi caminin her köşesine eşit yayan gizli küpleri ve kandil isini toplayıp hat mürekkebine dönüştüren <strong>is odası</strong> ile tam bir zekâ harikasıdır. Haliç’e bakan zarif silüetiyle (dış görünüşüyle) asırlardır İstanbul’u süsler.</p>
 <div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Kanûnî Sultan Süleyman adına inşa edilen camide kubbe içi akustiği sağlayan 64 boş küp yer alır; örümcek ağlarını uzak tutmak için kandillere devekuşu yumurtaları asılması, bilimle estetiği buluşturan inceliklerdendir.</div>
 </div>
 
@@ -3473,7 +3494,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="mosque-meta">📍 İstanbul • 1609–1616</span>
 </div>
 <h4 class="mosque-card-title">Sultanahmet Camii (Mavi Cami)</h4>
-<p>Tam <strong>6 zarif minaresi</strong> ve iç duvarlarını süsleyen 20 bini aşkın mavi-turkuaz İznik çinisiyle bütün dünyada <em>“Mavi Cami” (Blue Mosque)</em> diye tanınır. Sultan I. Ahmed’in temel kazısında bizzat çalıştığı bir gönül eseridir.</p>
+<p>Tam <strong>6 zarif minaresi</strong> ve iç duvarlarını süsleyen 20 bini aşkın mavi-turkuaz İznik çinisiyle bütün dünyada <em>“Mavi Cami” (Blue Mosque)</em> diye tanınır. Sultan I. Ahmed’in temel kazısında bizzat çalıştığı, gönülleri ferahlatan eşsiz bir ibadet ve sanat eseridir.</p>
 <div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Mimar Sinan’ın öğrencisi Sedefkâr Mehmed Ağa tarafından tasarlanmıştır; 260’tan fazla penceresi sayesinde iç mekân gün boyu ferah ışık alır ve klasik Osmanlı mimarisinin en görkemli örneklerindendir.</div>
 </div>
 
@@ -3496,7 +3517,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="mosque-meta">📍 Mekke • Yeryüzünün İlk Mabedi</span>
 </div>
 <h4 class="mosque-card-title">Mescid-i Harâm &amp; Kâbe-i Muazzama</h4>
-<p>Hz. İbrâhim (a.s.) ile oğlu Hz. İsmâil’in (a.s.) temellerini yükselttiği Kâbe-i Muazzama’yı çevreleyen en büyük mescittir. Bütün Müslümanlar her gün beş vakit namazda buraya yönelerek aynı kıblede birleşir.</p>
+<p>Hz. İbrâhim (a.s.) ile oğlu Hz. İsmâil’in (a.s.) temellerini yükselttiği Kâbe-i Muazzama’yı çevreleyen yeryüzünün en büyük mescididir. Bütün Müslümanlar her gün beş vakit namazda buraya yönelerek aynı kıblede birleşir; burada kılınan namazın sevabı kat kat fazladır.</p>
 <div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Kur’an-ı Kerîm’de <em>“insanlar için kurulan ilk ev”</em> (Âl-i İmrân, 3/96) olarak anılır; tavaf alanı (<em>metâf</em>), Makâm-ı İbrâhim ve Safâ–Merve tepeleriyle hac ve umre ibadetinin merkezidir.</div>
 </div>
 
@@ -3526,7 +3547,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span class="mosque-meta">📍 Endülüs (İspanya) • 785</span>
 </div>
 <h4 class="mosque-card-title">Kurtuba Ulu Camii</h4>
-<p>Endülüs İslam medeniyetinin Avrupa’da bıraktığı en büyüleyici sanat eserlerinden biridir. İçindeki yüzlerce <strong>kırmızı-beyaz çizgili çift katlı kemer</strong>, bir hurma bahçesinin serin gölgesini andırır.</p>
+<p>Endülüs İslam medeniyetinin Avrupa’da bıraktığı en büyüleyici sanat eserlerinden biridir. İçindeki yüzlerce <strong>kırmızı-beyaz çizgili çift katlı kemer</strong>, bir hurma bahçesinin serin gölgesini andırır; asırlar boyu ilim ve zarafetin en parlak simgesi olmuştur.</p>
 <div class="mosque-deep-note deep-only"><strong>🔎 10–14 Yaş Tarih Notu:</strong> Endülüs Emevî Emîri I. Abdurrahman tarafından 785’te başlatılıp sonraki halifelerce genişletilmiştir; 850’den fazla sütunu, altın mozaikli mihrabı ve çevresindeki kütüphaneleriyle Avrupa’ya ilim ve sanat ilhamı vermiştir.</div>
 </div>
 
@@ -3550,11 +3571,11 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="mosque-explorer-step">
 <div class="mosque-explorer-step-head"><span class="mosque-explorer-num">2</span><span>Sanat Detaylarını Keşfet</span></div>
-<div>Mihrap, minber, kubbe, çiniler ve hat yazılarına dikkatle bak; her caminin kendine özgü mimari hikâyesini ve güzelliklerini keşfet.</div>
+<div>Mihrap, minber, kubbe, çiniler ve hat yazılarına dikkatle bak; her caminin kendine özgü mimari hikâyesini, inceliklerini ve emeğini hayranlıkla keşfet.</div>
 </div>
 <div class="mosque-explorer-step">
 <div class="mosque-explorer-step-head"><span class="mosque-explorer-num">3</span><span>Cami Gezi Defteri Tut</span></div>
-<div>Gittiğin camilerin adını, şehrini ve en sevdiğin özelliğini küçük bir deftere not et; yeni şehirler gördükçe cami listeni büyüt!</div>
+<div>Gittiğin camilerin adını, şehrini, tarihini ve en sevdiğin özelliğini küçük bir deftere not et; yeni şehirler gördükçe kendi cami listeni sevgiyle büyüt!</div>
 </div>
 </div>
 </div>
@@ -5024,7 +5045,7 @@ const DAILY_FACTS = [
 "Peygamber Efendimiz (s.a.v.) “İlim öğrenmek her Müslüman erkek ve kadına farzdır.” (İbn Mâce) buyurarak ömür boyu öğrenmeyi teşvik etmiştir."
 ];
 const HOME_CATALOG = [
-{ title: "Kelime-i Şehâdet & Tevhîd", desc: "Kelime-i Şehâdet, Kelime-i Tevhîd (kelime kelime öğrenme), İman ve İslam nedir?", emoji: "☝️", bg: "#fef3c7", page: "iman", topic: "sehadet", cat: "iman", badgeId: "sehadet" },
+{ title: "Kelime-i Şehâdet & Tevhîd", desc: "Kelime-i Şehâdet, Kelime-i Tevhîd, İman ve İslam nedir?", emoji: "☝️", bg: "#fef3c7", page: "iman", topic: "sehadet", cat: "iman", badgeId: "sehadet" },
 { title: "İmanın 6 Şartı", desc: "Tam Âmentü, 6 iman esası, Ahiret ve imanı korumak", emoji: "🌟", bg: "#ede9fe", page: "iman", topic: "iman-sart", cat: "iman", badgeId: "iman" },
 { title: "İslam'ın 5 Şartı", desc: "5 temel direk, Zekât & Sadaka, Hac & Umre (Şâfiî'de farz) ve Zarûrât-ı Hamse", emoji: "🏛️", bg: "#d1fae5", page: "iman", topic: "islam-sart", cat: "iman" },
 { title: "Allah'ın Sıfatları", desc: "6 Zâtî, 7 Sübûtî sıfat ve Kaza–Kader ilişkisi", emoji: "💎", bg: "#e0f2fe", page: "iman", topic: "sifatlar", cat: "iman" },
@@ -6111,9 +6132,9 @@ const ORUC_LIST = [
 { emoji: "✨", title: "Kadir Gecesi & Son On Gün", desc: "Kur'an-ı Kerim'in indirilmeye başlandığı ve bin aydan daha hayırlı olduğu bildirilen (Kadir, 97/3) bu mübarek gecenin özellikle Ramazan'ın son on günündeki tek gecelerde dua, Kur'an tilaveti (okuması) ve i'tikâfla değerlendirilmesi teşvik edilir." }
 ];
 const CAMI_LIST = [
-{ emoji: "🧼", title: "Temiz, Düzenli & Takke ile Gitmek", desc: "Camiye abdestli, temiz kıyafetlerle ve güzel kokular sürünerek gideriz; çoraplarımızın temiz olmasına dikkat ederiz. Erkek çocukların ve beylerin camide ve namazda başlarını temiz bir <strong>takke</strong> (veya sarık) ile örtmesi Şâfiî mezhebinde güzel bir sünnet ve edeptir; başı açık kılmak da caizdir." },
+{ emoji: "🧼", title: "Temiz, Düzenli & Takke ile Gitmek", desc: "Camiye abdestli, temiz kıyafetlerle ve güzel kokular sürünerek gideriz; çoraplarımızın ve ağız bakımımızın temiz olmasına dikkat ederiz. Erkek çocukların ve beylerin camide ve namazda başlarını temiz bir <strong>takke</strong> (veya sarık) ile örtmesi Şâfiî mezhebinde güzel bir sünnet ve edeptir; başı açık kılmak da caizdir. Böylece Rabbimizin huzuruna en güzel hâlimizle çıkarız." },
 { emoji: "🤫", title: "Sessiz ve Saygılı Olmak", desc: "Camiler yeryüzünde Allah'ın evleridir; namaz kılanları ve Kur'an okuyanları rahatsız etmeden sessizce yürür, telefonlarımızı sessize alırız. Koşuşturmadan ve yüksek sesle konuşmadan edeple oturarak caminin manevi huzurunu korur, namaz kılanların önünden geçmemeye özen gösteririz. Mescide sağ ayakla girip dua etmek de güzel bir sünnettir." },
-{ emoji: "🤝", title: "Cemaatle Namazın 27 Kat Sevabı", desc: "Peygamber Efendimiz (s.a.v.), cemaatle kılınan namazın tek başına kılınan namazdan 27 derece daha sevaplı olduğunu müjdelemiştir (Buhârî, Müslim). Safları omuz omuza düzgün tutarak hem bu büyük sevaba kavuşur hem de kardeşlik bağımızı güçlendiririz." },
+{ emoji: "🤝", title: "Cemaatle Namazın 27 Kat Sevabı", desc: "Peygamber Efendimiz (s.a.v.), cemaatle kılınan namazın tek başına kılınan namazdan 27 derece daha sevaplı olduğunu müjdelemiştir (Buhârî, Müslim). Safları omuz omuza düzgün tutarak hem bu büyük sevaba kavuşur hem de kardeşlik bağımızı güçlendiririz. Camiye atılan her adımın bile ayrı sevap ve bereket vesilesi olduğunu bilerek cemaate özen gösteririz." },
 { emoji: "📖", title: "Şâfiî'de İmama Uyunca Fâtiha", desc: "Şâfiî mezhebinde cemaatle namaz kılarken imama uyan kişi de her rekâtta Fâtiha Sûresi'ni kendi duyacağı kadar sessizce okur. İmam sesli okurken bile Fâtiha'yı okumak Şâfiî mezhebinde rükündür; imamın Fâtiha'sı bitince hemen başlarız. Böylece her rekâtta namazın en temel rüknünü eksiksiz yerine getirmiş oluruz." }
 ];
 const IMAM_SAFII_LIST = [
