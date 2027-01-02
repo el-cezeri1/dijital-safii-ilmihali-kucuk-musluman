@@ -1435,6 +1435,19 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 
 body.hide-deep-mode .mode-deep-only{display:none !important;}
 body:not(.hide-deep-mode) .mode-basic-only{display:none !important;}
+
+.rank-status-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:10px 0 12px;padding:10px 14px;border-radius:14px;background:linear-gradient(135deg,#ecfdf5 0%,#fffbeb 60%,#f0f9ff 100%);border:1.5px solid #a7f3d0;}
+.rank-badge-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;border-radius:999px;background:#ffffff;border:1.5px solid #34d399;color:#065f46;font-size:0.84rem;font-weight:900;}
+.rank-next-txt{font-size:0.81rem;font-weight:800;color:#0f766e;}
+.score-guide-toggle{border:1.5px solid #fcd34d;background:#fffbeb;color:#92400e;font-family:inherit;font-size:0.79rem;font-weight:900;padding:5px 11px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:all 0.16s ease;}
+.score-guide-toggle:hover{background:#fef3c7;border-color:#f59e0b;}
+.score-guide-panel{display:none;margin:0 0 14px;padding:13px 15px;border-radius:14px;background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 100%);border:1.5px solid #fde68a;font-size:0.83rem;line-height:1.56;color:#1e293b;}
+.score-guide-panel.open{display:block;}
+.score-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:8px;}
+@media(max-width:720px){.score-guide-grid{grid-template-columns:1fr;}}
+.score-guide-box{background:rgba(255,255,255,0.92);border:1px solid #e2e8f0;border-radius:11px;padding:9px 11px;}
+.score-guide-box h5{margin:0 0 4px;font-size:0.84rem;font-weight:900;color:#065f46;}
+.badge-pts-chip{display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;font-size:0.69rem;font-weight:800;background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;}
 </style>
 </head>
 <body>
@@ -1725,7 +1738,23 @@ Bu bölüm için kendi sesinizi veya çocuğunuzun sesini kaydedebilir ya da cih
 <div id="home-catalog-grid" class="catalog-grid"></div>
 </div>
 <div class="card">
-<h3 style="font-size:1.12rem; font-weight:900; color:var(--text-dark);">🏅 Kazandığın Rozetler</h3>
+<div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap;">
+<h3 style="font-size:1.12rem; font-weight:900; color:var(--text-dark); margin:0;">🏅 Kazandığın Rozetler &amp; Seviyen</h3>
+<button type="button" class="score-guide-toggle" onclick="toggleScoreGuide(this)">📊 Puan &amp; Rozet Rehberi ▾</button>
+</div>
+<div class="rank-status-bar" id="rank-status-bar">
+<span class="rank-badge-pill" id="rank-current-pill">🌱 Minik İlim Yolcusu</span>
+<span class="rank-next-txt" id="rank-next-txt">Sonraki seviye için 100 ⭐ kaldı</span>
+</div>
+<div class="score-guide-panel" id="score-guide-panel">
+<strong style="color:#92400e;">⚖️ Adil &amp; Şeffaf Yıldız Matematiği (24 Rozet = 630 Rozet Yıldızı + Etkinlikler):</strong>
+<div class="score-guide-grid">
+<div class="score-guide-box"><h5>⭐ Günlük Adımlar &amp; Ezberler</h5><div>• Kelime açma: <strong>+3 ⭐</strong><br/>• Okuma, görev işaretleme, oyun doğrusu: <strong>+5 ⭐</strong><br/>• Dua ezberi, 33’lü zikir, boyama: <strong>+10 ⭐</strong><br/>• Sûre ezberi, sıralama &amp; çok oyunculu tur: <strong>+15 ⭐</strong></div></div>
+<div class="score-guide-box"><h5>🏅 24 Rozet Nasıl Hak Edilir?</h5><div>• <strong>20 Standart Ders &amp; Mini Oyun Rozeti:</strong> Her biri <strong>+25 ⭐</strong> (500 ⭐)<br/>• <strong>3 Büyük Ustâd Rozeti</strong> (Namaz, Sûre Hafızı, Eşleştirme): <strong>+30 ⭐</strong> (90 ⭐)<br/>• <strong>Büyük Yarışma</strong> (Şâfiî Bilgini): <strong>+40 ⭐</strong></div></div>
+<div class="score-guide-box"><h5>👑 5 İlim Yolcusu Seviyesi</h5><div>🌱 0–99 ⭐ Minik İlim Yolcusu • ⭐ 100–249 ⭐ Gayretli Öğrenci<br/>🌙 250–449 ⭐ Sünnet Dostu • 🕌 450–699 ⭐ Genç Şâfiî Kâşifi<br/>👑 700+ ⭐ İlim &amp; Edep Yıldızı</div></div>
+<div class="score-guide-box"><h5>📈 Genel İlerleme Yüzdesi</h5><div>İlerleme çubuğu <strong>%72 Rozetler</strong> (24 rozet üzerinden) ve <strong>%28 Ezberler</strong> (aktif moddaki dualar + 10 kısa sûre) formülüyle adil biçimde hesaplanır.</div></div>
+</div>
+</div>
 <div class="badges-shelf" id="badges-shelf"></div>
 </div>
 <div class="share-bar-wrap"><button type="button" id="btn-share-app" class="btn-share-app" onclick="shareIlmihalApp()">📤 Arkadaşınla Paylaş</button></div>
@@ -1861,8 +1890,8 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 </div>
 <div style="text-align:center;">
-<button id="btn-complete-sehadet" class="btn btn-gold" onclick="completeModule('sehadet', 'Şehâdet Yıldızı', 20)">
-⭐ Kelime-i Şehâdet Dersini Tamamladım (+20 Yıldız)
+<button id="btn-complete-sehadet" class="btn btn-gold" onclick="completeModule('sehadet', 'Şehâdet Yıldızı', 25)">
+⭐ Kelime-i Şehâdet Dersini Tamamladım (+25 Yıldız)
 </button>
 </div>
 </div>
@@ -2899,6 +2928,7 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </div>
 </div>
 </div>
+<div style="text-align:center; margin-top:16px;"><button class="btn btn-gold" onclick="completeModule('gusul', 'Tahâret &amp; Teyemmüm Ustası', 25)">⭐ Gusül &amp; Teyemmüm Dersini Tamamladım (+25 Yıldız)</button></div>
 </div>
 <div id="topic-ibadet-ezan" class="topic-panel">
 <div class="subtabs grid-3">
@@ -3905,6 +3935,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 </div>
 </div>
+<div style="text-align:center; margin-top:16px;"><button class="btn btn-gold" onclick="completeModule('cami', 'Cami &amp; Mescid Dostu', 25)">⭐ Cami Âdâbı &amp; Mescidleri Öğrendim (+25 Yıldız)</button></div>
 </div>
 <div id="topic-ibadet-imam-safii" class="topic-panel">
 <div class="card card-warm">
@@ -4198,8 +4229,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="smfa-glow-wrap" style="margin-top:12px; border-radius:16px;">
 <div style="padding:12px 15px; border-radius:13.5px; background:linear-gradient(135deg,#fffdf3 0%,#fef8dd 100%); color:#5c2d0c; font-size:0.86rem; font-weight:600; line-height:1.62;">
 <div style="font-size:0.91rem; font-weight:900; color:#92400e; margin-bottom:5px;">💡 Sevgili Çocuklar, Küçük ve Önemli Bir Hatırlatma!</div>
-<p style="margin:0;">Arapça kendine özgü güzel harfleri ve sesleri olan bir dildir; bu yüzden Türkçe harfler Arapça okunuşun tam karşılığını birebir veremez. Arapçayı güzelce öğrenene kadar zikirlerimizi Türkçe okunuşlarıyla söyleyip Rabbimizi anmaya devam edebiliriz; ancak asıl hedefimiz ve en doğru, en güzel olanı bu mübarek sözleri kendi <strong style="color:#78350f;">Arapça harfleri ve doğru telaffuzuyla</strong> okuyabilmektir. Kartlardaki Arapça yazılışlara da bakarak her gün bir adım daha ilerleyelim!</p>
-<p style="margin:6px 0 0; font-weight:800; color:#065f46;">🎙️ Hadi, şimdi de kendi sesini kaydederek ne kadar güzel okuduğunu dinle!</p>
+<p style="margin:0;">Arapça kendine özgü güzel harfleri ve sesleri olan bir dildir; bu yüzden Türkçe harfler Arapça okunuşun tam karşılığını birebir veremez. Arapçayı güzelce öğrenene kadar zikirlerimizi Türkçe okunuşlarıyla söyleyip Rabbimizi anmaya devam edebiliriz; ancak asıl hedefimiz ve en doğru, en güzel olanı bu mübarek sözleri kendi <strong style="color:#78350f;">Arapça harfleri ve doğru telaffuzuyla</strong> okuyabilmektir. Kartlardaki Arapça yazılışlara da bakarak her gün bir adım daha ilerleyelim! <span style="font-weight:800; color:#065f46;">🎙️ Hadi, şimdi de kendi sesini kaydederek ne kadar güzel okuduğunu dinle!</span></p>
 </div>
 </div>
 </div>
@@ -4373,7 +4403,8 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </ul>
 </div>
 </div>
-<div class="sevgi-rank-card">
+<div class="smfa-glow-wrap" style="margin-top:14px; border-radius:20px;">
+<div class="sevgi-rank-card" style="margin-top:0; border:none; border-radius:17.5px;">
 <div class="sevgi-rank-head">
 <h3><span>❤️</span><span>Kalbimizdeki Sevgi Sıralaması</span></h3>
 <span class="sevgi-rank-pill">İlk İki Sıra Daima Değişmez!</span>
@@ -4382,15 +4413,16 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="cards-grid-3">
 <div class="kid-card gold-tint">
 <div class="kid-card-head"><span class="sevgi-rank-num r1">1</span><span style="font-size:1.25rem;">✨</span><h4>Yüce Allah</h4></div>
-<p>Bizi yaratan, yaşatan ve sayısız nimet veren Rabbimiz; kalbimizin en zirvesinde, bütün sevgilerin kaynağı ve her şeyin önündedir.</p>
+<p>Bizi yaratan, yaşatan ve sayısız nimet veren Rabbimiz; kalbimizin en zirvesinde, bütün sevgilerin kaynağı ve her şeyin önündedir. Bütün sevgilerin tek kaynağı olan, kalbimizin en zirvesinde her şeyden çok sevdiğimiz Rabbimiz…</p>
 </div>
 <div class="kid-card emerald-tint">
 <div class="kid-card-head"><span class="sevgi-rank-num r2">2</span><span style="font-size:1.25rem;">💚</span><h4>Sevgili Peygamberimiz</h4></div>
-<p>Bizi Rabbimize, Kur’an’a ve güzel ahlâka ulaştıran rehberimiz; bütün insanlardan ve kendi canımızdan bile daha sevgilidir (<em>Buhârî; Müslim</em>).</p>
+<p>Bizi Rabbimize, Kur’an’a ve güzel ahlâka ulaştıran rehberimiz; bütün insanlardan ve kendi canımızdan bile daha sevgilidir (<em>Buhârî; Müslim</em>). Hayatımızın en güzel örneği olan, kendi canımızdan bile daha aziz bildiğimiz rehberimiz…</p>
 </div>
 <div class="kid-card sky-tint">
 <div class="kid-card-head"><span class="sevgi-rank-num r3">3</span><span style="font-size:1.25rem;">👨‍👩‍👧‍👦</span><h4>Anne ve Babamız</h4></div>
-<p>İster anneci ol ister babacı; bizi şefkatle büyüten anne ve babamız kalbimizin en özel yerindedir. İlk iki sıra ise her zaman Allah ve Resûlü’ne aittir!</p>
+<p>İster anneci ol ister babacı; bizi şefkatle büyüten anne ve babamız kalbimizin en özel yerindedir. İlk iki sıra ise her zaman Allah ve Resûlü’ne aittir! Şefkat yuvamız olan, anne babamız ve kardeşlerimizle gönlümüzün en özel yerindeki ailemiz…</p>
+</div>
 </div>
 </div>
 </div>
@@ -5018,6 +5050,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 </div>
 </div>
+<div style="text-align:center; margin-top:16px;"><button class="btn btn-gold" onclick="completeModule('kuran', 'Kur’an &amp; Elif-Bâ Yıldızı', 25)">⭐ Kur’an-ı Kerîm &amp; Elif-Bâ Dersini Tamamladım (+25 Yıldız)</button></div>
 </div>
 <div id="topic-yasam-asere" class="topic-panel">
 <div class="card card-warm">
@@ -5082,11 +5115,11 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="cards-grid-2" style="gap:10px;">
 <div class="kid-card emerald-tint" style="padding:12px 14px;">
 <div class="kid-card-head" style="margin-bottom:5px;"><span style="font-size:1.35rem;">🌟</span><h4 style="font-size:0.95rem;">Vahiy Ortamı ve Sohbet Şerefi</h4></div>
-<p style="margin:0; font-size:0.86rem; line-height:1.58;">Sahâbîlerin bu büyük üstünlüğü yalnızca çok ibadet etmekle veya sonradan kazanılan ilimle ulaşılabilecek bir derece değildir. Onlar, <strong>Kur’an vahyinin indiği mübarek ortama bizzat şahit olmuş</strong>, Peygamber Efendimizi (s.a.v.) gözleriyle görmüş ve O’nun sohbetinde bulunmuşlardır. İslam âlimlerinin ittifakla belirttiği gibi, Peygamberimizle (s.a.v.) aynı havayı soluma şerefine sonradan gelen hiçbir nesil —hatta en büyük tâbiîn âlimleri bile— erişemez. Bu yüzden bütün sahâbîleri yürekten sever, hürmetle anar ve güzel ahlaklarını örnek alırız.</p>
+<p style="margin:0; font-size:0.86rem; line-height:1.58;">Sahâbîlerin bu büyük üstünlüğü yalnızca çok ibadet etmekle veya sonradan kazanılan ilimle ulaşılabilecek bir derece değildir. Onlar, <strong>Kur’an vahyinin indiği mübarek ortama bizzat şahit olmuş</strong>, Peygamber Efendimizi (s.a.v.) gözleriyle görmüş ve O’nun sohbetinde bulunmuşlardır. İslam âlimlerinin ittifakla belirttiği gibi, Peygamberimizle (s.a.v.) aynı havayı soluma şerefine sonradan gelen hiçbir nesil —hatta en büyük tâbiîn âlimleri bile— erişemez. Bu yüzden bütün sahâbîleri yürekten sever, hürmetle anar, güzel ahlaklarını örnek alır ve Peygamberimizin (s.a.v.) uyarısıyla onlara asla kötü söz söylemeyiz.</p>
 </div>
 <div class="kid-card gold-tint" style="padding:12px 14px;">
 <div class="kid-card-head" style="margin-bottom:5px;"><span style="font-size:1.35rem;">👑</span><h4 style="font-size:0.95rem;">En Yüce Makam: Rıza Makamı</h4></div>
-<p style="margin:0; font-size:0.86rem; line-height:1.58;">Yüce Rabbimiz Kur’an-ı Kerîm’de sahâbe-i kirâmı bizzat överek <span class="arabic-inline arabic-nowrap" lang="ar" dir="rtl" style="font-size:1.06rem; color:#065f46; font-weight:800;">رَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوا عَنْهُ</span> (<em>Tevbe, 9/100</em>) — <strong>“Allah onlardan razı olmuştur, onlar da Allah’tan razı olmuşlardır”</strong> buyurmuştur. Bir insanın dünyada ve ahirette ulaşabileceği <strong>en büyük makam Allah’ın rızası (rıza makamı)</strong>dır. Rabbimizin <em>“Ben onlardan razı oldum, onlar da Benden razı oldu”</em> müjdesine eren bu mübarek yol arkadaşlarını her andığımızda <strong>“Radıyallâhu anh / anhâ”</strong> (<em>Allah ondan razı olsun</em>) deriz.</p>
+<p style="margin:0; font-size:0.86rem; line-height:1.58;">Yüce Rabbimiz Kur’an-ı Kerîm’de sahâbe-i kirâmı bizzat överek <span class="arabic-inline arabic-nowrap" lang="ar" dir="rtl" style="font-size:1.06rem; color:#065f46; font-weight:800;">رَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوا عَنْهُ</span> (<em>Tevbe, 9/100</em>) — <strong>“Allah onlardan razı olmuştur, onlar da Allah’tan razı olmuşlardır”</strong> buyurmuştur. Bir insanın dünyada ve ahirette ulaşabileceği <strong>en büyük makam Allah’ın rızası (rıza makamı)</strong>dır. Rabbimizin <em>“Ben onlardan razı oldum, onlar da Benden razı oldu”</em> müjdesine eren bu mübarek yol arkadaşlarını her andığımızda <strong>“Radıyallâhu anh / anhâ”</strong> (<em>Allah ondan razı olsun</em>) deriz. Çünkü sahâbeyi sevmek güzel imanın bir işaretidir; onların izinden gitmek de bizi cennete ulaştırır.</p>
 </div>
 </div>
 </div>
@@ -5101,6 +5134,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <h3 style="font-size:1.2rem; font-weight:900; color:var(--text-dark); margin-bottom:6px;">📖 Peygamber Kıssaları (25 Peygamber)</h3>
 <p style="font-weight:600; color:var(--text-muted); margin-bottom:14px;">Kur'an-ı Kerim'de anlatılan peygamber kıssalarından çocuklar için harika dersler:</p>
 <div id="kissalar-grid" class="cards-grid-2"></div>
+<div style="text-align:center; margin-top:16px;"><button class="btn btn-gold" onclick="completeModule('kissalar', 'Kıssa &amp; Hikmet Kâşifi', 25)">⭐ Peygamber Kıssalarını Okudum (+25 Yıldız)</button></div>
 </div>
 </div>
 <div id="topic-yasam-alimler" class="topic-panel">
@@ -5695,21 +5729,21 @@ const HOME_CATALOG = [
 { title: "Temel Farzlar & İslam'ın Kaynakları", desc: "Farzlar özeti, 5 Şer'î Hüküm (+ alt başlıklar) ve 4 Ana + 7 Fer'î Delil", emoji: "📋", bg: "#ede9fe", page: "iman", topic: "farz-ozet", cat: "iman" },
 { title: "4 Mezhep & İtikâdî Mezhepler", desc: "İnanç (Eş'arî-Mâtürîdî) ve 4 hak amel mezhebi + imam künyeleri", emoji: "⚖️", bg: "#ede9fe", page: "iman", topic: "mezhepler", cat: "iman" },
 { title: "Şâfiî'de Abdest & Tuvalet Âdâbı", desc: "6 Farz, abdestin sünnetleri, Tuvalet Âdâbı, Abdesti Bozanlar ve mini oyun", emoji: "💧", bg: "#e0f2fe", page: "ibadet", topic: "abdest", cat: "ibadet", badgeId: "abdest" },
-{ title: "Gusül & Teyemmüm", desc: "Şâfiî'de 2 farz gusül, özel hâller, gusül âdâbı ve 5 farz teyemmüm", emoji: "🚿", bg: "#d1fae5", page: "ibadet", topic: "gusul", cat: "ibadet" },
+{ title: "Gusül & Teyemmüm", desc: "Şâfiî'de 2 farz gusül, özel hâller, gusül âdâbı ve 5 farz teyemmüm", emoji: "🚿", bg: "#d1fae5", page: "ibadet", topic: "gusul", cat: "ibadet", badgeId: "gusul" },
 { title: "Ezan & Kamet (Şâfiî)", desc: "Terci', tekli 11 cümle Kamet ve Ezan Duası", emoji: "📢", bg: "#fef3c7", page: "ibadet", topic: "ezan", cat: "ibadet", badgeId: "ezan" },
 { title: "Şâfiî'de Namaz & 13 Rükün", desc: "Adım adım namaz, 5+13 farz, Eb'âz–Hey'ât sünnetleri, Kunut ve Salât-ı Tüncînâ", emoji: "🕌", bg: "#d1fae5", page: "ibadet", topic: "namaz", cat: "ibadet", badgeId: "namaz" },
 { title: "Şâfiî Mezhebine Göre Sünnet Namazlar", desc: "Revâtib, Cuma, Terâvih, Vitir, Bayram, Cenaze & Tesbih Namazı", emoji: "🌿", bg: "#d1fae5", page: "ibadet", topic: "sunnet-namazlar", cat: "ibadet" },
-{ title: "Cami Âdâbı & Cemaat", desc: "Camiye giriş-çıkış duası, görevliler, cami–mescid farkı ve ülkemizden & dünyadan 10 öncü cami", emoji: "🕌", bg: "#e0f2fe", page: "ibadet", topic: "cami", cat: "ibadet" },
+{ title: "Cami Âdâbı & Cemaat", desc: "Camiye giriş-çıkış duası, görevliler, cami–mescid farkı ve ülkemizden & dünyadan 10 öncü cami", emoji: "🕌", bg: "#e0f2fe", page: "ibadet", topic: "cami", cat: "ibadet", badgeId: "cami" },
 { title: "Oruç, Ramazan & Sünnet Oruçlar", desc: "Geceden niyet, iftar duası, i'tikâf (Şâfiî niyetiyle), fitre, terâvih ve sünnet oruçlar", emoji: "🌙", bg: "#d1fae5", page: "ibadet", topic: "oruc", cat: "ibadet", badgeId: "orucIlim" },
 { title: "İki Mezhep İmamımızı Tanıyalım", desc: "İmam Şâfiî ve İmam el-Eş'arî: hayatları, künyeleri ve temel eserleri", emoji: "📚", bg: "#ede9fe", page: "ibadet", topic: "imam-safii", cat: "ibadet" },
-{ title: "Kur'an, Elif-Bâ & Boyama", desc: "6236 ayet, 28 Elif-Bâ harf kartı ve boyama atölyesi", emoji: "✨", bg: "#fef3c7", page: "yasam", topic: "kuran-bilgi", cat: "yasam" },
+{ title: "Kur'an, Elif-Bâ & Boyama", desc: "6236 ayet, 28 Elif-Bâ harf kartı ve boyama atölyesi", emoji: "✨", bg: "#fef3c7", page: "yasam", topic: "kuran-bilgi", cat: "yasam", badgeId: "kuran" },
 { title: "Kısa Namaz Sûreleri (10 Sûre)", desc: "Fîl Sûresi'nden Nâs'a kadar 10 sûre + ezber modu", emoji: "📖", bg: "#e0f2fe", page: "yasam", topic: "sureler", cat: "yasam", badgeId: "sureler" },
 { title: "Şâfiî'de Namaz ve Günlük Dualar", desc: "7 namaz + 8 günlük, okul ve bereket duası (15 dua) + ezber modu", emoji: "🤲", bg: "#ffe4e6", page: "yasam", topic: "dualar", cat: "yasam" },
-{ title: "Zikirmatik & Tesbihat", desc: "33-33-33 tesbihat, Allâh (100) ve Salavât etkileşimli dijital tesbih", emoji: "📿", bg: "#d1fae5", page: "yasam", topic: "zikir", cat: "yasam" },
+{ title: "Zikirmatik & Tesbihat", desc: "33-33-33 tesbihat, Allâh (100) ve Salavât etkileşimli dijital tesbih", emoji: "📿", bg: "#d1fae5", page: "yasam", topic: "zikir", cat: "yasam", badgeId: "tesbihat" },
 { title: "Peygamberimiz (Siyer)", desc: "9 duraklı etkileşimli hayat yolculuğu ve ailesi", emoji: "💚", bg: "#d1fae5", page: "yasam", topic: "siyer", cat: "yasam", badgeId: "siyer" },
 { title: "Ailemiz & Güzel Ahlâk", desc: "12 sünnet görevi, Aile Kalemiz & 12 âdâb, güzel huylar, tövbe ve Hayat Pusulası", emoji: "🌻", bg: "#fef3c7", page: "yasam", topic: "ahlak", cat: "yasam", badgeId: "ahlak" },
 { title: "10 Büyük Sahâbe & Hanım Sahâbîler", desc: "Aşere-i Mübeşşere ve Örnek Hanım Sahâbîler", emoji: "⭐", bg: "#ffe4e6", page: "yasam", topic: "asere", cat: "yasam", badgeId: "asere" },
-{ title: "Peygamber Kıssaları", desc: "Hz. Âdem (a.s.), Hz. Nûh (a.s.), Hz. Süleymân (a.s.), Hz. Yûsuf (a.s.), Hz. Muhammed (s.a.v.) — 25 peygamber kıssası", emoji: "📖", bg: "#d1fae5", page: "yasam", topic: "kissalar", cat: "yasam" },
+{ title: "Peygamber Kıssaları", desc: "Hz. Âdem (a.s.), Hz. Nûh (a.s.), Hz. Süleymân (a.s.), Hz. Yûsuf (a.s.), Hz. Muhammed (s.a.v.) — 25 peygamber kıssası", emoji: "📖", bg: "#d1fae5", page: "yasam", topic: "kissalar", cat: "yasam", badgeId: "kissalar" },
 { title: "Mübarek Günler & Üç Aylar", desc: "Cuma, Kadir Gecesi, Bayramlar, Kandiller ve Hicrî–Mîlâdî Takvim", emoji: "🌙", bg: "#fef3c7", page: "yasam", topic: "gunler", cat: "yasam" },
 { title: "Kutsal Mekânlar & İslam Dünyası", desc: "3 Büyük Mescid, Hira ve İslam Dünyası Atlası", emoji: "🕋", bg: "#ffe4e6", page: "yasam", topic: "kutsal-mekanlar", cat: "yasam", badgeId: "atlas" },
 { title: "İslam Âlimleri & Bilim İnsanları", desc: "40 Âlim (10 Hanım Âlim), 20 Bilim İnsanı, Kütüb-i Sitte, İslamî İlimler ve İlmihal Okuma Rehberi", emoji: "<svg class=\"sarik-ico\" viewBox=\"0 0 64 64\" width=\"1.25em\" height=\"1.25em\" style=\"display:inline-block;vertical-align:-0.2em;flex-shrink:0;\" aria-hidden=\"true\"><path d=\"M19 25 C19 13 25 9 32 9 C39 9 45 13 45 25 Z\" fill=\"#0f766e\" stroke=\"#065f46\" stroke-width=\"2\"/><path d=\"M27 11 C30 13 34 13 37 11\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M12 33 C12 22 21 17 32 17 C43 17 52 22 52 33 C52 44 44 49 32 49 C20 49 12 44 12 33 Z\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"2.4\"/><path d=\"M15 29 C23 23 36 23 48 31\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M14 36 C25 28 38 29 50 37\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M17 42 C27 36 39 36 47 42\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M26 20 C29 29 31 39 31 48\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M18 46 Q32 52 46 46\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"15\" r=\"2.2\" fill=\"#fbbf24\"/></svg>", bg: "#e0f2fe", page: "yasam", topic: "alimler", cat: "yasam", badgeId: "alimler" }
@@ -5734,7 +5768,19 @@ const BADGE_DEFS = [
 { id: "siraGame", emoji: "🔢", name: "Tertip Şampiyonu" },
 { id: "esma99", emoji: "🌺", name: "Esmâü'l-Hüsnâ Kâşifi" },
 { id: "atlas", emoji: "🌍", name: "Ümmet Gezgini" },
-{ id: "tesbihat", emoji: "📿", name: "Zikir & Tesbihat Yıldızı" }
+{ id: "tesbihat", emoji: "📿", name: "Zikir & Tesbihat Yıldızı" },
+{ id: "gusul", emoji: "🚿", name: "Tahâret & Teyemmüm Ustası" },
+{ id: "cami", emoji: "🕌", name: "Cami & Mescid Dostu" },
+{ id: "kuran", emoji: "📜", name: "Kur’an & Elif-Bâ Yıldızı" },
+{ id: "kissalar", emoji: "📖", name: "Kıssa & Hikmet Kâşifi" }
+];
+const BADGE_REWARD_MAP = { namaz: 30, sureler: 30, match: 30, quiz: 40 };
+const STAR_RANKS = [
+  { min: 0, emoji: "🌱", title: "Minik İlim Yolcusu" },
+  { min: 100, emoji: "⭐", title: "Gayretli Öğrenci" },
+  { min: 250, emoji: "🌙", title: "Sünnet Dostu" },
+  { min: 450, emoji: "🕌", title: "Genç Şâfiî Kâşifi" },
+  { min: 700, emoji: "👑", title: "İlim & Edep Yıldızı" }
 ];
 const SEHADET_WORDS = [
 { ar: "أَشْهَدُ", tr: "Şahitlik ederim" },
@@ -9856,18 +9902,38 @@ function toggleKeepDeepOnLaunch() {
   applyDeepMode();
 }
 
+function toggleScoreGuide(btnEl) {
+  const panel = document.getElementById("score-guide-panel");
+  if (!panel) return;
+  const isOpen = panel.classList.toggle("open");
+  if (btnEl) btnEl.textContent = isOpen ? "📊 Puan & Rozet Rehberi ▴" : "📊 Puan & Rozet Rehberi ▾";
+}
 function updateHeaderAndHome() {
 document.getElementById("star-count").textContent = state.stars;
 document.getElementById("badge-count").textContent = `${state.badges.length}/${BADGE_DEFS.length}`;
+const activeDuasForCnt = state.hideDeep ? DUAS_LIST.filter(d => !d.deep) : DUAS_LIST;
+const activeDuaMemCnt = activeDuasForCnt.filter(d => state.memorizedDuas.includes(d.id)).length;
 const badgeRatio = state.badges.length / BADGE_DEFS.length;
-const memRatio = (state.memorizedDuas.length + state.memorizedSures.length) / (DUAS_LIST.length + SHORT_SURES.length);
+const memTotal = Math.max(1, activeDuasForCnt.length + SHORT_SURES.length);
+const memRatio = (activeDuaMemCnt + state.memorizedSures.length) / memTotal;
 const pct = Math.min(100, Math.round((badgeRatio * 0.72 + memRatio * 0.28) * 100));
 document.getElementById("overall-percent").textContent = `%${pct}`;
 document.getElementById("overall-progress-fill").style.width = `${pct}%`;
+const rankPill = document.getElementById("rank-current-pill");
+const rankNext = document.getElementById("rank-next-txt");
+if (rankPill && rankNext && typeof STAR_RANKS !== "undefined") {
+  let curIdx = 0;
+  for (let r = 0; r < STAR_RANKS.length; r++) { if (state.stars >= STAR_RANKS[r].min) curIdx = r; }
+  const cur = STAR_RANKS[curIdx];
+  const nxt = STAR_RANKS[curIdx + 1];
+  rankPill.textContent = `${cur.emoji} Seviye ${curIdx + 1}: ${cur.title}`;
+  rankNext.textContent = nxt ? `Sonraki seviye (${nxt.title}) için ${Math.max(0, nxt.min - state.stars)} ⭐ kaldı` : "👑 En yüksek ilim seviyesine ulaştın! Maşallah!";
+}
 renderHomeCatalog();
 const shelf = document.getElementById("badges-shelf");
 shelf.innerHTML = BADGE_DEFS.map(b => {
 const unlocked = state.badges.includes(b.id);
+const pts = (typeof BADGE_REWARD_MAP !== "undefined" && BADGE_REWARD_MAP[b.id]) ? BADGE_REWARD_MAP[b.id] : 25;
 return `
 <div class="badge-slot ${unlocked ? "unlocked" : ""}">
 <span class="b-emoji">${b.emoji}</span>
@@ -9875,17 +9941,16 @@ return `
 <div style="font-size:0.72rem; font-weight:700; color:${unlocked ? "#059669" : "#9ca3af"};">
 ${unlocked ? "Kazanıldı ✓" : "Kilitli"}
 </div>
+<span class="badge-pts-chip">+${pts} ⭐</span>
 </div>
 `;
 }).join("");
 const sehadetDone = state.badges.includes("sehadet");
 const btnSeh = document.getElementById("btn-complete-sehadet");
 if (btnSeh) {
-btnSeh.textContent = sehadetDone ? "✓ Kelime-i Şehâdet Rozeti Kazanıldı!" : "⭐ Kelime-i Şehâdet Dersini Tamamladım (+20 Yıldız)";
+btnSeh.textContent = sehadetDone ? "✓ Kelime-i Şehâdet Rozeti Kazanıldı!" : "⭐ Kelime-i Şehâdet Dersini Tamamladım (+25 Yıldız)";
 btnSeh.className = sehadetDone ? "btn btn-soft" : "btn btn-gold";
 }
-const activeDuasForCnt = state.hideDeep ? DUAS_LIST.filter(d => !d.deep) : DUAS_LIST;
-const activeDuaMemCnt = activeDuasForCnt.filter(d => state.memorizedDuas.includes(d.id)).length;
 document.getElementById("dua-mem-counter").textContent = `${activeDuaMemCnt} / ${activeDuasForCnt.length} Ezberlendi`;
 document.getElementById("sure-mem-counter").textContent = `${state.memorizedSures.length} / ${SHORT_SURES.length} Ezberlendi`;
 document.getElementById("deeds-counter").textContent = `${state.checkedDeeds.length} / ${GOOD_DEEDS.length} Görev`;
