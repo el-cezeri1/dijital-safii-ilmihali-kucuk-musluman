@@ -414,8 +414,14 @@ mark.jump-highlight-word{background:linear-gradient(120deg,#fef08a,#fde047);colo
   .header-stats{justify-content:center;}
 }
 .badges-shelf{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:10px;margin-top:12px;}
-@media (max-width:899px){.badges-shelf{grid-template-columns:repeat(4,minmax(0,1fr)) !important;}}
-@media (max-width:599px){.badges-shelf{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}}
+@media (max-width:899px){.badges-shelf{grid-template-columns:repeat(4,minmax(0,1fr)) !important;}
+.badges-shelf > .badge-slot:last-child:nth-child(4n+1){grid-column:1 / -1;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;padding:12px 18px;}
+.badges-shelf > .badge-slot:last-child:nth-child(4n+1) .b-emoji{margin:0;font-size:2rem;}
+.badges-shelf > .badge-slot:last-child:nth-child(4n+1) .badge-pts-chip{margin-top:0;}}
+@media (max-width:599px){.badges-shelf{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
+.badges-shelf > .badge-slot:last-child:nth-child(odd){grid-column:1 / -1;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;padding:12px 18px;}
+.badges-shelf > .badge-slot:last-child:nth-child(odd) .b-emoji{margin:0;font-size:1.95rem;}
+.badges-shelf > .badge-slot:last-child:nth-child(odd) .badge-pts-chip{margin-top:0;}}
 .btn-rec-custom{background:#f0fdfa;border:1.5px solid #99f6e4;color:#0f766e;font-size:0.74rem;font-weight:800;padding:3px 10px;min-height:28px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-family:inherit;transition:all 0.16s ease;}
 .btn-rec-custom:hover{background:#ccfbf1;border-color:#14b8a6;color:#065f46;transform:translateY(-1px);}
 .custom-audio-slot{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;vertical-align:middle;}
@@ -5121,8 +5127,13 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="kid-card sky-tint" style="padding:11px 13px;"><div class="kid-card-head" style="margin-bottom:4px;"><span style="font-size:1.35rem;">✨</span><h4 style="font-size:0.95rem;">Hz. Meryem (a.s.)</h4></div><p style="margin:0; font-size:0.85rem;">Kur’an-ı Kerîm’de kendi adıyla sûre bulunan mübarek hanım; tertemiz kalbi, ibadete düşkünlüğü, iffeti ve Rabbine olan derin tevekkülüyle örnek olmuştur.</p></div>
 <div class="kid-card emerald-tint" style="padding:11px 13px;"><div class="kid-card-head" style="margin-bottom:4px;"><span style="font-size:1.35rem;">🛡️</span><h4 style="font-size:0.95rem;">Hz. Âsiye (r.a.)</h4></div><p style="margin:0; font-size:0.85rem;">En ağır zulüm karşısında bile imanından vazgeçmeyip <em>“Rabbim, bana katında cennette bir ev yap”</em> diye dua eden sarsılmaz bir iman ve cesaret örneğidir.</p></div>
 </div>
-<p style="margin:10px 0 0; padding:9px 12px; border-radius:11px; background:#f0fdf4; border:1px solid #bbf7d0; font-size:0.85rem; font-weight:700; color:#065f46; line-height:1.56;">🌟 <strong>Onları Yakından Tanıyalım!</strong> Bu dört mübarek hanımın güzel hayatlarını merak edip öğrenelim; ayrıca <strong>Hz. Fâtıma (r.a.)</strong>’nın edebini, <strong>Hz. Hatîce (r.a.)</strong>’nin vefasını, <strong>Hz. Âişe (r.a.)</strong>’nin ilmini ve <strong>Hz. Esmâ (r.a.)</strong>’nın cesaretini kendimize örnek alalım!</p>
 </div>
+</div>
+</div>
+<div class="smfa-glow-wrap" style="margin-top:16px; border-radius:18px;">
+<div style="padding:14px 17px; border-radius:15.5px; background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 55%,#f0f9ff 100%);">
+<h4 style="font-size:1.01rem; font-weight:900; color:#065f46; margin:0 0 6px;">✨ Onların Hikâyesi Bugün de Yolunu Aydınlatabilir!</h4>
+<p style="margin:0; font-size:0.87rem; font-weight:600; color:var(--text-body); line-height:1.6;">Yukarıda tanıştığımız öncü sahâbe hanımların ve cennetle müjdelenen bu mübarek isimlerin hayatlarında keşfedilecek daha pek çok güzel detay var. Gel, bu hafta onlardan birini kendine rol model seç; hayatını araştır, hikâyesini yakından takip et. Onun nezaketini, zarafetini ve güzel izlerini kendi hayatına taşıyarak gönlünde yeni bir ufuk aç!</p>
 </div>
 </div>
 <div class="smfa-glow-wrap" style="margin-top:16px; border-radius:18px;">
@@ -5135,7 +5146,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="kid-card gold-tint" style="padding:12px 14px;">
 <div class="kid-card-head" style="margin-bottom:5px;"><span style="font-size:1.35rem;">👑</span><h4 style="font-size:0.95rem;">En Yüce Makam: Rıza Makamı</h4></div>
-<p style="margin:0; font-size:0.86rem; line-height:1.58;">Yüce Rabbimiz Kur’an-ı Kerîm’de sahâbe-i kirâmı bizzat överek <span class="arabic-inline arabic-nowrap" lang="ar" dir="rtl" style="font-size:1.06rem; color:#065f46; font-weight:800;">رَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوا عَنْهُ</span> (<em>Tevbe, 9/100</em>) — <strong>“Allah onlardan razı olmuştur, onlar da Allah’tan razı olmuşlardır”</strong> buyurmuştur. Bir kulun ulaşabileceği <strong>en büyük makam Allah’ın rızası (rıza makamı)</strong>dır. Bu müjdeye eren mübarek yol arkadaşlarını her andığımızda <strong>“Radıyallâhu anh / anhâ”</strong> (<em>Allah ondan razı olsun</em>) deriz. Çünkü sahâbeyi sevmek güzel imanın bir işaretidir; izlerinden gitmek bizi cennete ulaştırır. Rabbimiz bizleri de bu yüce rıza makamına ulaştırıp onların yolundan ayırmasın.</p>
+<p style="margin:0; font-size:0.86rem; line-height:1.58;">Yüce Rabbimiz Kur’an-ı Kerîm’de sahâbe-i kirâmı bizzat överek <span class="arabic-inline arabic-nowrap" lang="ar" dir="rtl" style="font-size:1.06rem; color:#065f46; font-weight:800;">رَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوا عَنْهُ</span> (<em>Tevbe, 9/100</em>) — <strong>“Allah onlardan razı olmuştur, onlar da Allah’tan razı olmuşlardır”</strong> buyurmuştur. Bir kulun ulaşabileceği <strong>en büyük makam Allah’ın rızası (rıza makamı)</strong>dır. Bu müjdeye eren mübarek yol arkadaşlarını her andığımızda <strong>“Radıyallâhu anh / anhâ”</strong> (<em>Allah ondan razı olsun</em>) deriz. Çünkü sahâbeyi sevmek güzel imanın bir işaretidir; izlerinden gitmek bizi cennete ulaştırır. Rabbimiz bizleri onların güzel yolundan ayırmasın, bizlere de bu yüce rıza makamına ulaşmayı nasip ve müyesser etsin.</p>
 </div>
 </div>
 </div>
