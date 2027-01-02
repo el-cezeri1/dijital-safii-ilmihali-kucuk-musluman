@@ -1391,6 +1391,20 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 .kiz-ozel-toggle-btn.open .stb-arrow{transform:rotate(180deg);}
 .kiz-ozel-intro{margin:0 0 12px;font-size:0.88rem;line-height:1.58;color:var(--text-body);font-weight:600;}
 .kiz-ozel-foot{margin:12px 0 0;padding:10px 13px;border-radius:12px;background:linear-gradient(135deg,#fdf4ff,#f0fdfa);border:1px solid #e9d5ff;font-size:0.84rem;line-height:1.55;color:#581c87;font-weight:700;}
+
+.gusul-fitrat-deep{margin-top:10px;padding-top:10px;border-top:1.5px dashed rgba(14,116,144,0.32);font-weight:700;color:#155e75;line-height:1.58;}
+.sevgi-rank-card{margin-top:14px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 55%,#f0f9ff 100%);border:2px solid #fcd34d;box-shadow:0 6px 18px rgba(15,23,42,0.05);}
+.sevgi-rank-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px;}
+.sevgi-rank-head h3{margin:0;font-size:1.12rem;font-weight:900;color:#065f46;display:flex;align-items:center;gap:7px;}
+.sevgi-rank-pill{display:inline-flex;align-items:center;padding:5px 12px;border-radius:999px;background:#fef3c7;border:1.5px solid #f59e0b;color:#92400e;font-size:0.8rem;font-weight:900;white-space:nowrap;}
+.sevgi-rank-num{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;font-size:0.86rem;font-weight:900;color:#ffffff;flex-shrink:0;}
+.sevgi-rank-num.r1{background:linear-gradient(135deg,#d97706,#f59e0b);}
+.sevgi-rank-num.r2{background:linear-gradient(135deg,#059669,#10b981);}
+.sevgi-rank-num.r3{background:linear-gradient(135deg,#0284c7,#0ea5e9);}
+.sevgi-badge-pill{display:inline-block;margin:6px 0 12px;padding:4px 12px;border-radius:999px;background:linear-gradient(135deg,#059669,#d97706);color:#ffffff;font-size:0.79rem;font-weight:900;}
+.sevgi-action-box{margin-top:14px;padding:14px 16px;border-radius:16px;background:linear-gradient(135deg,#fff5f7 0%,#f0fdf4 100%);border:1.5px solid #f472b6;}
+.sevgi-action-box h4{margin:0 0 8px;font-size:1rem;font-weight:900;color:#9f1239;display:flex;align-items:center;gap:6px;}
+.sevgi-action-box ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:0.88rem;line-height:1.58;color:#1e293b;font-weight:600;}
 </style>
 </head>
 <body>
@@ -2748,8 +2762,9 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </p>
 </div>
 <div class="info-callout" style="margin-top:14px; margin-bottom:0; background:linear-gradient(135deg,#ecfeff,#f0fdfa); border-color:#67e8f9;">
-<h4 style="color:#0e7490;">🌿 Gusül Âdâbı</h4>
-<p style="font-weight:700; color:#155e75; margin:0; line-height:1.58;">Banyoda yalnız bile olsak edep yerlerimizi örterek yıkanmak ve suyu israf etmemek, Peygamber Efendimizin (s.a.v.) bizlere öğrettiği çok güzel bir edep ve sünnettir.</p>
+<h4 style="color:#0e7490;">🌿 Gusül Âdâbı &amp; Beden Temizliği (Fıtrat Sünnetleri)</h4>
+<p style="font-weight:700; color:#155e75; margin:0; line-height:1.58;">Banyoda yalnız bile olsak edep yerlerimizi örterek yıkanmak, suyu israf etmemek, el ve ayak tırnaklarımızı düzenli kesmek, dişlerimizi fırçalamak ve temiz giyinmek Peygamber Efendimizin (s.a.v.) bizlere öğrettiği çok güzel bir edep ve fıtrat (yaratılış) temizliğidir.</p>
+<p class="gusul-fitrat-deep deep-only">✨ <strong>10–14 Yaş Beden Bakımı (Fıtrat Sünnetleri):</strong> Ergenlik çağıyla birlikte haftalık banyo ve tırnak bakımına ek olarak koltuk altı ve özel bölge temizliğine özen göstermek, bu bölgelerdeki istenmeyen tüyleri düzenli aralıklarla (en geç 40 günde bir) temizlemek hem sağlığımız hem de Peygamberimizin tavsiye ettiği fıtrat temizliği açısından önemli bir sünnettir (<em>Müslim, Tahâret, 51</em>).</p>
 </div>
 <div class="card sunnet-toggle-card deep-card" style="margin-bottom:0; border-color:#fbcfe8;">
 <button type="button" class="kiz-ozel-toggle-btn" id="kiz-ozel-btn" onclick="toggleSunnetPanel('kiz-ozel-body', this)"><span class="kot-left"><span>🌸 Kız Çocukları İçin Özel Hâller (Hayız, Nifas ve İstihâze)</span><span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span></span><span class="stb-arrow">▾</span></button>
@@ -2765,11 +2780,11 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 </ul>
 </div>
 <div class="kid-card gold-tint">
-<div class="kid-card-head"><span style="font-size:1.35rem;">👶</span><h4>2. Nifas (Lohusalık)</h4></div>
+<div class="kid-card-head"><span style="font-size:1.35rem;">🌷</span><h4>2. Nifas (Lohusalık)</h4></div>
 <ul class="compact-rule-list">
 <li><strong>Nedir?</strong> Anne olan bir hanımda doğumdan hemen sonra görülen ve bedenin yenilenme sürecine ait doğal hâldir.</li>
 <li><strong>Şâfiî’de Süresi:</strong> En az <strong>bir an (lahza)</strong>, çoğunlukla <strong>40 gün</strong>, en fazla <strong>60 gün</strong>dür.</li>
-<li><strong>İbadetler:</strong> Hükümleri hayız ile aynıdır: Namaz kılınmaz (kaza edilmez), Ramazan orucu tutulmaz (sonra kaza edilir); dua ve zikir yapılabilir. Sona erdiğinde <strong>gusül</strong> alınarak ibadetlere devam edilir.</li>
+<li><strong>İbadetler:</strong> Hükümleri hayız ile aynıdır: Namaz kılınmaz (kaza edilmez), Ramazan orucu tutulmaz (sonra gününe gün <strong>kaza edilir</strong>); dua, zikir ve salavât yapılabilir. Kanama 40 günden önce tamamen kesilirse <strong>gusül</strong> alınarak hemen ibadetlere devam edilir; bu dönem annenin dinlenmesi için güzel bir rahmettir.</li>
 </ul>
 </div>
 <div class="kid-card sky-tint">
@@ -4146,6 +4161,12 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 </div>
 <div id="topic-yasam-siyer" class="topic-panel">
+<div class="subtabs grid-3">
+<button class="subtab-btn hero-tab active" onclick="switchSubtab('siyer', 'hayat', this)"><span class="tab-num">1</span><span>💚 Hayat Yolculuğu &amp; Ailesi</span></button>
+<button class="subtab-btn" onclick="switchSubtab('siyer', 'semail', this)"><span class="tab-num">2</span><span>🌟 Şemâil-i Şerîf (Onu Tanıyalım)</span></button>
+<button class="subtab-btn" onclick="switchSubtab('siyer', 'sevgi', this)"><span class="tab-num">3</span><span>🌹 Sahâbe &amp; Âlimlerin Sevgisi</span></button>
+</div>
+<div id="siyer-panel-hayat" class="subtab-panel active">
 <div class="card card-warm">
 <div class="section-title-row" style="margin-bottom:8px;">
 <div>
@@ -4169,6 +4190,101 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="info-callout" style="margin-top:14px; background:linear-gradient(135deg,#ecfdf5,#f0fdf4); border-color:#a7f3d0;">
 <h4 style="color:var(--emerald-900);">🌹 Ehl-i Beyt, Seyyid ve Şerîf Ne Demektir?</h4>
 <p style="font-weight:600; color:var(--text-body); margin:0; font-size:0.9rem; line-height:1.6;">Peygamber Efendimizin (s.a.v.) mübarek ev halkına <strong>Ehl-i Beyt</strong> denir. Sevgili torunu <strong>Hz. Hüseyin (r.a.)</strong> soyundan gelenlere <strong>Seyyid</strong>, <strong>Hz. Hasan (r.a.)</strong> soyundan gelenlere ise <strong>Şerîf</strong> adı verilir. Peygamberimize (s.a.v.) olan sevgimizden dolayı Ehl-i Beyt'e ve onun mübarek soyuna her zaman sevgi ve saygı duyarız.</p>
+</div>
+</div>
+</div>
+<div id="siyer-panel-semail" class="subtab-panel">
+<div class="card card-warm">
+<h3 style="font-size:1.18rem; font-weight:900; color:var(--text-dark); margin-bottom:6px;">🌟 Şemâil-i Şerîf: Peygamberimizi (s.a.v.) Yakından Tanıyalım</h3>
+<p style="font-size:0.89rem; color:var(--text-muted); font-weight:600; margin-bottom:4px; line-height:1.56;">Büyük hadis âlimi İmam Tirmizî’nin <em>Şemâil-i Şerîf</em> eserinde sahâbeden aktarılan güvenilir rivayetlerle Sevgili Peygamberimizin mübarek dış görünüşü, günlük yaşayışı ve eşsiz ahlâkı:</p>
+<span class="sevgi-badge-pill">Güvenilir Şemâil Tabloları</span>
+<div class="cards-grid-3">
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">✨</span><h4>Mübarek Sîmâsı &amp; Tebessümü</h4></div>
+<p>Orta boylu, nur yüzlü ve vakur bir duruşa sahipti. Yüzü dolunay gibi aydınlık, bakışları güven vericiydi. İnsanlarla karşılaştığında yüzünden tatlı bir tebessüm hiç eksik olmazdı; onunla oturan herkes kendini çok değerli hissederdi (<em>Tirmizî, Şemâil, 1, 224</em>).</p>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🗣️</span><h4>Güzel Konuşması &amp; Sesi</h4></div>
+<p>Tane tane, açık ve anlaşılır konuşurdu; önemli bir sözü dinleyenler iyice kavrasın diye üç kez tekrar ederdi. Ne gereksiz yere uzun konuşur ne de kalp kıracak sert bir söz söylerdi. Şaka yaptığında bile yalnızca doğruyu dile getirirdi (<em>Tirmizî, Şemâil, 222, 238</em>).</p>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🚶</span><h4>Yürüyüşü &amp; Nezaketi</h4></div>
+<p>Yürürken yüksekten iner gibi canlı, düzenli ve kararlı adımlar atardı; ne tembelce sürünür ne de kibirle yürürdü. Birisi kendisine seslendiğinde sadece başını değil, bütün bedeniyle ona dönüp dikkatle dinler, herkese büyük değer verirdi (<em>Tirmizî, Şemâil, 118, 121</em>).</p>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">👕</span><h4>Giyimi &amp; Temizliği</h4></div>
+<p>Temiz, sade ve düzenli giyinmeyi sever, özellikle beyaz elbiseleri ve güzel kokuyu tercih ederdi. Diş temizliğine (misvak kullanmaya) çok özen gösterir, saç ve sakalını bakımlı tutardı. Giyiminde gösterişten kaçınarak zarif bir sadelik sergilerdi (<em>Tirmizî, Şemâil, 56, 61</em>).</p>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🍞</span><h4>Sofrası &amp; Kanaati</h4></div>
+<p>Önüne konulan helal yemeği asla kusurlu bulup beğenmezlik etmez; hoşuna giderse yer, istemezse nezaketle bırakırdı. Yemeğe Besmele ile başlar, sağ eliyle ve önünden yer, sofradan kalkarken Allah’a hamd ederdi. Elindeki nimeti komşularıyla paylaşırdı (<em>Tirmizî, Şemâil, 184, 188</em>).</p>
+</div>
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🤲</span><h4>Merhameti &amp; Çocuk Sevgisi</h4></div>
+<p>Çocukları görünce önce selam verir, başlarını okşar ve onlarla şakalaşırdı. Torunları Hz. Hasan ile Hz. Hüseyin’i sırtına alır, namazda bir çocuğun ağladığını duyunca annesi üzülmesin diye namazı kısa tutardı. Şefkati bütün canlıları kuşatırdı (<em>Tirmizî, Şemâil, 344; Buhârî, Edeb, 18</em>).</p>
+</div>
+</div>
+</div>
+</div>
+<div id="siyer-panel-sevgi" class="subtab-panel">
+<div class="card card-warm">
+<h3 style="font-size:1.18rem; font-weight:900; color:var(--text-dark); margin-bottom:6px;">🌹 Sahâbe ve İslam Âlimlerinin Peygamber Sevgisi</h3>
+<p style="font-size:0.89rem; color:var(--text-muted); font-weight:600; margin-bottom:4px; line-height:1.56;">Sevgili Peygamberimiz <strong>“Kişi sevdiği ile beraberdir”</strong> (<em>Buhârî, Edeb, 96; Müslim, Birr, 165</em>) buyurmuştur. İşte onu gönülden seven sahâbe ve büyük âlimlerden güvenilir ve örnek tablolar:</p>
+<span class="sevgi-badge-pill">Güvenilir Örnekler</span>
+<div class="cards-grid-3">
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🤝</span><h4>Hz. Ebû Bekir (r.a.) — Candan Öte Dostluk</h4></div>
+<p>Hicret yolculuğunda Sevr Mağarası’na önce kendisi girip zararlı bir canlı olmasın diye bütün delikleri kapattı. Sıcakta uzattığı sütten Peygamberimiz içtiğinde <strong>“O içti, benim susuzluğum geçti”</strong> diyecek kadar derin, fedakâr ve samimi bir sevgiye sahipti (<em>Buhârî, Ashâbü’n-Nebî, 2</em>).</p>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🕊️</span><h4>Hz. Enes b. Mâlik (r.a.) — 10 Yıllık Sevgi</h4></div>
+<p>Henüz 10 yaşındayken Peygamberimizin hizmetine girdi. <strong>“On yıl boyunca bana bir kez bile ‘öf’ demedi; yaptığım bir işe ‘niye böyle yaptın?’ demedi”</strong> diyerek onun engin merhametini ve kendisine duyduğu derin bağlılığı ömrü boyunca anlattı (<em>Buhârî, Edeb, 39; Müslim, Fezâil, 51</em>).</p>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🕌</span><h4>Hz. Bilâl-i Habeşî (r.a.) — Hasret Dolu Ezan</h4></div>
+<p>Peygamberimizin vefatından sonra Medine’de onun yokluğuna dayanamayıp ezan okuyamadı. Yıllar sonra torunları Hz. Hasan ve Hz. Hüseyin’in ricasıyla bir kez ezan okuyunca, bütün Medine halkı Peygamberimize duyduğu hasretle gözyaşlarına boğuldu (<em>İbn Asâkir, Târîhu Dımaşk, 7/137</em>).</p>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🌿</span><h4>İmam Mâlik (rh.a.) — Medine’ye Saygı</h4></div>
+<p>Büyük âlim İmam Mâlik, <strong>“Peygamberimizin mübarek bedeninin bulunduğu topraklara hayvan nalının basmasından hayâ ederim”</strong> diyerek Medine içinde binek kullanmazdı. Hadis dersi vereceği zaman mutlaka abdest alır, en güzel elbisesini giyer ve güzel koku sürünürdü (<em>Kâdî İyâz, eş-Şifâ, 2/42</em>).</p>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">⚖️</span><h4>İmam Şâfiî (rh.a.) — Sünnete Bağlılık</h4></div>
+<p>Mezhebimizin kurucusu İmam Şâfiî, Peygamberimizin sünnetini her sözün üstünde tutardı. <strong>“Peygamberimizden güvenilir bir sünnet ulaştığında kendi sözümü bırakır, yalnızca onun yoluna uyarım; onun sahih sünneti benim mezhebimdir”</strong> diyerek gerçek sevginin ona uymak olduğunu gösterdi (<em>Nevevî, el-Mecmû‘, 1/63</em>).</p>
+</div>
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">📖</span><h4>İmam Buhârî (rh.a.) — Hadise Hürmet</h4></div>
+<p><em>Sahîh-i Buhârî</em> eserini 16 yılda büyük bir titizlikle hazırlayan İmam Buhârî, kitabına tek bir hadis-i şerif yazmadan önce mutlaka abdest alıp <strong>iki rekât namaz kılar</strong> ve Peygamberimizin mübarek sözlerine en yüksek saygıyı gösterirdi (<em>Hatîb el-Bağdâdî, Târîhu Bağdâd, 2/326</em>).</p>
+</div>
+</div>
+<div class="sevgi-action-box">
+<h4>💚 Ben de Peygamberimi Nasıl Sever ve Örnek Alırım?</h4>
+<ul>
+<li><strong>Adı Anılınca Salavât Getiririm:</strong> <span class="arabic-inline arabic-nowrap" lang="ar">صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ</span> (<em>“Sallallâhu aleyhi ve sellem”</em>) diyerek ona sevgi ve selam gönderirim.</li>
+<li><strong>Sahih Sünnetini Yaşarım:</strong> Güler yüzlü olmak, selam vermek, dürüst davranmak, büyüklere saygı ve küçüklere merhamet göstermek gibi güzel sünnetlerini her gün hayatıma uygularım.</li>
+<li><strong>Güvenilir Kaynaklardan Onu Tanırım:</strong> Hayatını, Şemâilini ve hadislerini güvenilir eserlerden okuyup öğrendikçe kalbimdeki sevgisi büyür; böylece onu en güzel rehber edinirim.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sevgi-rank-card">
+<div class="sevgi-rank-head">
+<h3><span>❤️</span><span>Kalbimizdeki Sevgi Sıralaması</span></h3>
+<span class="sevgi-rank-pill">İlk İki Sıra Daima Değişmez!</span>
+</div>
+<div class="cards-grid-3">
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span class="sevgi-rank-num r1">1</span><span style="font-size:1.25rem;">✨</span><h4>Yüce Allah</h4></div>
+<p>Bizi yaratan, yaşatan ve sayısız nimet veren Rabbimiz; kalbimizin en zirvesinde, bütün sevgilerin kaynağı ve her şeyin önündedir.</p>
+</div>
+<div class="kid-card emerald-tint">
+<div class="kid-card-head"><span class="sevgi-rank-num r2">2</span><span style="font-size:1.25rem;">💚</span><h4>Sevgili Peygamberimiz</h4></div>
+<p>Bizi Rabbimize, Kur’an’a ve güzel ahlâka ulaştıran rehberimiz; bütün insanlardan ve kendi canımızdan bile daha sevgilidir (<em>Buhârî; Müslim</em>).</p>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span class="sevgi-rank-num r3">3</span><span style="font-size:1.25rem;">👨‍👩‍👧‍👦</span><h4>Anne ve Babamız</h4></div>
+<p>İster anneci ol ister babacı; bizi şefkatle büyüten anne ve babamız kalbimizin en özel yerindedir. İlk iki sıra ise her zaman Allah ve Resûlü’ne aittir!</p>
+</div>
 </div>
 </div>
 </div>
