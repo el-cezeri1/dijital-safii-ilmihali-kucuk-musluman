@@ -1383,6 +1383,14 @@ body:not(.hide-deep-mode) .star-basic-badge{display:none !important;}
 #namaz-sunnet-body .compact-rule-list{flex:1 1 auto;}
 #namaz-sunnet-body .sunnet-kural-strip{margin-top:12px;}
 #namaz-sunnet-body .arabic-inline{font-size:1.18em;line-height:1.2;}
+
+.kiz-ozel-toggle-btn{width:100%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 12px;border:1.5px solid #f9a8d4;background:linear-gradient(135deg,#fff1f2 0%,#fdf4ff 100%);color:#881337;font-family:inherit;font-size:0.94rem;font-weight:900;padding:11px 15px;border-radius:13px;cursor:pointer;text-align:left;transition:all 0.18s ease;}
+.kiz-ozel-toggle-btn:hover{background:linear-gradient(135deg,#ffe4e6 0%,#fae8ff 100%);border-color:#ec4899;}
+.kiz-ozel-toggle-btn .kot-left{display:flex;align-items:center;flex-wrap:wrap;gap:8px;}
+.kiz-ozel-toggle-btn .stb-arrow{font-size:0.88rem;font-weight:900;transition:transform 0.2s ease;flex-shrink:0;color:#9f1239;}
+.kiz-ozel-toggle-btn.open .stb-arrow{transform:rotate(180deg);}
+.kiz-ozel-intro{margin:0 0 12px;font-size:0.88rem;line-height:1.58;color:var(--text-body);font-weight:600;}
+.kiz-ozel-foot{margin:12px 0 0;padding:10px 13px;border-radius:12px;background:linear-gradient(135deg,#fdf4ff,#f0fdfa);border:1px solid #e9d5ff;font-size:0.84rem;line-height:1.55;color:#581c87;font-weight:700;}
 </style>
 </head>
 <body>
@@ -2742,6 +2750,39 @@ ibaresi esas alınır. Harflerin mahreçlerine ve şeddelere dikkat edilir.
 <div class="info-callout" style="margin-top:14px; margin-bottom:0; background:linear-gradient(135deg,#ecfeff,#f0fdfa); border-color:#67e8f9;">
 <h4 style="color:#0e7490;">🌿 Gusül Âdâbı</h4>
 <p style="font-weight:700; color:#155e75; margin:0; line-height:1.58;">Banyoda yalnız bile olsak edep yerlerimizi örterek yıkanmak ve suyu israf etmemek, Peygamber Efendimizin (s.a.v.) bizlere öğrettiği çok güzel bir edep ve sünnettir.</p>
+</div>
+<div class="card sunnet-toggle-card deep-card" style="margin-bottom:0; border-color:#fbcfe8;">
+<button type="button" class="kiz-ozel-toggle-btn" id="kiz-ozel-btn" onclick="toggleSunnetPanel('kiz-ozel-body', this)"><span class="kot-left"><span>🌸 Kız Çocukları İçin Özel Hâller (Hayız, Nifas ve İstihâze)</span><span class="deep-badge">🌿 Derinleşen Bilgi • 10–14 Yaş</span></span><span class="stb-arrow">▾</span></button>
+<div class="sunnet-toggle-body" id="kiz-ozel-body">
+<p class="kiz-ozel-intro">Ergenlik çağına yaklaşan ve giren kız çocukları için Allah’ın fıtrata (yaratılışa) koyduğu doğal, sağlıklı özel hâller vardır. İslam âlimlerimiz, genç kızların ibadetlerini gönül huzuruyla ve doğru bilerek yapabilmesi için Şâfiî mezhebine göre bu üç durumu şöyle özetlemiştir:</p>
+<div class="cards-grid-3">
+<div class="kid-card rose-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🌸</span><h4>1. Hayız (Âdet Hâli)</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Nedir?</strong> Ergenlikten itibaren (en erken kamerî 9 yaş civarı) sağlıklı kızlarda ve hanımlarda belirli aralıklarla görülen doğal hâldir.</li>
+<li><strong>Şâfiî’de Süresi:</strong> En az <strong>1 gün 1 gece (24 saat)</strong>, en fazla <strong>15 gün</strong>, çoğunlukla <strong>6 veya 7 gün</strong> sürer. İki hayız arasındaki temizlik en az <strong>15 gün</strong>dür.</li>
+<li><strong>İbadetler:</strong> Namaz kılınmaz (kolaylık olarak <strong>kaza edilmez</strong>), Ramazan orucu tutulmaz (sonra gününe gün <strong>kaza edilir</strong>). Kur’an okunmaz ve dokunulmaz; ancak <strong>dua, zikir ve salavât</strong> yapılabilir. Bitince <strong>gusül</strong> alınır.</li>
+</ul>
+</div>
+<div class="kid-card gold-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">👶</span><h4>2. Nifas (Lohusalık)</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Nedir?</strong> Anne olan bir hanımda doğumdan hemen sonra görülen ve bedenin yenilenme sürecine ait doğal hâldir.</li>
+<li><strong>Şâfiî’de Süresi:</strong> En az <strong>bir an (lahza)</strong>, çoğunlukla <strong>40 gün</strong>, en fazla <strong>60 gün</strong>dür.</li>
+<li><strong>İbadetler:</strong> Hükümleri hayız ile aynıdır: Namaz kılınmaz (kaza edilmez), Ramazan orucu tutulmaz (sonra kaza edilir); dua ve zikir yapılabilir. Sona erdiğinde <strong>gusül</strong> alınarak ibadetlere devam edilir.</li>
+</ul>
+</div>
+<div class="kid-card sky-tint">
+<div class="kid-card-head"><span style="font-size:1.35rem;">🩺</span><h4>3. İstihâze (Özür Hâli)</h4></div>
+<ul class="compact-rule-list">
+<li><strong>Nedir?</strong> Hayız ve nifas sürelerinin dışında (örneğin 1 günden kısa veya 15 günü aşan) görülen, sağlıkla ilgili düzensiz <strong>özür</strong> hâlidir.</li>
+<li><strong>Şâfiî’de Hükmü:</strong> Hayız sayılmaz; bu hâlde <strong>namaz, oruç ve Kur’an ibadetleri bırakılmaz</strong>.</li>
+<li><strong>Nasıl İbadet Edilir?</strong> Namaz vakti girdikten sonra temizlik yapılıp koruyucu bez/ped yenilenir ve <strong>her farz namaz için vakit girince yeni abdest</strong> alınır (bu abdestle istenildiği kadar sünnet namaz kılınabilir). Gerekirse bir doktora danışmak da uygundur.</li>
+</ul>
+</div>
+</div>
+<p class="kiz-ozel-foot">💡 <strong>Güzel Hatırlatma:</strong> Bu hâller bir eksiklik değil, Allah’ın yaratılış kanunu ve ibadetlerde tanıdığı bir kolaylıktır. Aklına takılan her şeyi annenle veya güvendiğin bir hanım hocanla çekinmeden konuşabilirsin.</p>
+</div>
 </div>
 </div>
 </div>
