@@ -413,15 +413,21 @@ mark.jump-highlight-word{background:linear-gradient(120deg,#fef08a,#fde047);colo
   .brand-text span{font-size:10.5px !important;margin-left:-6px;}
   .header-stats{justify-content:center;}
 }
-.badges-shelf{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:10px;margin-top:12px;}
-@media (max-width:899px){.badges-shelf{grid-template-columns:repeat(4,minmax(0,1fr)) !important;}
-.badges-shelf > .badge-slot:last-child:nth-child(4n+1){grid-column:1 / -1;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;padding:12px 18px;}
-.badges-shelf > .badge-slot:last-child:nth-child(4n+1) .b-emoji{margin:0;font-size:2rem;}
-.badges-shelf > .badge-slot:last-child:nth-child(4n+1) .badge-pts-chip{margin-top:0;}}
-@media (max-width:599px){.badges-shelf{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}
-.badges-shelf > .badge-slot:last-child:nth-child(odd){grid-column:1 / -1;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:12px;padding:12px 18px;}
-.badges-shelf > .badge-slot:last-child:nth-child(odd) .b-emoji{margin:0;font-size:1.95rem;}
-.badges-shelf > .badge-slot:last-child:nth-child(odd) .badge-pts-chip{margin-top:0;}}
+.badges-shelf{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;gap:10px;margin-top:12px;}
+@media (max-width:599px){.badges-shelf{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}}
+.master-medals-wrap{margin-top:16px;padding:13px 14px;border-radius:16px;background:linear-gradient(135deg,#fffbeb 0%,#f0fdf4 55%,#eff6ff 100%);border:1.8px solid #fcd34d;box-shadow:0 4px 14px rgba(217,119,6,0.08);}
+.master-medals-title{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:10px;font-size:0.9rem;font-weight:900;color:#92400e;}
+.master-medals-sub{font-size:0.76rem;font-weight:700;color:#065f46;background:#ecfdf5;border:1px solid #a7f3d0;padding:2px 9px;border-radius:999px;}
+.master-medals-shelf{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;gap:10px;}
+@media (max-width:599px){.master-medals-shelf{grid-template-columns:repeat(2,minmax(0,1fr)) !important;}}
+.master-slot{background:rgba(255,255,255,0.92);border:2px dashed #fbbf24;border-radius:14px;padding:11px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;transition:all 0.25s ease;}
+.master-slot.unlocked{background:linear-gradient(145deg,#fef3c7 0%,#ecfdf5 65%,#ffffff 100%);border:2px solid #d97706;box-shadow:0 6px 16px rgba(217,119,6,0.20);}
+.master-slot .m-emoji{font-size:1.75rem;line-height:1.1;filter:grayscale(1);opacity:0.45;}
+.master-slot.unlocked .m-emoji{filter:none;opacity:1;}
+.master-slot .m-name{font-size:0.8rem;font-weight:900;color:var(--text-dark);line-height:1.25;}
+.master-slot .m-prog{font-size:0.72rem;font-weight:800;color:#64748b;}
+.master-slot.unlocked .m-prog{color:#059669;}
+.master-slot .badge-pts-chip{background:#fef3c7;color:#92400e;border:1px solid #fcd34d;}
 .btn-rec-custom{background:#f0fdfa;border:1.5px solid #99f6e4;color:#0f766e;font-size:0.74rem;font-weight:800;padding:3px 10px;min-height:28px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;font-family:inherit;transition:all 0.16s ease;}
 .btn-rec-custom:hover{background:#ccfbf1;border-color:#14b8a6;color:#065f46;transform:translateY(-1px);}
 .custom-audio-slot{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;vertical-align:middle;}
@@ -1753,15 +1759,19 @@ Bu bölüm için kendi sesinizi veya çocuğunuzun sesini kaydedebilir ya da cih
 <span class="rank-next-txt" id="rank-next-txt">Sonraki seviye için 100 ⭐ kaldı</span>
 </div>
 <div class="score-guide-panel" id="score-guide-panel">
-<strong style="color:#92400e;">⚖️ Adil &amp; Şeffaf Yıldız Matematiği (25 Rozet = 655 Rozet Yıldızı + Etkinlikler):</strong>
+<strong style="color:#92400e;">⚖️ Adil &amp; Şeffaf Yıldız Matematiği (16 Rozet + 4 Büyük Ustalık Madalyası = 630 ⭐ + Ek Dersler &amp; Ezberler):</strong>
 <div class="score-guide-grid">
 <div class="score-guide-box"><h5>⭐ Günlük Adımlar &amp; Ezberler</h5><div>• Kelime açma: <strong>+3 ⭐</strong><br/>• Okuma, görev işaretleme, oyun doğrusu: <strong>+5 ⭐</strong><br/>• Dua ezberi, 33’lü zikir, boyama: <strong>+10 ⭐</strong><br/>• Sûre ezberi, sıralama &amp; çok oyunculu tur: <strong>+15 ⭐</strong></div></div>
-<div class="score-guide-box"><h5>🏅 25 Rozet Nasıl Hak Edilir?</h5><div>• <strong>21 Standart Ders &amp; Mini Oyun Rozeti:</strong> Her biri <strong>+25 ⭐</strong> (525 ⭐)<br/>• <strong>3 Büyük Ustâd Rozeti</strong> (Namaz, Sûre Hafızı, Eşleştirme): <strong>+30 ⭐</strong> (90 ⭐)<br/>• <strong>Büyük Yarışma</strong> (Şâfiî Bilgini): <strong>+40 ⭐</strong></div></div>
+<div class="score-guide-box"><h5>🏅 16 Rozet + 4 Büyük Madalya</h5><div>• <strong>12 Standart Rozet</strong> (4 bölüm × 3): <strong>+25 ⭐</strong> (300 ⭐)<br/>• <strong>3 Ustâd Rozeti</strong> (Namaz, Sûre, Eşleştirme): <strong>+30 ⭐</strong> (90 ⭐) • <strong>Şâfiî Bilgini:</strong> <strong>+40 ⭐</strong><br/>• <strong>4 Büyük Ustalık Madalyası</strong> (her ana bölümü bitirene): <strong>+50 ⭐</strong> (200 ⭐)</div></div>
 <div class="score-guide-box"><h5>👑 5 İlim Yolcusu Seviyesi</h5><div>🌱 0–99 ⭐ Minik İlim Yolcusu • ⭐ 100–249 ⭐ Gayretli Öğrenci<br/>🌙 250–449 ⭐ Sünnet Dostu • 🕌 450–699 ⭐ Genç Şâfiî Kâşifi<br/>👑 700+ ⭐ İlim &amp; Edep Yıldızı</div></div>
-<div class="score-guide-box"><h5>📈 Genel İlerleme Yüzdesi</h5><div>İlerleme çubuğu <strong>%72 Rozetler</strong> (25 rozet üzerinden) ve <strong>%28 Ezberler</strong> (aktif moddaki dualar + 10 kısa sûre) formülüyle adil biçimde hesaplanır.</div></div>
+<div class="score-guide-box"><h5>📈 Genel İlerleme Yüzdesi (Temel &amp; Derin Mod Eşit)</h5><div>İlerleme çubuğu <strong>%72 Rozet &amp; Madalyalar</strong> (16 rozet + 4 ustalık madalyası = 20 ödül) ve <strong>%28 Ezberler</strong> (aktif moddaki dualar + 10 kısa sûre) formülüyle her iki modda da tam %100 adil hesaplanır.</div></div>
 </div>
 </div>
 <div class="badges-shelf" id="badges-shelf"></div>
+<div class="master-medals-wrap">
+<div class="master-medals-title"><span>👑 4 Büyük Ustalık Madalyası</span><span class="master-medals-sub">Her ana bölümün 4 rozetini tamamlayınca otomatik açılır (+50 ⭐)</span></div>
+<div class="master-medals-shelf" id="master-medals-shelf"></div>
+</div>
 </div>
 <div class="share-bar-wrap"><button type="button" id="btn-share-app" class="btn-share-app" onclick="shareIlmihalApp()">📤 Arkadaşınla Paylaş</button></div>
 <footer class="smfa-glow-wrap" style="margin:10px auto 12px;">
@@ -4475,7 +4485,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="kid-card sky-tint">
 <div class="kid-card-head"><span style="font-size:1.3rem;">🌿</span><h4>Akrabalara Vefa &amp; Sıla-i Rahim</h4></div>
-<p>Dede, nine, amca, dayı, hala, teyze ve kuzenlerimizle bağımızı diri tutmak; bayramlarda ve fırsat buldukça ziyaret edip hâl hatır sormak <strong>sıla-i rahim</strong> (akraba bağını gözetmek) ibadetidir. Peygamberimiz (s.a.v.) <strong>“Rızkının genişlemesini ve ömrünün bereketlenmesini isteyen kimse akrabalarını gözetsin.”</strong> (<em>Buhârî, Edeb, 12; Müslim, Birr, 20</em>) buyurmuş; muhtaç akrabaya verilen <strong>sadakanın</strong> (gönüllü yardımın) hem sadaka hem de sıla-i rahim sevabı kazandırdığını müjdelemiştir. Büyüklerimizin ellerini öpüp hayır dualarını almak, uzaktakileri bir telefonla dahi olsa arayıp gönüllerini hoş etmek aile bağlarımızı güçlendirir ve kalbimize huzur verir.</p>
+<p>Dede, nine, amca, dayı, hala, teyze ile amca ve dayı çocuklarıyla bağımızı diri tutmak; bayramlarda ve fırsatça ziyaret edip hâl hatır sormak <strong>sıla-i rahim</strong> (akraba bağını gözetmek) ibadetidir. Peygamberimiz (s.a.v.) <strong>“Rızkının genişlemesini ve ömrünün bereketlenmesini isteyen kimse akrabalarını gözetsin.”</strong> (<em>Buhârî, Edeb, 12; Müslim, Birr, 20</em>) buyurmuş; muhtaç akrabaya verilen <strong>sadakanın</strong> (gönüllü yardımın) hem sadaka hem de sıla-i rahim sevabı kazandırdığını müjdelemiştir. Büyüklerimizin ellerini öpüp hayır dualarını almak, uzaktakileri bir telefonla dahi olsa arayıp gönüllerini hoş etmek aile bağlarımızı güçlendirir ve kalbimize huzur verir.</p>
 </div>
 <div class="kid-card sky-tint">
 <div class="kid-card-head"><span style="font-size:1.3rem;">🛡️</span><h4>Sadakat, Güven, Dayanışma &amp; İlk Sığınağımız</h4></div>
@@ -4626,17 +4636,17 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <div class="temel5-top">
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 15%,#d1fae5 100%); border:2px solid #34d399; box-shadow:0 4px 12px rgba(16,185,129,0.10);">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num" style="background:linear-gradient(135deg,#059669,#10b981);">1</span><h4>Sarsılmaz Bir İman</h4></div>
-<p>Hayatın bütün fırtınalarına karşı bizi ayakta tutan en sağlam temel; Allah’a, meleklere, kitaplara, peygamberlere, ahirete, kaza ve kadere yürekten inanmaktır. İslam âlimlerinin vurguladığı gibi sağlam iman, kalbe güven ve cesaret verir, korku ve kararsızlığı dağıtır; her adımımıza anlam ve istikamet (doğru yön) katar. Zira Kur’an’da <span class="pusula-verse">“… Şunu iyi bilin ki kalpler ancak Allah’ı anmakla huzur bulur.”</span> <span class="pusula-verse-src">(Ra‘d, 13/28)</span> buyurulmuştur.</p>
+<p>Hayatın bütün fırtınalarına karşı bizi ayakta tutan en sağlam temel; Allah’a, meleklere, kitaplara, peygamberlere, ahirete, kaza ve kadere yürekten inanmaktır. İslam âlimlerinin vurguladığı gibi sağlam iman, kalbe güven ve cesaret verir, korku ve kararsızlığı dağıtır; her adımımıza anlam ve istikamet (doğru yön) katar. Zira Kur’an’da <span class="pusula-verse">“… Şunu iyi bilin ki kalpler ancak Allah’ı anmakla huzur bulur.”</span> <span class="pusula-verse-src">(Ra‘d, 13/28)</span> buyurulmuştur. Rabbine sığınan gönül asla yalnız kalmaz.</p>
 </div>
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 15%,#e0f2fe 100%); border:2px solid #38bdf8; box-shadow:0 4px 12px rgba(14,165,233,0.10);">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num" style="background:linear-gradient(135deg,#0284c7,#0ea5e9);">2</span><h4>Başta Namaz Olmak Üzere Farz İbadetler</h4></div>
-<p>Günde beş vakit namaz, Rabbimizle kurduğumuz en canlı bağdır. Abdest, namaz, oruç ve diğer farz ibadetler günümüzü düzene sokar, irademizi (kendini kontrol etme gücümüzü) eğitir ve bize hem vakit disiplini hem de kulluk bilinci kazandırır. Düzenli ibadet kalbi kötülükten korur; çünkü Rabbimiz <span class="pusula-verse">“… Şüphesiz namaz, hayâsızlıktan ve kötülükten alıkoyar…”</span> <span class="pusula-verse-src">(Ankebût, 29/45)</span> buyurur.</p>
+<p>Günde beş vakit namaz, Rabbimizle kurduğumuz en canlı bağdır. Abdest, namaz, oruç ve diğer farz ibadetler günümüzü düzene sokar, irademizi (kendini kontrol etme gücümüzü) eğitir ve bize hem vakit disiplini hem de kulluk bilinci kazandırır. Düzenli ibadet kalbi kötülükten korur; çünkü Rabbimiz <span class="pusula-verse">“… Şüphesiz namaz, hayâsızlıktan ve kötülükten alıkoyar…”</span> <span class="pusula-verse-src">(Ankebût, 29/45)</span> buyurur. Gelin, her secdede O’na biraz daha yaklaşalım ve huzurun kapısını birlikte aralayalım.</p>
 </div>
 </div>
 <div class="temel5-bottom">
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 15%,#fef3c7 100%); border:2px solid #fbbf24; box-shadow:0 4px 12px rgba(245,158,11,0.10);">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num gold" style="background:linear-gradient(135deg,#d97706,#f59e0b);">3</span><h4>Helal Lokma ve Temiz Kazanç</h4></div>
-<p>Helal (dinen uygun ve temiz) rızıkla beslenmek, duaların kabulüne ve kalbin arınmasına vesile olur. İslam âlimleri, alın teriyle kazanılan az ama temiz lokmanın şüpheli kazançtan çok daha bereketli olduğunu öğütler; nitekim Rabbimiz <span class="pusula-verse">“… Yeryüzündeki şeylerden helal ve temiz olarak yiyin…”</span> <span class="pusula-verse-src">(Bakara, 2/168)</span> diye emreder.</p>
+<p>Helal (dinen uygun ve temiz) rızıkla beslenmek, duaların kabulüne ve kalbin arınmasına vesile olur. İslam âlimleri, alın teriyle kazanılan az ama temiz lokmanın şüpheli kazançtan çok daha bereketli olduğunu öğütler; nitekim Rabbimiz <span class="pusula-verse">“… Yeryüzündeki şeylerden helal ve temiz olarak yiyin…”</span> <span class="pusula-verse-src">(Bakara, 2/168)</span> diye emreder. Helal kazanç gönlü ferahlatır.</p>
 </div>
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 15%,#ede9fe 100%); border:2px solid #a78bfa; box-shadow:0 4px 12px rgba(139,92,246,0.10);">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num" style="background:linear-gradient(135deg,#7c3aed,#8b5cf6);">4</span><h4>İyi ve Sâlih İnsanlarla Beraber Olmak</h4></div>
@@ -4663,7 +4673,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 <span style="color:#7c3aed; font-weight:900;">→</span>
 <span style="padding:4px 12px; border-radius:999px; background:#ffe4e6; color:#9f1239; border:1.5px solid #fb7185; box-shadow:0 2px 6px rgba(244,63,94,0.12);">5 Kul &amp; Kamu Hakkı</span>
 </div>
-<p style="margin:0; font-size:0.86rem; line-height:1.64; color:var(--text-body); font-weight:600; text-align:left;">Her şeyin başı <strong style="color:#065f46;">sarsılmaz bir iman</strong> ve sağlam bir inançtır; çünkü iman olmazsa diğer hiçbir şeyin anlamı kalmaz. Bu sağlam inancın en güçlü koruyucusu ise başta <strong style="color:#0369a1;">namaz</strong> olmak üzere <strong style="color:#0369a1;">farz ibadetlerdir</strong>. Ancak tek başına ibadet de yeterli değildir; takvanın (Allah’a karşı sorumluluk bilincinin) en açık göstergelerinden olan <strong style="color:#b45309;">helal lokma</strong> ile gönlü ve bedeni temiz tutmak gerekir. Bir insan inançlı, namaz kılan ve helal lokmaya dikkat eden biri olsa bile <strong style="color:#6d28d9;">iyi ve sâlih insanlarla</strong> beraber değilse yanlış çevrenin etkisinde kalabilir ve bu durum onun doğru yolda kalmasına engel olabilir. Nihayet ilk dördü tam olsa dahi üzerinde <strong style="color:#be123c;">kul hakkı ve kamu hakkı</strong> bulunan bir kimsenin bu güzel bütünü yine eksik kalır. İşte bu yüzden beş temel birbirini tamamlar; hepsi bir arada olduğunda Müslümanın hayat binası sapasağlam yükselir.</p>
+<p style="margin:0; font-size:0.86rem; line-height:1.64; color:var(--text-body); font-weight:600; text-align:left;">Her şeyin başı <strong style="color:#065f46;">sarsılmaz bir iman</strong> ve sağlam bir inançtır; çünkü iman olmazsa diğer hiçbir şeyin anlamı kalmaz. Bu sağlam inancın en güçlü koruyucusu ise başta <strong style="color:#0369a1;">namaz</strong> olmak üzere <strong style="color:#0369a1;">farz ibadetlerdir</strong>. Ancak tek başına ibadet de yeterli değildir; takvanın (Allah’a karşı sorumluluk bilincinin) en açık göstergelerinden olan <strong style="color:#b45309;">helal lokma</strong> ile gönlü ve bedeni temiz tutmak gerekir. Bir insan inançlı, namaz kılan ve helal lokmaya dikkat eden biri olsa bile <strong style="color:#6d28d9;">iyi ve sâlih insanlarla</strong> beraber değilse yanlış çevrenin etkisinde kalabilir ve bu durum onun doğru yolda kalmasına engel olabilir. Nihayet ilk dördü tam olsa dahi üzerinde <strong style="color:#be123c;">kul hakkı ve kamu hakkı</strong> bulunan bir kimsenin bu güzel bütünü yine eksik kalır. İşte bu yüzden beş temel birbirini tamamlar; hepsi bir arada olduğunda Müslümanın hayat binası sapasağlam yükselir. Sen de bu güzel yolculuğa gönülden adım at.</p>
 </div>
 </div>
 </div>
@@ -4701,7 +4711,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 25%,#fefce8 100%); border-color:#fde047;">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num gold">7</span><h4>Yaptığımız İşi İyi Yapmak (İhsan)</h4></div>
-<p><strong>İhsan</strong>; okulda, meslek hayatında ve gündelik her sorumlulukta “Allah beni görüyor” bilinciyle en kaliteli, temiz ve özenli işi ortaya koymaktır. Liyakat (ehil ve hak eden olma) ile işini sağlam yapmak Müslümanın şanıdır; Allah güzeldir, güzeli sever ve yarım yamalak işi değil titizliği ister. Özenle yapılan her helal iş ibadet değerindedir; nitekim Peygamberimiz (s.a.v.) <span class="pusula-verse">“Şüphesiz Allah her işte ihsanı (işi güzel ve sağlam yapmayı) emretmiştir…”</span> <span class="pusula-verse-src">(Müslim, Sayd, 57)</span> buyurmuştur.</p>
+<p><strong>İhsan</strong>; okulda, meslek hayatında ve gündelik her sorumlulukta “Allah beni görüyor” bilinciyle en kaliteli, temiz ve özenli işi ortaya koymaktır. Liyakat (ehil ve hak eden olma) ile işini sağlam yapmak Müslümanın şanıdır; Allah güzeldir, güzeli sever ve yarım yamalak işi değil titizliği ister. Özenle yapılan her helal iş ibadet değerindedir; nitekim Peygamberimiz (s.a.v.) <span class="pusula-verse">“Şüphesiz Allah her işte ihsanı (işi güzel ve sağlam yapmayı) emretmiştir…”</span> <span class="pusula-verse-src">(Müslim, Sayd, 57)</span> buyurmuştur. Bu bilinç, emeğe bereket katar.</p>
 </div>
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 25%,#f0fdf4 100%); border-color:#86efac;">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num">8</span><h4>Sevmek ve Sevilmek: Menfaatsiz Muhabbet</h4></div>
@@ -4709,7 +4719,7 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 <div class="pusula-card" style="background:linear-gradient(145deg,#ffffff 25%,#eff6ff 100%); border-color:#93c5fd;">
 <div class="kid-card-head" style="margin-bottom:6px;"><span class="kid-card-num" style="background:linear-gradient(135deg,#2563eb,#3b82f6);">9</span><h4>Duyarlı Olmak ve Birlik Ruhu</h4></div>
-<p><strong>Duyarlı olmak</strong>; ailesinin, komşusunun, arkadaşının, mazlumların ve doğanın hâlini fark edip merhametle, gücü yettiğince iyilik için harekete geçmektir. Buna karşılık nemelazımcılık (bana necilik) ve duyarsızlık kalbi katılaştırır, toplumu soğuk ve yalnız bırakır; paylaşma ve kardeşlik ruhunu zedeler. Nitekim Peygamber Efendimiz (s.a.v.) <span class="pusula-verse">“Mü’minler sevgi ve merhamette bir vücut gibidir; bir organ ağrısa bütün vücut ona katılır.”</span> <span class="pusula-verse-src">(Müslim, Birr, 66)</span> buyurmuştur.</p>
+<p><strong>Duyarlı olmak</strong>; ailesinin, komşusunun, arkadaşının, mazlumların ve doğanın hâlini fark edip merhametle, gücü yettiğince iyilik için harekete geçmektir. Buna karşılık nemelazımcılık (bana necilik) ve duyarsızlık kalbi katılaştırır, toplumu soğuk ve yalnız bırakır; paylaşma ve kardeşlik ruhunu zedeler. Nitekim Peygamber Efendimiz (s.a.v.) <span class="pusula-verse">“Mü’minler sevgi ve merhamette bir vücut gibidir; bir organ ağrısa bütün vücut ona katılır.”</span> <span class="pusula-verse-src">(Müslim, Birr, 66)</span> buyurmuştur. Gerçek kardeşlik, dertleşmekle güçlenir.</p>
 </div>
 </div>
 <div style="margin-top:14px; padding:13px 16px; border-radius:14px; background:linear-gradient(135deg,#fffbeb,#ecfdf5); border:2px solid #fbbf24; text-align:center;">
@@ -5129,11 +5139,11 @@ Kızlar rükû ve secdede kollarını ve dirseklerini gövdelerine toplu tutar. 
 </div>
 </div>
 </div>
-</div>
 <div class="smfa-glow-wrap" style="margin-top:16px; border-radius:18px;">
-<div style="padding:14px 17px; border-radius:15.5px; background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 55%,#f0f9ff 100%);">
-<h4 style="font-size:1.01rem; font-weight:900; color:#065f46; margin:0 0 6px;">✨ Onların Hikâyesi Bugün de Yolunu Aydınlatabilir!</h4>
-<p style="margin:0; font-size:0.87rem; font-weight:600; color:var(--text-body); line-height:1.6;">Yukarıda tanıştığımız öncü sahâbe hanımların ve cennetle müjdelenen bu mübarek isimlerin hayatlarında keşfedilecek daha pek çok güzel detay var. Gel, bu hafta onlardan birini kendine rol model seç; hayatını araştır, hikâyesini yakından takip et. Onun nezaketini, zarafetini ve güzel izlerini kendi hayatına taşıyarak gönlünde yeni bir ufuk aç!</p>
+<div style="padding:13px 16px; border-radius:15.5px; background:linear-gradient(135deg,#fffdf5 0%,#f0fdf4 55%,#f0f9ff 100%);">
+<h4 style="font-size:1rem; font-weight:900; color:#065f46; margin:0 0 5px;">✨ Onların Hikâyesi Bugün de Yolunu Aydınlatabilir!</h4>
+<p style="margin:0; font-size:0.855rem; font-weight:600; color:var(--text-body); line-height:1.58;">Yukarıda tanıştığımız öncü sahâbe hanımların ve cennetle müjdelenen bu mübarek isimlerin hayatlarında keşfedilecek daha pek çok güzel detay var. Gel, bu hafta onlardan birini kendine rol model seç; hayatını araştır, hikâyesini yakından takip et. Onun nezaketini, zarafetini ve güzel izlerini kendi hayatına taşıyarak gönlünde yeni bir ufuk aç! Belki de uzun zamandır aradığın o ilham —yani Allah’ın kalbine düşüreceği o güzel fikir— sadece bir sayfa uzağındadır.</p>
+</div>
 </div>
 </div>
 <div class="smfa-glow-wrap" style="margin-top:16px; border-radius:18px;">
@@ -5704,7 +5714,7 @@ const DAILY_FACTS = [
   "Peygamberimizin (s.a.v.) seçkin kırk hadisini bir araya getirip açıklayan eserlere “Kırk Hadis (Erbaîn)” denir; İmam Nevevî’nin Kırk Hadis’i en meşhur örneklerdendir.",
   "Aile içi sevgi, saygı ve vefa İslam ahlâkının temelidir; anne-babamız çağırdığında ekranı bırakıp tatlı dille “Efendim” demek büyük bir edeptir.",
   "Kardeşlerimiz Allah’ın bize en güzel hediyesidir; büyüklerimize saygı, küçüklerimize şefkat göstermek ve eşyalarımızı paylaşmak evimizi huzurla doldurur.",
-  "Dede, nine, amca, dayı, hala, teyze ve kuzenlerimizi ziyaret edip hâl hatır sormaya “Sıla-i Rahim” (akraba bağı) denir; bu bağ ömrü ve rızkı bereketlendirir.",
+  "Dede, nine, amca, dayı, hala, teyze ile amca ve dayı çocuklarını ziyaret edip hâl hatır sormaya “Sıla-i Rahim” (akraba bağı) denir; bu bağ ömrü ve rızkı bereketlendirir.",
   "Aile içinde sözünde durmak, doğru söylemek, evin sırlarını korumak ve ev işlerinde gönülden yardımlaşmak sadakat ve güvenin en güzel göstergesidir.",
   "Şâfiî mezhebinde gusül alırken banyoda yalnız bile olsak edep yerlerimizi örterek yıkanmak ve suyu israf etmemek Peygamberimizin (s.a.v.) güzel bir sünnetidir.",
   "Şâfiî mezhebinde abdeste Besmele ile başlamak ve elleri bileklere kadar 3 kez yıkamak abdestin başlıca sünnetlerindendir.",
@@ -5776,33 +5786,37 @@ const HOME_CATALOG = [
 { title: "İslam Âlimleri & Bilim İnsanları", desc: "40 Âlim (10 Hanım Âlim), 20 Bilim İnsanı, Kütüb-i Sitte, İslamî İlimler ve İlmihal Okuma Rehberi", emoji: "<svg class=\"sarik-ico\" viewBox=\"0 0 64 64\" width=\"1.25em\" height=\"1.25em\" style=\"display:inline-block;vertical-align:-0.2em;flex-shrink:0;\" aria-hidden=\"true\"><path d=\"M19 25 C19 13 25 9 32 9 C39 9 45 13 45 25 Z\" fill=\"#0f766e\" stroke=\"#065f46\" stroke-width=\"2\"/><path d=\"M27 11 C30 13 34 13 37 11\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M12 33 C12 22 21 17 32 17 C43 17 52 22 52 33 C52 44 44 49 32 49 C20 49 12 44 12 33 Z\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"2.4\"/><path d=\"M15 29 C23 23 36 23 48 31\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M14 36 C25 28 38 29 50 37\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M17 42 C27 36 39 36 47 42\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M26 20 C29 29 31 39 31 48\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M18 46 Q32 52 46 46\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"15\" r=\"2.2\" fill=\"#fbbf24\"/></svg>", bg: "#e0f2fe", page: "yasam", topic: "alimler", cat: "yasam", badgeId: "alimler" }
 ];
 const BADGE_DEFS = [
-{ id: "sehadet", emoji: "☝️", name: "Şehâdet Yıldızı" },
-{ id: "iman", emoji: "🌟", name: "İman Kahramanı" },
-{ id: "abdest", emoji: "💧", name: "Abdest Kahramanı" },
-{ id: "abdestGame", emoji: "🛡️", name: "Fıkıh Dedektifi" },
-{ id: "ezan", emoji: "📢", name: "Ezan Bülbülü" },
-{ id: "namaz", emoji: "🕌", name: "Namaz Rehberi" },
-{ id: "sureler", emoji: "📖", name: "Sûre Hafızı" },
-{ id: "ahlak", emoji: "🌻", name: "Güzel Ahlak Yıldızı" },
-{ id: "match", emoji: "🧩", name: "Eşleştirme Ustası" },
-{ id: "asere", emoji: "⭐", name: "Sahâbe Dostu" },
-{ id: "orucIlim", emoji: "📚", name: "Ramazan & İlim Yıldızı" },
-{ id: "siyer", emoji: "💚", name: "Siyer Kâşifi" },
-{ id: "peygamber25", emoji: "🌟", name: "25 Peygamber Yıldızı" },
-{ id: "alimler", emoji: "<svg class=\"sarik-ico\" viewBox=\"0 0 64 64\" width=\"1.25em\" height=\"1.25em\" style=\"display:inline-block;vertical-align:-0.2em;flex-shrink:0;\" aria-hidden=\"true\"><path d=\"M19 25 C19 13 25 9 32 9 C39 9 45 13 45 25 Z\" fill=\"#0f766e\" stroke=\"#065f46\" stroke-width=\"2\"/><path d=\"M27 11 C30 13 34 13 37 11\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M12 33 C12 22 21 17 32 17 C43 17 52 22 52 33 C52 44 44 49 32 49 C20 49 12 44 12 33 Z\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"2.4\"/><path d=\"M15 29 C23 23 36 23 48 31\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M14 36 C25 28 38 29 50 37\" fill=\"none\" stroke=\"#cbd5e1\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M17 42 C27 36 39 36 47 42\" fill=\"none\" stroke=\"#99f6e4\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M26 20 C29 29 31 39 31 48\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M18 46 Q32 52 46 46\" fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><circle cx=\"32\" cy=\"15\" r=\"2.2\" fill=\"#fbbf24\"/></svg>", name: "İlim & Mezhep Kâşifi" },
-{ id: "quiz", emoji: "🏆", name: "Şâfiî Bilgini" },
-{ id: "farzGame", emoji: "🎯", name: "Farz–Sünnet Ustası" },
-{ id: "siraGame", emoji: "🔢", name: "Tertip Şampiyonu" },
-{ id: "esma99", emoji: "🌺", name: "Esmâü'l-Hüsnâ Kâşifi" },
-{ id: "atlas", emoji: "🌍", name: "Ümmet Gezgini" },
-{ id: "tesbihat", emoji: "📿", name: "Zikir & Tesbihat Yıldızı" },
-{ id: "gusul", emoji: "🚿", name: "Tahâret & Teyemmüm Ustası" },
-{ id: "cami", emoji: "🕌", name: "Cami & Mescid Dostu" },
-{ id: "kuran", emoji: "📜", name: "Kur’an & Elif-Bâ Yıldızı" },
-{ id: "kissalar", emoji: "📖", name: "Kıssa & Hikmet Kâşifi" },
-{ id: "dualar", emoji: "🤲", name: "Dua Dostu" }
+  // 1. İMAN BÖLÜMÜ (4 Rozet)
+  { id: "sehadet", emoji: "☝️", name: "Şehâdet Yıldızı", cat: "iman" },
+  { id: "iman", emoji: "🌟", name: "İman Kahramanı", cat: "iman" },
+  { id: "esma99", emoji: "🌺", name: "Esmâü’l-Hüsnâ Kâşifi", cat: "iman" },
+  { id: "peygamber25", emoji: "🌠", name: "25 Peygamber Yıldızı", cat: "iman" },
+  // 2. İBADET BÖLÜMÜ (4 Rozet)
+  { id: "abdest", emoji: "💧", name: "Abdest Kahramanı", cat: "ibadet" },
+  { id: "ezan", emoji: "📢", name: "Ezan Bülbülü", cat: "ibadet" },
+  { id: "namaz", emoji: "🕌", name: "Namaz Rehberi", cat: "ibadet" },
+  { id: "orucIlim", emoji: "🌙", name: "Ramazan & İlim Yıldızı", cat: "ibadet" },
+  // 3. KUR'AN & SİYER BÖLÜMÜ (4 Rozet)
+  { id: "sureler", emoji: "📖", name: "Sûre Hafızı", cat: "yasam" },
+  { id: "siyer", emoji: "💚", name: "Siyer Kâşifi", cat: "yasam" },
+  { id: "asere", emoji: "⭐", name: "Sahâbe Dostu", cat: "yasam" },
+  { id: "ahlak", emoji: "🌻", name: "Güzel Ahlak Yıldızı", cat: "yasam" },
+  // 4. YARIŞMALAR BÖLÜMÜ (4 Rozet)
+  { id: "abdestGame", emoji: "🛡️", name: "Fıkıh Dedektifi", cat: "oyun" },
+  { id: "farzGame", emoji: "🎯", name: "Farz–Sünnet Ustası", cat: "oyun" },
+  { id: "match", emoji: "🧩", name: "Eşleştirme Ustası", cat: "oyun" },
+  { id: "quiz", emoji: "🏆", name: "Şâfiî Bilgini", cat: "oyun" }
 ];
-const BADGE_REWARD_MAP = { namaz: 30, sureler: 30, match: 30, quiz: 40 };
+const MASTER_MEDAL_DEFS = [
+  { id: "masterIman", emoji: "🏅", name: "İman Ustası Madalyası", section: "İman", req: ["sehadet", "iman", "esma99", "peygamber25"], reward: 50 },
+  { id: "masterIbadet", emoji: "🕌", name: "İbadet Ustası Madalyası", section: "İbadet", req: ["abdest", "ezan", "namaz", "orucIlim"], reward: 50 },
+  { id: "masterYasam", emoji: "📖", name: "Kur’an & Siyer Ustası", section: "Kur’an & Siyer", req: ["sureler", "siyer", "asere", "ahlak"], reward: 50 },
+  { id: "masterOyun", emoji: "🏆", name: "Yarışma Şampiyonu", section: "Yarışmalar", req: ["abdestGame", "farzGame", "match", "quiz"], reward: 50 }
+];
+const CORE_BADGE_IDS = BADGE_DEFS.map(b => b.id);
+const MASTER_MEDAL_IDS = MASTER_MEDAL_DEFS.map(m => m.id);
+const TOTAL_AWARD_SLOTS = BADGE_DEFS.length + MASTER_MEDAL_DEFS.length; // 16 + 4 = 20
+const BADGE_REWARD_MAP = { namaz: 30, sureler: 30, match: 30, quiz: 40, masterIman: 50, masterIbadet: 50, masterYasam: 50, masterOyun: 50 };
 const STAR_RANKS = [
   { min: 0, emoji: "🌱", title: "Minik İlim Yolcusu" },
   { min: 100, emoji: "⭐", title: "Gayretli Öğrenci" },
@@ -8312,7 +8326,7 @@ const missedHtml = missed.length === 0
 document.getElementById("parent-stats-body").innerHTML = `
 <div class="parent-stat-grid">
 <div class="parent-stat-card"><div style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">TOPLAM YILDIZ</div><div style="font-size:1.35rem; font-weight:900; color:var(--gold-600);">⭐ ${state.stars}</div></div>
-<div class="parent-stat-card"><div style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">ROZETLER</div><div style="font-size:1.35rem; font-weight:900; color:var(--emerald-800);">🏅 ${state.badges.length} / ${BADGE_DEFS.length}</div></div>
+<div class="parent-stat-card"><div style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">ROZETLER</div><div style="font-size:1.35rem; font-weight:900; color:var(--emerald-800);">🏅 ${getEarnedAwardCount().total} / ${TOTAL_AWARD_SLOTS}</div></div>
 <div class="parent-stat-card"><div style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">EZBERLER (SÛRE + DUA)</div><div style="font-size:1.2rem; font-weight:900; color:var(--text-dark);">📖 ${state.memorizedSures.length}/${SHORT_SURES.length} • 🤲 ${state.memorizedDuas.length}/${DUAS_LIST.length}</div></div>
 <div class="parent-stat-card"><div style="font-size:0.75rem; font-weight:800; color:var(--text-muted);">EN İYİ YARIŞMA SKORU</div><div style="font-size:1.2rem; font-weight:900; color:var(--violet-600);">🏆 ${state.bestQuizScore} / ${QUIZ_QUESTIONS.length}</div></div>
 </div>
@@ -8410,6 +8424,7 @@ showToast("İlerleme koddan başarıyla geri yüklendi! ⭐");
 const DEFAULT_STATE = {
 stars: 0,
 badges: [],
+bonusModules: [],
 revealedWords: [],
 revealedTevhid: [],
 abdestVisited: [0],
@@ -8478,17 +8493,62 @@ showToast(`+${amount} Yıldız kazandın! ⭐`);
 playGentleChime();
 }
 }
+function getEarnedAwardCount() {
+const coreCnt = CORE_BADGE_IDS.filter(id => state.badges.includes(id)).length;
+const masterCnt = MASTER_MEDAL_IDS.filter(id => state.badges.includes(id)).length;
+return { coreCnt, masterCnt, total: coreCnt + masterCnt };
+}
+function checkMasterMedals(silent = false) {
+const newlyUnlockedMedals = [];
+MASTER_MEDAL_DEFS.forEach(m => {
+if (!state.badges.includes(m.id) && m.req.every(reqId => state.badges.includes(reqId))) {
+state.badges.push(m.id);
+state.stars += m.reward;
+newlyUnlockedMedals.push(m);
+}
+});
+if (newlyUnlockedMedals.length > 0) {
+saveState();
+if (!silent) {
+const first = newlyUnlockedMedals[0];
+launchConfetti();
+playGentleChime(true);
+showToast(`👑 Büyük Ustalık Madalyası Açıldı: ${first.name} (+${first.reward} ⭐)`);
+}
+}
+return newlyUnlockedMedals;
+}
 function unlockBadge(badgeId, title, starReward) {
-if (!state.badges.includes(badgeId)) {
-state.badges.push(badgeId);
+const isCore = CORE_BADGE_IDS.includes(badgeId);
+if (!isCore) {
+if (!Array.isArray(state.bonusModules)) state.bonusModules = [];
+if (!state.bonusModules.includes(badgeId)) {
+state.bonusModules.push(badgeId);
 state.stars += starReward;
 saveState();
 launchConfetti();
 playGentleChime(true);
 openModal(
+"⭐",
+`Tebrikler! “${title}” Dersini Tamamladın!`,
+`Harika bir çalışma yaptın ve +${starReward} Bonus Yıldız kazandın!`
+);
+return true;
+}
+return false;
+}
+if (!state.badges.includes(badgeId)) {
+state.badges.push(badgeId);
+state.stars += starReward;
+const newMedals = checkMasterMedals(true);
+saveState();
+launchConfetti();
+playGentleChime(true);
+const medalMsg = newMedals.length > 0 ? ` Ayrıca “${newMedals[0].name}” (+${newMedals[0].reward} ⭐) kazandın! 👑` : "";
+openModal(
 "🏅",
 `Tebrikler! “${title}” Rozetini Kazandın!`,
-`Harika bir çalışma yaptın ve +${starReward} Yıldız kazandın!`
+`Harika bir çalışma yaptın ve +${starReward} Yıldız kazandın!${medalMsg}`
 );
 return true;
 }
@@ -9937,11 +9997,12 @@ function toggleScoreGuide(btnEl) {
   if (btnEl) btnEl.textContent = isOpen ? "📊 Puan & Rozet Rehberi ▴" : "📊 Puan & Rozet Rehberi ▾";
 }
 function updateHeaderAndHome() {
+const awardCounts = getEarnedAwardCount();
 document.getElementById("star-count").textContent = state.stars;
-document.getElementById("badge-count").textContent = `${state.badges.length}/${BADGE_DEFS.length}`;
+document.getElementById("badge-count").textContent = `${awardCounts.total}/${TOTAL_AWARD_SLOTS}`;
 const activeDuasForCnt = state.hideDeep ? DUAS_LIST.filter(d => !d.deep) : DUAS_LIST;
 const activeDuaMemCnt = activeDuasForCnt.filter(d => state.memorizedDuas.includes(d.id)).length;
-const badgeRatio = state.badges.length / BADGE_DEFS.length;
+const badgeRatio = awardCounts.total / TOTAL_AWARD_SLOTS;
 const memTotal = Math.max(1, activeDuasForCnt.length + SHORT_SURES.length);
 const memRatio = (activeDuaMemCnt + state.memorizedSures.length) / memTotal;
 const pct = Math.min(100, Math.round((badgeRatio * 0.72 + memRatio * 0.28) * 100));
@@ -9973,6 +10034,21 @@ ${unlocked ? "Kazanıldı ✓" : "Kilitli"}
 </div>
 `;
 }).join("");
+const masterShelf = document.getElementById("master-medals-shelf");
+if (masterShelf) {
+masterShelf.innerHTML = MASTER_MEDAL_DEFS.map(m => {
+const doneCnt = m.req.filter(id => state.badges.includes(id)).length;
+const unlocked = state.badges.includes(m.id);
+return `
+<div class="master-slot ${unlocked ? "unlocked" : ""}">
+<span class="m-emoji">${m.emoji}</span>
+<div class="m-name">${m.name}</div>
+<div class="m-prog">${unlocked ? "Kazanıldı ✓" : `${doneCnt} / ${m.req.length} Rozet`}</div>
+<span class="badge-pts-chip">+${m.reward} ⭐</span>
+</div>
+`;
+}).join("");
+}
 const sehadetDone = state.badges.includes("sehadet");
 const btnSeh = document.getElementById("btn-complete-sehadet");
 if (btnSeh) {
